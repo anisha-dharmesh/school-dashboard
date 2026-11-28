@@ -1,5 +1,86 @@
 [
   {
+    "id": "546e836fa0f4e042",
+    "posted_date": "28-11-2026",
+    "posted_date_iso": "2026-11-28",
+    "event_date_iso": "2026-11-28",
+    "text": "Dear Parent,\nPFA notes of\nSubject: Science \nChapter: The Solar System ",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/2811202685946.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Science",
+    "chapter": "The Solar System",
+    "chapter_number": null,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": []
+  },
+  {
+    "id": "73cb4b8a3e7a473c",
+    "posted_date": "28-11-2026",
+    "posted_date_iso": "2026-11-28",
+    "event_date_iso": "2026-11-28",
+    "text": "Daily Class Update\n28-11-2026\n\nPeriod 1: Assembly\nprayer was conducted\n\nPeriod 2: Music\nProxy\n\nPeriod 4: Sports\nAnnual day dance practice conducted\n\nPeriod 5: Social Studies\nChapter No.5\nReading Practice\nHW- Read Chapter No.5\n\nPeriod 6: Martial Arts\nProxy\n\nPeriod 7: Hindi\nReading class was conducted",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 1,
+        "subject": "Assembly",
+        "note": "prayer was conducted",
+        "hw": null
+      },
+      {
+        "period": 2,
+        "subject": "Music",
+        "note": "Proxy",
+        "hw": null
+      },
+      {
+        "period": 4,
+        "subject": "Sports",
+        "note": "Annual day dance practice conducted",
+        "hw": null
+      },
+      {
+        "period": 5,
+        "subject": "Social Studies",
+        "note": "Chapter No.5\nReading Practice",
+        "hw": "Read Chapter No.5"
+      },
+      {
+        "period": 6,
+        "subject": "Martial Arts",
+        "note": "Proxy",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "Hindi",
+        "note": "Reading class was conducted",
+        "hw": null
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
     "id": "22e65aa5d2ad8dcb",
     "posted_date": "27-11-2026",
     "posted_date_iso": "2026-11-27",
