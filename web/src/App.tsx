@@ -7,6 +7,7 @@ import HwPage from "./pages/hw/HwPage";
 import NotesPage from "./pages/notes/NotesPage";
 import PracticePage from "./pages/practice/PracticePage";
 import TablesPage from "./pages/tables/TablesPage";
+import FractionsPage from "./pages/fractions/FractionsPage";
 import HistoryPage from "./pages/history/HistoryPage";
 import StudyPage from "./pages/study/StudyPage";
 import GkPage from "./pages/gk/GkPage";
@@ -31,6 +32,7 @@ export default function App() {
             <Route path="gk" element={<GkPage />} />
             <Route path="practice" element={<PracticePage />} />
             <Route path="tables" element={<TablesPage />} />
+            <Route path="fractions" element={<FractionsPage />} />
             <Route path="history" element={<HistoryPage />} />
             <Route path="feed" element={<Navigate to="/history" replace />} />
           </Route>

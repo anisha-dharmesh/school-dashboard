@@ -3,7 +3,7 @@ import { CheckCircle2, XCircle } from "lucide-react";
 import { useAppDispatch } from "../../app/hooks";
 import { useLeaveGuard } from "../../context/NavigationGuardContext";
 import { addSession } from "../../features/practice/practiceSlice";
-import { emptyResponse, hasResponse, toResult, type Response } from "../../practice/session";
+import { canCheck, emptyResponse, toResult, type Response } from "../../practice/session";
 import type { Chapter, PracticeItem, PracticeResult, PracticeSession, Subject } from "../../practice/types";
 import { Alert, AlertDescription, AlertTitle } from "../../components/ui/alert";
 import { Badge } from "../../components/ui/badge";
@@ -14,6 +14,7 @@ import { Label } from "../../components/ui/label";
 import { Progress } from "../../components/ui/progress";
 import { RadioGroup, RadioGroupItem } from "../../components/ui/radio-group";
 import { Solution } from "./ResultList";
+import QuestionFigure from "./QuestionFigure";
 
 interface Props {
   subject: Subject;
@@ -105,7 +106,7 @@ function QuestionCard({ item, number, total, isLast, results, onAnswer, onNext }
 
   function submit(e: FormEvent) {
     e.preventDefault();
-    if (result || !hasResponse(response)) return;
+    if (result || !canCheck(question.answer, response)) return;
     const r = toResult(item, response);
     setResult(r);
     onAnswer(r);
@@ -130,7 +131,29 @@ function QuestionCard({ item, number, total, isLast, results, onAnswer, onNext }
         </CardHeader>
 
         <CardContent className="flex flex-col gap-4">
-          {question.answer.kind === "choice" ? (
+          {question.figure && <QuestionFigure figure={question.figure} />}
+          {question.answer.kind === "fraction" ? (
+            <div className="flex flex-col items-start gap-1.5">
+              {[0, 1].map((i) => (
+                <div key={i} className="contents">
+                  {i === 1 && <div className="h-0.5 w-20 rounded bg-foreground" aria-hidden />}
+                  <InputGroup className="w-20">
+                    <InputGroupInput
+                      inputMode="numeric"
+                      autoComplete="off"
+                      autoFocus={i === 0}
+                      aria-label={i === 0 ? "Numerator" : "Denominator"}
+                      placeholder={i === 0 ? "top" : "bottom"}
+                      value={response[i]}
+                      onChange={(e) => setPart(i, e.target.value)}
+                      disabled={result !== null}
+                      className="text-center text-lg tabular-nums"
+                    />
+                  </InputGroup>
+                </div>
+              ))}
+            </div>
+          ) : question.answer.kind === "choice" ? (
             <RadioGroup value={response[0]} onValueChange={(v) => setResponse([String(v)])} disabled={result !== null}>
               {question.answer.options.map((option, i) => (
                 <div key={i} className="flex items-center gap-2">
@@ -186,7 +209,7 @@ function QuestionCard({ item, number, total, isLast, results, onAnswer, onNext }
               {isLast ? "Finish" : "Next question"}
             </Button>
           ) : (
-            <Button key="check" type="submit" disabled={!hasResponse(response)}>
+            <Button key="check" type="submit" disabled={!canCheck(question.answer, response)}>
               Check answer
             </Button>
           )}

@@ -29,6 +29,7 @@ const TABS = [
   { to: "/study", label: "Study" },
   { to: "/gk", label: "GK" },
   { to: "/tables", label: "Tables" },
+  { to: "/fractions", label: "Fractions" },
   { to: "/practice", label: "Practice" },
   { to: "/history", label: "History" },
 ];

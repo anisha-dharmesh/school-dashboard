@@ -2,6 +2,7 @@ import { cn } from "cn";
 import { CheckCircle2, XCircle } from "lucide-react";
 import type { PracticeResult } from "../../practice/types";
 import { Badge } from "../../components/ui/badge";
+import QuestionFigure from "./QuestionFigure";
 
 /** The worked solution, one step per line. */
 export function Solution({ steps, className }: { steps: string[]; className?: string }) {
@@ -33,6 +34,7 @@ export default function ResultList({ results }: { results: PracticeResult[] }) {
               {r.instruction && <span className="text-xs text-muted-foreground">{r.instruction}</span>}
             </div>
             <p className="font-medium">{r.prompt}</p>
+            {r.figure && <QuestionFigure figure={r.figure} small />}
             {r.ok ? (
               <p className="text-muted-foreground">
                 Answer: <span className="font-medium text-foreground">{r.correct}</span>

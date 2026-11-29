@@ -2,6 +2,7 @@
 // chapter: create its file under content/<subject>/ and list it here.
 import type { Chapter, PracticeItem, Subject } from "./types";
 import { division } from "./content/maths/ch01-division";
+import { fractions } from "./content/maths/ch02-fractions";
 import { measurement } from "./content/maths/ch09-measurement";
 import { englishGrammar } from "./content/english/grammar";
 import { hindiGrammar } from "./content/hindi/vyakaran";
@@ -11,7 +12,7 @@ export const SUBJECTS: Subject[] = [
   {
     id: "maths",
     name: "Maths",
-    chapters: [division, measurement],
+    chapters: [division, fractions, measurement],
   },
   { id: "english", name: "English Grammar", chapters: englishGrammar },
   { id: "hindi", name: "हिंदी व्याकरण (Hindi)", chapters: hindiGrammar },

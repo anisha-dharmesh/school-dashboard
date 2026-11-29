@@ -236,6 +236,13 @@
           "term": "Term 2",
           "number": 1,
           "tests": []
+        },
+        {
+          "slug": "fractions",
+          "title": "Fractions",
+          "term": "Term 2",
+          "number": 2,
+          "tests": []
         }
       ]
     },

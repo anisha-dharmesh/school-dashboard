@@ -1,0 +1,733 @@
+{
+  "subject": "Maths",
+  "chapter": "Fractions",
+  "term": "Term 2",
+  "number": 2,
+  "tests": [],
+  "sections": [
+    {
+      "title": "Key Words",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "Fraction",
+          "meaning": "A number that shows equal parts of a whole. A whole can be a region (a shape) or a collection (a group of things).",
+          "sources": {
+            "textbook": true
+          },
+          "example": "3/4 means 3 out of 4 equal parts."
+        },
+        {
+          "word": "Numerator",
+          "meaning": "The upper number of a fraction. It tells how many equal parts are being referred to (coloured, taken).",
+          "sources": {
+            "textbook": true
+          },
+          "example": "In 3/4, the numerator is 3."
+        },
+        {
+          "word": "Denominator",
+          "meaning": "The lower number of a fraction. It tells the total number of equal parts. It can never be zero.",
+          "sources": {
+            "textbook": true
+          },
+          "example": "In 3/4, the denominator is 4."
+        },
+        {
+          "word": "Fraction bar",
+          "meaning": "The line between the numerator and the denominator.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "word": "Whole",
+          "meaning": "The complete shape or the complete collection before it is divided.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "word": "Collection",
+          "meaning": "A group of things, like 12 flowers or 30 eggs.",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fraction of a Region",
+      "type": "block",
+      "layout": "list",
+      "note": "Try these yourself in the Fractions tab: pick a shape, then the numerator and denominator.",
+      "items": [
+        {
+          "heading": "One-half (1/2)",
+          "lines": [
+            "When a whole is divided into 2 equal parts, each part is one-half of the whole.",
+            "1 is the part referred to, 2 is the total number of equal parts.",
+            "Remember: two halves together make a whole."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "One-fourth or a quarter (1/4)",
+          "lines": [
+            "When a whole is divided into 4 equal parts, each part is one-fourth (a quarter) of the whole.",
+            "Remember: four one-fourths (quarters) together make a whole."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Three-fourths (3/4)",
+          "lines": [
+            "Three-fourths means three out of four equal parts of a whole.",
+            "Remember: one-fourth and three-fourths together make a whole."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "One-third (1/3)",
+          "lines": [
+            "When a whole is divided into 3 equal parts, each part is one-third of the whole.",
+            "Remember: three one-thirds together make a whole."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Two-thirds (2/3)",
+          "lines": [
+            "Two-thirds means two out of three equal parts of a whole.",
+            "Remember: one-third and two-thirds together make a whole."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "The parts must be equal",
+          "lines": [
+            "A shape cut into parts that are not equal does not show a fraction.",
+            "1/2, 1/4, 1/3, 3/4 and 2/3 are called fractional numbers, and their symbols are called fractions."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Writing a Fraction",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Fraction = Numerator / Denominator",
+          "lines": [
+            "Fraction = Numerator / Denominator = Equal parts being referred to / Total number of equal parts",
+            "Fraction = Shaded parts / Total parts"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Examples",
+          "lines": [
+            "A circle with 5 equal parts, 3 shaded: fraction = 3/5.",
+            "A rectangle with 10 equal parts, 5 shaded: fraction = 5/10.",
+            "In Minecraft, bronze is 3 parts copper and 1 part tin. Copper = 3 out of 4 parts = 3/4."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fraction of a Collection",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Writing the fraction",
+          "lines": [
+            "Out of 12 flowers, 7 are red and 5 are yellow.",
+            "Fraction of red flowers = 7/12. Fraction of yellow flowers = 5/12."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Half of a collection",
+          "lines": [
+            "To find one-half, divide the number of things by 2.",
+            "Half of 8 = 8 ÷ 2 = 4"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Quarter of a collection",
+          "lines": [
+            "To find a quarter, divide the number of things by 4.",
+            "Quarter of 8 = 8 ÷ 4 = 2"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "One-third of a collection",
+          "lines": [
+            "To find one-third, divide the number of things by 3.",
+            "One-third of 6 = 6 ÷ 3 = 2"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Two-thirds of a collection",
+          "lines": [
+            "Multiply the number of things by 2, then divide by 3.",
+            "Two-thirds of 9 = (2 × 9) ÷ 3 = 18 ÷ 3 = 6"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Three-fourths of a collection",
+          "lines": [
+            "Multiply the number of things by 3, then divide by 4.",
+            "Three-fourths of 12 = (3 × 12) ÷ 4 = 36 ÷ 4 = 9"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Fraction of a number",
+          "lines": [
+            "Reema had 18 cupcakes. She gave one-third to her brother.",
+            "1/3 of 18 = 18 ÷ 3 = 6. Reema gave 6 cupcakes to her brother."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Comparing Fractions",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Rule 1: Same denominators",
+          "lines": [
+            "When the denominators are the same, the fraction with the greater numerator is greater.",
+            "Example: 1/4 < 3/4"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Rule 2: Same numerators",
+          "lines": [
+            "When the numerators are the same, the fraction with the smaller denominator is greater.",
+            "Example: 3/7 < 3/5 (a whole cut into 5 parts has bigger parts than one cut into 7)."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Ascending order (smallest first)",
+          "lines": [
+            "Arrange 3/8, 1/8, 7/8, 6/8: same denominators, so compare numerators: 1 < 3 < 6 < 7.",
+            "Answer: 1/8, 3/8, 6/8, 7/8"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Descending order (greatest first)",
+          "lines": [
+            "Arrange 3/8, 3/5, 3/7, 3/4: same numerators, so the smaller denominator is greater: 4 < 5 < 7 < 8.",
+            "Answer: 3/4, 3/5, 3/7, 3/8"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 2: Write the Fraction",
+      "type": "qa",
+      "items": [
+        {
+          "question": "A circle has 8 equal parts and 3 are shaded. Write the fraction.",
+          "answer": "Shaded parts = 3, total parts = 8. Fraction = 3/8",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "A square grid has 9 equal parts and 5 are shaded. Write the fraction.",
+          "answer": "Shaded parts = 5, total parts = 9. Fraction = 5/9",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "A bar has 7 equal parts and 6 are shaded. Write the fraction.",
+          "answer": "Shaded parts = 6, total parts = 7. Fraction = 6/7",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "A square is cut along both diagonals into 4 equal parts and 3 are shaded. Write the fraction.",
+          "answer": "Shaded parts = 3, total parts = 4. Fraction = 3/4",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 3: Coloured Pictures",
+      "type": "qa",
+      "items": [
+        {
+          "question": "2 out of 5 butterflies are coloured.",
+          "answer": "2/5",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "2 out of 4 birds are coloured.",
+          "answer": "2/4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "3 out of 7 tops are coloured.",
+          "answer": "3/7",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "5 out of 8 balloons are coloured.",
+          "answer": "5/8",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "7 out of 9 vases are coloured.",
+          "answer": "7/9",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 4: Fraction of a Collection",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Find one-half of 10 lollipops.",
+          "answer": "Half of 10 = 10 ÷ 2 = 5",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Find a quarter of 16 tops.",
+          "answer": "Quarter of 16 = 16 ÷ 4 = 4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Find one-third of 12 bells.",
+          "answer": "One-third of 12 = 12 ÷ 3 = 4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Find three-fourths of 12 ducks.",
+          "answer": "Three-fourths of 12 = (3 × 12) ÷ 4 = 36 ÷ 4 = 9",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Find two-thirds of 15 toffees.",
+          "answer": "Two-thirds of 15 = (2 × 15) ÷ 3 = 30 ÷ 3 = 10",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Critical Thinking: I have 18 balls. One-half are red, one-third are blue and the rest are yellow. How many balls are yellow?",
+          "answer": [
+            "Red = 1/2 of 18 = 18 ÷ 2 = 9",
+            "Blue = 1/3 of 18 = 18 ÷ 3 = 6",
+            "Yellow = 18 − 9 − 6 = 3"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 5: Word Problems",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Anju had 20 pens. She gave one-fourth of them to her brother. How many pens did she give to her brother?",
+          "answer": [
+            "1/4 of 20 = 20 ÷ 4 = 5",
+            "She gave 5 pens to her brother."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Feroz has 18 toffees. He distributes two-thirds among his friends. How many toffees does he distribute?",
+          "answer": [
+            "2/3 of 18 = (2 × 18) ÷ 3 = 36 ÷ 3 = 12",
+            "Feroz distributes 12 toffees."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "A crate of eggs has 30 eggs. If one-third of them are rotten, how many are good?",
+          "answer": [
+            "Rotten eggs = 1/3 of 30 = 30 ÷ 3 = 10",
+            "Good eggs = 30 − 10 = 20"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "In a garden, three-fourths of the trees are Ashoka trees. Find the number of Ashoka trees if the total number of trees is 36.",
+          "answer": [
+            "3/4 of 36 = (3 × 36) ÷ 4 = 108 ÷ 4 = 27",
+            "There are 27 Ashoka trees."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "On a bus, there are 24 passengers. 2/3 are children. How many children are there?",
+          "answer": [
+            "2/3 of 24 = (2 × 24) ÷ 3 = 48 ÷ 3 = 16",
+            "There are 16 children."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Ritu buys a chocolate and shares it equally with 3 of her friends. What part of the chocolate will Ritu get?",
+          "answer": [
+            "Ritu + 3 friends = 4 people, so 4 equal parts.",
+            "Ritu gets 1/4 of the chocolate."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 6: Compare and Order",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Which is greatest: 8/15, 8/17, 8/19?",
+          "answer": "8/15 (same numerators, so the smallest denominator is greatest)",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Which is smallest: 2/9, 4/9, 8/9?",
+          "answer": "2/9 (same denominators, so the smallest numerator is smallest)",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Compare: 11/15 __ 9/15, 4/9 __ 4/8, 6/11 __ 6/10",
+          "answer": [
+            "11/15 > 9/15",
+            "4/9 < 4/8",
+            "6/11 < 6/10"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Arrange in ascending order: 2/9, 2/3, 2/5, 2/8",
+          "answer": "2/9, 2/8, 2/5, 2/3",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Arrange in ascending order: 1/8, 3/8, 7/8, 4/8",
+          "answer": "1/8, 3/8, 4/8, 7/8",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Arrange in descending order: 9/15, 11/15, 7/15, 14/15",
+          "answer": "14/15, 11/15, 9/15, 7/15",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Arrange in descending order: 7/10, 7/9, 7/8, 7/11",
+          "answer": "7/8, 7/9, 7/10, 7/11",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "There are 12 flowers in a pot. Mohit wants one-fourth of the flowers and Shruti wants one-third. Who wants more flowers?",
+          "answer": [
+            "Mohit: 1/4 of 12 = 3",
+            "Shruti: 1/3 of 12 = 4",
+            "Shruti wants more flowers."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Aditi completed 3/5 of her work and Karishma completed 3/4. Who completed more work?",
+          "answer": [
+            "Same numerators, so the smaller denominator is greater: 3/4 > 3/5.",
+            "Karishma completed more work."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Vivek has 5 apples, 6 bananas and 4 mangoes. Is the fraction of mangoes greater or smaller than the fraction of bananas?",
+          "answer": [
+            "Total = 15. Mangoes = 4/15, bananas = 6/15.",
+            "4/15 is smaller than 6/15."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mental Maths and Puzzles",
+      "type": "qa",
+      "items": [
+        {
+          "question": "There are 12 books. One-third are Kajal's, two belong to Nidhi and the rest belong to Shreya. How many books does Shreya have?",
+          "answer": [
+            "Kajal = 1/3 of 12 = 4",
+            "Shreya = 12 − 4 − 2 = 6"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "What fraction of the months have 31 days?",
+          "answer": [
+            "January, March, May, July, August, October, December = 7 months",
+            "7/12"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Are one-half of half and one-third of three quarters equal?",
+          "answer": [
+            "Half of a half = 1/4",
+            "One-third of three quarters = 1/4",
+            "Yes, they are equal."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "What fraction of the letters in 'MATHEMATICS' are vowels?",
+          "answer": [
+            "11 letters; vowels A, E, A, I = 4",
+            "4/11"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "In a survey of 30 children, 9 choose cricket, 7 football, 8 basketball and 6 hockey. Write the fraction for each sport.",
+          "answer": [
+            "Cricket = 9/30",
+            "Football = 7/30",
+            "Basketball = 8/30",
+            "Hockey = 6/30"
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Puzzle: My numerator is not 1. My denominator is odd. My numerator is 1 less than the denominator. Who am I? (5/7, 1/3, 4/5, 3/8, 7/11, 1/2)",
+          "answer": "4/5",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "The denominator of a fraction can be zero.",
+          "answer": false,
+          "sources": {
+            "textbook": true
+          },
+          "explanation": "The denominator can never be zero."
+        },
+        {
+          "statement": "In 2/3, the numerator is 2.",
+          "answer": true,
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "statement": "Four quarters together make a whole.",
+          "answer": true,
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "statement": "One-third and two-thirds together make a whole.",
+          "answer": true,
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "statement": "3/7 is greater than 3/5.",
+          "answer": false,
+          "sources": {
+            "textbook": true
+          },
+          "explanation": "Same numerators: the smaller denominator is greater, so 3/5 > 3/7."
+        },
+        {
+          "statement": "5/9 is greater than 2/9.",
+          "answer": true,
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "statement": "Half of 14 is 7.",
+          "answer": true,
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "statement": "Three-fourths of 8 is 2.",
+          "answer": false,
+          "sources": {
+            "textbook": true
+          },
+          "explanation": "3/4 of 8 = (3 × 8) ÷ 4 = 24 ÷ 4 = 6."
+        }
+      ]
+    },
+    {
+      "title": "Choose the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "One-third of a collection of 9 balls is",
+          "options": "(a) 2 balls (b) 3 balls (c) 4 balls",
+          "answer": "(b) 3 balls",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Which fraction shows 3 out of 4 equal parts?",
+          "options": "(a) 4/3 (b) 3/4 (c) 1/4",
+          "answer": "(b) 3/4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "One-fourth and ______ together make a whole.",
+          "options": "(a) 1/2 (b) 2/3 (c) 3/4",
+          "answer": "(c) 3/4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Two-thirds of 15 is",
+          "options": "(a) 5 (b) 10 (c) 12",
+          "answer": "(b) 10",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    }
+  ]
+}

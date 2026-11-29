@@ -1,6 +1,7 @@
 // The practice content model. Content is plain data: to add a chapter, write
 // a file under content/<subject>/ that exports a Chapter and list it in
 // registry.ts -- nothing in the UI or the session engine needs to change.
+import type { ShapeId } from "../fractions/geometry";
 
 /** One box the student types into, e.g. the "km" part of "3 km 528 m". */
 export interface AnswerPart {
@@ -22,7 +23,15 @@ export type Answer =
       labelled?: boolean;
     }
   // Pick one option (matching, multiple choice).
-  | { kind: "choice"; options: string[]; correct: number };
+  | { kind: "choice"; options: string[]; correct: number }
+  // A fraction typed as numerator over denominator. Must match exactly:
+  // equivalent fractions aren't in Class 3, so 2/4 is not accepted for 1/2.
+  | { kind: "fraction"; numerator: number; denominator: number };
+
+/** A picture shown with the question. Plain data, so it survives in history. */
+export type Figure =
+  | { kind: "shape"; shape: ShapeId; parts: number; shaded: number }
+  | { kind: "collection"; item: string; total: number; coloured: number; groups?: number };
 
 export interface Question {
   /** Stable within its exercise. Never renumber: history refers to it. */
@@ -30,6 +39,7 @@ export interface Question {
   /** What to do, shown small above the prompt, e.g. "Convert into cm". */
   instruction?: string;
   prompt: string;
+  figure?: Figure;
   answer: Answer;
   /** Worked solution, one step per line. Shown when the answer is wrong. */
   solution: string[];
@@ -81,6 +91,7 @@ export interface PracticeResult {
   exerciseTitle: string;
   instruction?: string;
   prompt: string;
+  figure?: Figure;
   given: string;
   correct: string;
   ok: boolean;

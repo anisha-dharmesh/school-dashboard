@@ -48,8 +48,14 @@ export function hasResponse(response: Response): boolean {
   return response.some((r) => r.trim() !== "");
 }
 
+/** Ready to check: a fraction needs both boxes filled, anything else just one. */
+export function canCheck(answer: Answer, response: Response): boolean {
+  return answer.kind === "fraction" ? response.every((r) => r.trim() !== "") : hasResponse(response);
+}
+
 export function isCorrect(answer: Answer, response: Response): boolean {
   if (answer.kind === "choice") return Number(response[0]) === answer.correct;
+  if (answer.kind === "fraction") return Number(response[0]?.trim()) === answer.numerator && Number(response[1]?.trim()) === answer.denominator;
   return answer.parts.every((part, i) => Number(response[i]?.trim() || "0") === part.value);
 }
 
@@ -61,11 +67,14 @@ function joinParts(parts: { unit: string; value: number }[], labelled = false): 
 }
 
 export function formatCorrect(answer: Answer): string {
-  return answer.kind === "choice" ? answer.options[answer.correct] : joinParts(answer.parts, answer.labelled);
+  if (answer.kind === "choice") return answer.options[answer.correct];
+  if (answer.kind === "fraction") return `${answer.numerator}/${answer.denominator}`;
+  return joinParts(answer.parts, answer.labelled);
 }
 
 export function formatResponse(answer: Answer, response: Response): string {
   if (answer.kind === "choice") return answer.options[Number(response[0])] ?? "";
+  if (answer.kind === "fraction") return `${response[0]?.trim() || "?"}/${response[1]?.trim() || "?"}`;
   return joinParts(
     answer.parts.map((part, i) => ({ unit: part.unit, value: Number(response[i]?.trim() || "0") })),
     answer.labelled,
@@ -79,6 +88,7 @@ export function toResult(item: PracticeItem, response: Response): PracticeResult
     exerciseTitle: item.exerciseTitle,
     instruction: question.instruction,
     prompt: question.prompt,
+    figure: question.figure,
     given: formatResponse(question.answer, response),
     correct: formatCorrect(question.answer),
     ok: isCorrect(question.answer, response),
@@ -86,4 +96,5 @@ export function toResult(item: PracticeItem, response: Response): PracticeResult
   };
 }
 
-export const emptyResponse = (q: Question): Response => (q.answer.kind === "choice" ? [""] : q.answer.parts.map(() => ""));
+export const emptyResponse = (q: Question): Response =>
+  q.answer.kind === "choice" ? [""] : q.answer.kind === "fraction" ? ["", ""] : q.answer.parts.map(() => "");
