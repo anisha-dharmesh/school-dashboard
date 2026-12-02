@@ -57,6 +57,28 @@
     "exam_cycle": null
   },
   {
+    "id": "e31d561aa74b7011",
+    "posted_date": "02-12-2026",
+    "posted_date_iso": "2026-12-02",
+    "event_date_iso": "2026-12-03",
+    "text": "Dear Parent,\n\n Please note that the Annual Day run-through is scheduled for Thursday, 3rd December 2026.\n\n1. Non-participating students from Nursery to Class IX will have a holiday on this day.\n2. ​Regular school timings will apply for all participating students.\n3. Participants for both the show to come in P.E. uniform for tomorrow's run through.\n4. No books to be carried tomorrow by the children.\n\nSchool ​buses will ply accordingly.",
+    "attachment_url": null,
+    "category": "Holiday",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": "9t78naavhjnbe2agm6puot0b78",
+    "exam_cycle": null
+  },
+  {
     "id": "f26c8e07b02f6713",
     "posted_date": "01-12-2026",
     "posted_date_iso": "2026-12-01",
