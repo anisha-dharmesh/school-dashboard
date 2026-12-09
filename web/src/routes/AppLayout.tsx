@@ -18,6 +18,7 @@ import {
   SidebarTrigger,
   useSidebar,
 } from "../components/ui/sidebar";
+import { SITE_TITLE, trackAttachmentClicks } from "../lib/analytics";
 import styles from "./AppLayout.module.css";
 
 const TABS = [
@@ -43,6 +44,38 @@ function CloseMobileSidebarOnNavigate() {
   return null;
 }
 
+type StudyIndex = { subjects: { subject: string; slug: string; chapters: { slug: string; title: string }[] }[] };
+
+const prettySlug = (slug: string) => decodeURIComponent(slug).replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+
+/** A readable browser-tab title per page ("The Solar System · Science"), which
+ * Google Analytics also reports as the page title. Falls back to the slug
+ * until the study index has loaded. */
+function pageTitle(pathname: string, search: string, index: StudyIndex): string {
+  const [section, a, b] = pathname.split("/").filter(Boolean);
+  const tab = TABS.find((t) => t.to === `/${section}`)?.label;
+  if (section === "notes" && a) return `Notes · ${decodeURIComponent(a)}`;
+  if (section === "study" && a) {
+    const subject = index.subjects.find((s) => s.slug === a);
+    const subjectName = subject?.subject ?? prettySlug(a);
+    if (b) return `${subject?.chapters.find((c) => c.slug === b)?.title ?? prettySlug(b)} · ${subjectName}`;
+    const together = (new URLSearchParams(search).get("chapters") ?? "").split(",").filter(Boolean);
+    if (together.length > 1) return `${together.length} chapters together · ${subjectName}`;
+    return `Study · ${subjectName}`;
+  }
+  return tab ?? "";
+}
+
+function PageTitle() {
+  const { pathname, search } = useLocation();
+  const index = useAppSelector((s) => s.data.studyIndex) as StudyIndex;
+  const title = pageTitle(pathname, search, index);
+  useEffect(() => {
+    document.title = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
+  }, [title]);
+  return null;
+}
+
 export default function AppLayout() {
   const location = useLocation();
   const navigate = useNavigate();
@@ -57,6 +90,8 @@ export default function AppLayout() {
     if (status === "idle") dispatch(fetchDashboardData());
   }, [status, dispatch]);
 
+  useEffect(() => trackAttachmentClicks(), []);
+
   const footerText =
     status === "loading" || status === "idle"
       ? "Loading…"
@@ -67,6 +102,7 @@ export default function AppLayout() {
   return (
     <SidebarProvider>
       <CloseMobileSidebarOnNavigate />
+      <PageTitle />
       <Sidebar>
         <SidebarHeader>
           <h1 className="text-base font-medium">Class III</h1>

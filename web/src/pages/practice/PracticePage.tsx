@@ -7,6 +7,7 @@ import HistoryPanel from "./HistoryPanel";
 import SessionPanel from "./SessionPanel";
 import SetupPanel, { type Scope } from "./SetupPanel";
 import SummaryPanel from "./SummaryPanel";
+import { track } from "../../lib/analytics";
 
 type View =
   | { name: "setup"; scope?: Scope }
@@ -22,7 +23,9 @@ export default function PracticePage() {
     const chapter = findChapter(subject, scope.chapterId);
     if (!subject || !chapter) return;
     const queue = drawQueue(collectItems(subject, chapter, scope.exerciseIds), scope.count);
-    if (queue.length > 0) setView({ name: "running", scope, queue });
+    if (queue.length === 0) return;
+    track("practice_start", { subject: subject.name, chapter: `Chapter ${chapter.number}: ${chapter.title}`, questions: queue.length });
+    setView({ name: "running", scope, queue });
   }
 
   return (

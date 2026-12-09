@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { track } from "../../lib/analytics";
 import { CheckCircle2, Eraser, Shuffle, XCircle } from "lucide-react";
 import FractionShape from "../../components/fractions/FractionShape";
 import FractionText from "../../components/fractions/FractionText";
@@ -34,6 +35,7 @@ export default function ShapesPanel() {
   }
 
   function surprise() {
+    track("fractions_surprise");
     const [n, d] = CHAPTER_FRACTIONS[Math.floor(Math.random() * CHAPTER_FRACTIONS.length)];
     const others = SIM_SHAPES.filter((s) => s.id !== shape);
     setShape(others[Math.floor(Math.random() * others.length)].id);
@@ -125,6 +127,7 @@ export default function ShapesPanel() {
               onValueChange={(v) => {
                 if (v[0] === undefined) return;
                 setMode(v[0] as Mode);
+                track("fractions_mode", { mode: v[0] === "colour" ? "I will colour" : "Show me" });
                 reset();
               }}
             >
@@ -191,7 +194,13 @@ export default function ShapesPanel() {
                 Coloured: {colouredCount} of {den} parts
               </p>
               <div className="flex gap-2">
-                <Button onClick={() => setChecked(true)} disabled={colouredCount === 0}>
+                <Button
+                  onClick={() => {
+                    setChecked(true);
+                    track("fractions_check", { shape, fraction: `${num}/${den}`, correct: colouredCount === num });
+                  }}
+                  disabled={colouredCount === 0}
+                >
                   Check
                 </Button>
                 <Button variant="outline" onClick={reset} disabled={colouredCount === 0}>

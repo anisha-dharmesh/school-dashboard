@@ -15,6 +15,7 @@ import { Progress } from "../../components/ui/progress";
 import { RadioGroup, RadioGroupItem } from "../../components/ui/radio-group";
 import { Solution } from "./ResultList";
 import QuestionFigure from "./QuestionFigure";
+import { track } from "../../lib/analytics";
 
 interface Props {
   subject: Subject;
@@ -31,6 +32,16 @@ export default function SessionPanel({ subject, chapter, queue, onFinish }: Prop
   const [startedAt] = useState(() => new Date().toISOString());
 
   function finish(finalResults: PracticeResult[]) {
+    const right = finalResults.filter((r) => r.ok).length;
+    track("practice_complete", {
+      subject: subject.name,
+      chapter: `Chapter ${chapter.number}: ${chapter.title}`,
+      questions: queue.length,
+      answered: finalResults.length,
+      correct: right,
+      score_pct: finalResults.length ? Math.round((right / finalResults.length) * 100) : 0,
+      finished_all: finalResults.length === queue.length,
+    });
     if (finalResults.length === 0) {
       onFinish(null);
       return;

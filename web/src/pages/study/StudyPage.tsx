@@ -14,6 +14,7 @@ import EmptyState from "../../components/ui/EmptyState";
 import SubjectBadge from "../../components/subjects/SubjectBadge";
 import { Checkbox } from "../../components/ui/checkbox";
 import SectionView, { MergedSectionView, type SectionMember } from "./SectionView";
+import { track } from "../../lib/analytics";
 
 // Sections are grouped into four parts, in this order; a part with no
 // sections in the chapter is left out.
@@ -178,7 +179,10 @@ function ChapterList({ subjectSlug }: { subjectSlug: string }) {
             <Button
               size="sm"
               disabled={picked.length < 2}
-              onClick={() => navigate(`/study/${subject.slug}?chapters=${picked.map((c) => c.slug).join(",")}`)}
+              onClick={() => {
+                track("study_together", { subject: subject.subject, chapters: picked.length });
+                navigate(`/study/${subject.slug}?chapters=${picked.map((c) => c.slug).join(",")}`);
+              }}
             >
               <Layers />
               Study together
@@ -209,6 +213,7 @@ function ChapterView({ subjectSlug, chapterSlug }: { subjectSlug: string; chapte
   return (
     <StudyContent
       key={chapterSlug}
+      context={{ subject: chapter.subject, chapter: chapter.chapter }}
       backTo={`/study/${subjectSlug}`}
       entries={[{ label: chapter.chapter, dot: CHAPTER_DOTS[0], sections: chapter.sections }]}
       header={
@@ -242,6 +247,7 @@ function CombinedView({ subjectSlug, slugs }: { subjectSlug: string; slugs: stri
   return (
     <StudyContent
       key={ordered.join(",")}
+      context={{ subject: subject.subject, chapter: `${built.length} chapters together` }}
       backTo={`/study/${subjectSlug}`}
       entries={built}
       header={
@@ -266,9 +272,23 @@ function CombinedView({ subjectSlug, slugs }: { subjectSlug: string; slugs: stri
 
 /** The study page body shared by one chapter and several together: Hide
  * answers switch, stat tiles, sticky section bar and the four parts. */
-function StudyContent({ backTo, header, entries }: { backTo: string; header: ReactNode; entries: Entry[] }) {
+function StudyContent({ backTo, header, entries, context }: { backTo: string; header: ReactNode; entries: Entry[]; context: { subject: string; chapter: string } }) {
   const [hide, setHide] = useState(false);
   const [active, setActive] = useState("learn");
+  // Analytics: each part (Learn, Practice, Write...) is reported once per visit
+  // when it is first scrolled to or tapped, to show how far revision goes.
+  const reached = useRef(new Set<string>());
+  const contextRef = useRef(context);
+  contextRef.current = context;
+  const reach = (part: string, how: "scroll" | "tap") => {
+    if (reached.current.has(part)) return;
+    reached.current.add(part);
+    track("study_part_view", { ...contextRef.current, part, how });
+  };
+  const changeHide = (on: boolean) => {
+    setHide(on);
+    track("study_hide_answers", { ...context, on });
+  };
   const combined = entries.length > 1;
 
   const parts = useMemo(
@@ -301,6 +321,7 @@ function StudyContent({ backTo, header, entries }: { backTo: string; header: Rea
           if (top !== undefined && top <= line) current = v;
         }
         setActive(current);
+        reach(current, "scroll");
       },
       { rootMargin: "-20% 0px -70% 0px" },
     );
@@ -312,6 +333,7 @@ function StudyContent({ backTo, header, entries }: { backTo: string; header: Rea
   }, [partValues]);
 
   const goTo = (value: string) => {
+    reach(value, "tap");
     setActive(value);
     lockUntil.current = Date.now() + 900;
     document.getElementById(`part-${value}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -327,7 +349,7 @@ function StudyContent({ backTo, header, entries }: { backTo: string; header: Rea
           </Button>
           <label className="flex min-h-11 cursor-pointer items-center gap-2.5 text-sm font-medium">
             Hide answers
-            <Switch checked={hide} onCheckedChange={setHide} aria-label="Hide answers" />
+            <Switch checked={hide} onCheckedChange={changeHide} aria-label="Hide answers" />
           </label>
         </div>
         {header}
