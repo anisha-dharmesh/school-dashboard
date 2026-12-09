@@ -1,0 +1,509 @@
+{
+  "subject": "Science",
+  "chapter": "The Solar System",
+  "term": "Term 2",
+  "number": 3,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "universe",
+            "satellites",
+            "meteoroids",
+            "comets",
+            "asteroids",
+            "telescope",
+            "orbit",
+            "Mercury",
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune",
+            "mantle",
+            "iron",
+            "magnesium",
+            "revolution",
+            "rotation",
+            "hemisphere",
+            "tilting"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "Universe",
+          "meaning": "The vast space that we see when we look up at the sky and everything in it is called the universe.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Solar System",
+          "meaning": "The Sun, the eight planets and their satellites (moons), and other heavenly bodies like comets and asteroids form the solar system.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Planets",
+          "meaning": "Planets are heavenly bodies that move in orbits around the Sun.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Satellites",
+          "meaning": "They are the small heavenly bodies that move around a planet.",
+          "sources": {
+            "notes": true
+          },
+          "example": "The Moon is the natural satellite of the Earth."
+        },
+        {
+          "word": "Rotation",
+          "meaning": "The spinning of the Earth on its own axis is called rotation.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Revolution",
+          "meaning": "The movement of the Earth around the Sun is called revolution.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Axis",
+          "meaning": "The axis is the imaginary line that passes through the centre of the Earth and comes out from the North Pole and South Pole.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Equator",
+          "meaning": "The equator is an imaginary line that divides the Earth into equal halves.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Orbit",
+          "meaning": "The fixed path a planet follows around the Sun.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Stars",
+          "meaning": "Big heavenly bodies having their own light. A star is a huge ball of gases.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Constellations",
+          "meaning": "Groups of stars forming patterns in the sky.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Craters",
+          "meaning": "Holes on the Moon's surface.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Phases of the Moon",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "The phases",
+          "lines": [
+            "New Moon: the Moon is not visible from the Earth because the side facing us is dark.",
+            "Waxing Crescent: only a small curved part of the Moon is visible.",
+            "Half Moon: only half of the Moon can be seen from the Earth.",
+            "Waxing Gibbous: a phase between half moon and full moon.",
+            "Full Moon: the whole Moon is fully visible and looks bright and round."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Layers of the Earth",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Three main layers",
+          "lines": [
+            "Crust: the outermost layer of the Earth. Its thickness varies from place to place.",
+            "Mantle: the middle layer lying between the crust and the core.",
+            "Core: outer core is made of liquid (molten) iron and nickel; inner core is a solid ball of metals like iron and nickel.",
+            "In the textbook diagram (Fig. A): P = Crust, Q = Mantle, R = Outer core, S = Inner core."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "The ___ is the natural satellite of the Earth.",
+              "answers": [
+                "Moon"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "___ is the smallest planet.",
+              "answers": [
+                "Mercury"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The Earth rotates from ___ on its axis.",
+              "answers": [
+                "west to east"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Places getting slanting sun rays at certain time of the year have ___.",
+              "answers": [
+                "winter"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Our solar system is in the ___ galaxy.",
+              "answers": [
+                "Milky Way"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The spinning of the Earth on its own axis is called ___.",
+              "answers": [
+                "rotation"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The movement of the Earth around the Sun in a fixed orbit is called ___.",
+              "answers": [
+                "revolution"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The Earth follows a fixed path around the Sun called ___.",
+              "answers": [
+                "orbit"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "A heavenly body that revolves around a planet is called a ___.",
+              "answers": [
+                "satellite"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Holes on the Moon's surface are called ___.",
+              "answers": [
+                "craters"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "___ are big heavenly bodies having their own light.",
+              "answers": [
+                "Stars"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Groups of stars forming patterns in the sky are called ___.",
+              "answers": [
+                "constellations"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Multiple Choice Questions",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "The planet now known as dwarf planet is",
+          "options": "(a) Mercury (b) Pluto (c) Mars",
+          "answer": "(b) Pluto",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The seasons on the Earth are caused due to",
+          "options": "(a) the Earth's rotation and revolution (b) the Earth's revolution and the tilt of the axis (c) the Earth's rotation and the tilt of the axis",
+          "answer": "(b) the Earth's revolution and the tilt of the axis",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "How many times does the Earth rotate on its axis in one day and one night?",
+          "options": "(a) Once (b) Twice (c) 365 times",
+          "answer": "(a) Once",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Ankit sees a big bright object in the sky through a telescope. It is the largest planet and has the greatest number of moons. Which planet does Ankit spot?",
+          "options": "(a) Neptune (b) Jupiter (c) Saturn",
+          "answer": "(b) Jupiter",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The closest planet to Jupiter is",
+          "options": "(a) Earth (b) Venus (c) Mars",
+          "answer": "(c) Mars",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Gaurav wants to find the north direction during the night. He looks at the position of the",
+          "options": "(a) Ursa Major (b) Pole Star (c) Orion",
+          "answer": "(b) Pole Star",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The Earth completes one revolution in",
+          "options": "(a) 366 days and 12 hours (b) 365 days and 6 hours (c) 365 days and 4 hours",
+          "answer": "(b) 365 days and 6 hours",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Riddles & Very Short Answers",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "I am a big round ball up high, to me no one can fly. Day and night, I give you light; without me, it would be dark as night. Who am I?",
+          "answer": "The Sun",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "I am the closest planet to the Sun, with a fiery surface. My name starts with the letter 'M'. Which planet am I?",
+          "answer": "Mercury",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "What are stars?",
+          "answer": "A star is a huge ball of gases.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "answer": "Mercury",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Name the planet with rings shown in the textbook picture.",
+          "answer": "Saturn",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Short Answer Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "How many types of movements does the Earth have? Give one effect of each.",
+          "answer": [
+            "The Earth shows two types of movements: rotation and revolution.",
+            "Rotation causes day and night.",
+            "Revolution causes seasons."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Moon is not a star, still it gives us light. How?",
+          "answer": "The Moon is not a star. It shines because it reflects the Sun's light.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Differentiate between rotation and revolution of the Earth. List two differences.",
+          "compare": {
+            "columns": [
+              "Rotation",
+              "Revolution"
+            ],
+            "rows": [
+              [
+                "Rotation is the Earth spinning around its own axis.",
+                "Revolution is the Earth moving around the Sun."
+              ],
+              [
+                "It takes about 24 hours for one complete rotation.",
+                "It takes about 365 days 6 hours for one complete revolution."
+              ]
+            ]
+          },
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why does the Sun appear to rise in the east and set in the west?",
+          "answer": "The Sun appears to rise in the east and set in the west because the Earth rotates from west to east. So, as the Earth turns, it seems like the Sun is moving across the sky.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The Sun is also a star but it looks very big as compared to other stars. Why?",
+          "answer": "The Sun looks bigger than other stars because it is much closer to the Earth than other stars.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Long Answer Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Describe the three layers of the Earth.",
+          "answer": [
+            "The Earth has three main layers.",
+            "Crust: the outermost layer of the Earth. Its thickness varies from place to place.",
+            "Mantle: the middle layer lying between the crust and the core of the Earth.",
+            "Core: the outer core is made of liquid (molten) iron and nickel. The inner core is a solid ball of metals like iron and nickel."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What causes day and night? Explain with the help of a diagram.",
+          "answer": [
+            "Day and night are caused by the Earth's rotation on its axis.",
+            "As the Earth rotates, the part of the Earth facing the Sun receives sunlight and has day.",
+            "The other half of the Earth, away from the Sun, doesn't receive any sunlight and is in darkness. So it has night.",
+            "Diagram: draw the Sun on one side and the Earth with the half facing the Sun light and the other half dark, with an arrow showing it spinning."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What would happen if there would be single season on the Earth?",
+          "answer": "If the Earth had only one season, the weather would stay the same all year. Plants and animals that depend on different seasons would not grow or live normally, and we would wear the same types of clothes throughout the year.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Application Based Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Vrinda is a rich woman. She wants to live on a different planet like Mercury. Is it possible for her to live on Mercury? Why/Why not?",
+          "answer": [
+            "Vrinda cannot live on Mercury because:",
+            "1. Mercury is too hot during the day and too cold at night, making it difficult for humans to live there.",
+            "2. Mercury doesn't have any air and water."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

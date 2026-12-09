@@ -1,0 +1,231 @@
+{
+  "subject": "Computer Science",
+  "chapter": "The Magic of Repeating Steps",
+  "term": "Term 2",
+  "number": 6,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "loop",
+            "repeat",
+            "set width",
+            "random",
+            "button",
+            "pattern",
+            "minimize",
+            "smarter"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Key Ideas",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "Loop",
+          "meaning": "A loop is a coding tool that tells the computer to do something repeatedly.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Repeat block",
+          "meaning": "The Repeat block repeats instructions a specified number of times.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Random color",
+          "meaning": "Before drawing each line we set a random color for the pencil, so every time we click Run we get different colors of lines.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Drawing a star",
+          "meaning": "We can draw a star by looping \"move forward\" and \"turn right by 144 degrees\".",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the Blanks",
+      "type": "fib",
+      "note": "Hints: repeat | Loops | star | loop | random color",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "We use a loop block to ___ it.",
+              "answers": [
+                "repeat"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Instead of writing the same instruction again and again, we use a ___ block.",
+              "answers": [
+                "loop"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Before drawing each line, we set a ___ for the pencil.",
+              "answers": [
+                "random color"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Every time we click the \"Run\" button, we get ___ colors of lines.",
+              "answers": [
+                "different"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "A ___ is a coding tool that tells the computer to do something repeatedly.",
+              "answers": [
+                "loop"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "___ help us save time, make our code clean, and easy to read.",
+              "answers": [
+                "Loops"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The ___ block allows us to repeat a set of steps a specified number of times.",
+              "answers": [
+                "repeat"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "In the Artist Lab activity, we draw 5 lines by using a loop with a ___ each time.",
+              "answers": [
+                "random color"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "We can draw a ___ by looping \"move forward\" and \"turn right by 144 degrees.\"",
+              "answers": [
+                "star"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Loops increase the number of code blocks.",
+          "answer": false,
+          "sources": {
+            "notes": true
+          },
+          "explanation": "Loops reduce the number of code blocks, because we don't write the same block again and again."
+        },
+        {
+          "statement": "Loops make code messy and hard to read.",
+          "answer": false,
+          "sources": {
+            "notes": true
+          },
+          "explanation": "Loops keep code clean and easy to read."
+        },
+        {
+          "statement": "The \"repeat\" loop block allows us to repeat a set of steps a specified number of times.",
+          "answer": true,
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Answer the Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "What is a loop?",
+          "answer": "A loop is a coding tool that tells the computer to do something repeatedly.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why do we use loops in coding?",
+          "answer": "We use loops in coding to save time, to keep code clean and easy to read.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Give two real-life examples of repeating.",
+          "answer": [
+            "Brushing teeth (left-right-left)",
+            "Walking (left foot, right foot)"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What does the Repeat block do?",
+          "answer": "The Repeat block repeats instructions a specified number of times.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What happens every time we click the \"Run\" button?",
+          "answer": "Every time we click the \"Run\" button, we get different colors of lines.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

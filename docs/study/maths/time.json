@@ -1,0 +1,408 @@
+{
+  "subject": "Maths",
+  "chapter": "Time",
+  "term": "Term 2",
+  "number": 6,
+  "tests": [],
+  "sections": [
+    {
+      "title": "Remember",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "a.m. and p.m.",
+          "lines": [
+            "a.m. (ante meridiem): the time between 12 midnight and 12 noon.",
+            "p.m. (post meridiem): the time between 12 noon and 12 midnight.",
+            "12 o'clock in the day is noon; 12 o'clock at night is midnight."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "heading": "Reading time to 5 minutes",
+          "lines": [
+            "The clock has 12 numbers. Each number on the dial stands for 5 minutes for the minute hand.",
+            "1 × 5 = 5 min, 2 × 5 = 10 min, 3 × 5 = 15 min, 4 × 5 = 20 min, 5 × 5 = 25 min, 6 × 5 = 30 min",
+            "7 × 5 = 35 min, 8 × 5 = 40 min, 9 × 5 = 45 min, 10 × 5 = 50 min, 11 × 5 = 55 min, 12 × 5 = 60 min"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "heading": "'Past' and 'to' the hour",
+          "lines": [
+            "When the minute hand is on the right side of the clock (12 to 6), we say 'past the hour'.",
+            "When the minute hand is on the left side of the clock (6 to 12), we say 'to the hour'.",
+            "Minute hand at 1: five minutes past. At 2: 10 minutes past. At 3: quarter past. At 4: 20 minutes past. At 5: 25 minutes past. At 6: half past.",
+            "Minute hand at 7: 25 minutes to. At 8: 20 minutes to. At 9: quarter to. At 10: 10 minutes to. At 11: five minutes to. At 12: o'clock."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Conversion Table",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Units of time",
+          "lines": [
+            "1 hour = 60 minutes",
+            "1 day = 24 hours",
+            "1 week = 7 days",
+            "1 month = 30 days",
+            "1 year = 12 months",
+            "1 year = 365 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "heading": "How to convert",
+          "lines": [
+            "Multiply the bigger unit by the number it equals, then add the smaller unit.",
+            "Example: 2 hours 30 minutes = (2 × 60) minutes + 30 minutes = 120 + 30 = 150 minutes"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "1 hour = ___ minutes",
+              "answers": [
+                "60"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "1 day = ___ hours",
+              "answers": [
+                "24"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "1 week = ___ days",
+              "answers": [
+                "7"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "1 year = ___ months",
+              "answers": [
+                "12"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "1 year = ___ days",
+              "answers": [
+                "365"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "1 month = ___ days",
+              "answers": [
+                "30"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The time between 12 midnight and 12 noon is written as ___.",
+              "answers": [
+                "a.m."
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The time between 12 noon and 12 midnight is written as ___.",
+              "answers": [
+                "p.m."
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "When the minute hand is at 3, it is quarter ___ the hour.",
+              "answers": [
+                "past"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "When the minute hand is at 9, it is quarter ___ the hour.",
+              "answers": [
+                "to"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exercise 3: Hours into Minutes (pg 131)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "In a cricket match, Sachin batted for 2 hours 30 minutes. How many minutes did he bat for?",
+          "answer": [
+            "2 hours 30 minutes = (2 × 60) minutes + 30 minutes",
+            "= 120 minutes + 30 minutes = 150 minutes",
+            "Sachin batted for 150 minutes."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Reshma spent 1 hour 15 minutes in the market. How many minutes did she spend in the market?",
+          "answer": [
+            "1 hour 15 minutes = 60 minutes + 15 minutes = 75 minutes",
+            "Reshma spent 75 minutes in the market."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 4: Days into Hours (pg 132)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "A truck takes 2 days 3 hours to reach Hyderabad from Chandigarh. How many hours does it take in total?",
+          "answer": [
+            "2 days 3 hours = (2 × 24) hours + 3 hours",
+            "= 48 hours + 3 hours = 51 hours",
+            "The truck takes 51 hours."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Komal stayed with her grandparents for 5 days 12 hours. How many hours did she spend with her grandparents?",
+          "answer": [
+            "5 days 12 hours = (5 × 24) hours + 12 hours",
+            "= 120 hours + 12 hours = 132 hours",
+            "Komal spent 132 hours with her grandparents."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 6: Years into Months and Days (pg 134)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Convert into months: 6 years",
+          "answer": "6 × 12 months = 72 months",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into months: 9 years",
+          "answer": "9 × 12 months = 108 months",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into months: 7 years 6 months",
+          "answer": [
+            "(7 × 12) months + 6 months",
+            "= 84 months + 6 months = 90 months"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into months: 10 years 4 months",
+          "answer": [
+            "(10 × 12) months + 4 months",
+            "= 120 months + 4 months = 124 months"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 3 years",
+          "answer": "3 × 365 days = 1095 days",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 8 years",
+          "answer": "8 × 365 days = 2920 days",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 1 year 27 days",
+          "answer": [
+            "365 days + 27 days = 392 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 4 years 150 days",
+          "answer": [
+            "(4 × 365) days + 150 days",
+            "= 1460 days + 150 days = 1610 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Rajat is 8 years and 4 months old. What is his age in months?",
+          "answer": [
+            "8 years 4 months = (8 × 12) months + 4 months",
+            "= 96 months + 4 months = 100 months",
+            "Rajat is 100 months old."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The construction of a flyover was completed in 4 years 25 days. How many days were taken to complete the construction?",
+          "answer": [
+            "4 years 25 days = (4 × 365) days + 25 days",
+            "= 1460 days + 25 days = 1485 days",
+            "It took 1485 days."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 7: Weeks and Months into Days (pg 135)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Convert into days: 6 weeks",
+          "answer": "6 × 7 days = 42 days",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 9 weeks 3 days",
+          "answer": [
+            "(9 × 7) days + 3 days = 63 days + 3 days = 66 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 12 weeks 2 days",
+          "answer": [
+            "(12 × 7) days + 2 days = 84 days + 2 days = 86 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 7 months",
+          "answer": "7 × 30 days = 210 days",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 8 months 20 days",
+          "answer": [
+            "(8 × 30) days + 20 days = 240 days + 20 days = 260 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Convert into days: 11 months 15 days",
+          "answer": [
+            "(11 × 30) days + 15 days = 330 days + 15 days = 345 days"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "The school holidays are for 8 weeks 2 days. For how many days are the holidays?",
+          "answer": [
+            "8 weeks 2 days = (8 × 7) days + 2 days",
+            "= 56 days + 2 days = 58 days",
+            "The holidays are for 58 days."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Ratna's brother is 6 months old. How many days old is Ratna's brother?",
+          "answer": [
+            "6 months = (6 × 30) days = 180 days",
+            "Ratna's brother is 180 days old."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

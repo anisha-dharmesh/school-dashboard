@@ -75,6 +75,20 @@
           "tests": []
         },
         {
+          "slug": "mowglis-brothers",
+          "title": "Mowgli's Brothers",
+          "term": "Term 2",
+          "number": 5,
+          "tests": []
+        },
+        {
+          "slug": "mothers-are-for",
+          "title": "Mothers Are For...",
+          "term": "Term 2",
+          "number": 6,
+          "tests": []
+        },
+        {
           "slug": "a-good-boy",
           "title": "A Good Boy (Poem)",
           "term": "Term 2",
@@ -156,6 +170,13 @@
           ]
         },
         {
+          "slug": "deenbandhu",
+          "title": "दीनबंधु एंड्रयूज़",
+          "term": "Term 2",
+          "number": 10,
+          "tests": []
+        },
+        {
           "slug": "chumbak",
           "title": "चुंबक का पहाड़",
           "term": "Term 2",
@@ -194,6 +215,20 @@
           "title": "चतुर न्यायाधीश",
           "term": "Term 2",
           "number": 10,
+          "tests": []
+        },
+        {
+          "slug": "pohe-karu",
+          "title": "पोहे करू",
+          "term": "Term 2",
+          "number": 11,
+          "tests": []
+        },
+        {
+          "slug": "aaple-madatnis",
+          "title": "आपले मदतनीस",
+          "term": "Term 2",
+          "number": null,
           "tests": []
         },
         {
@@ -243,6 +278,13 @@
           "term": "Term 2",
           "number": 2,
           "tests": []
+        },
+        {
+          "slug": "time",
+          "title": "Time",
+          "term": "Term 2",
+          "number": 6,
+          "tests": []
         }
       ]
     },
@@ -289,6 +331,13 @@
           "title": "Weather, Seasons and Clothing",
           "term": "Term 2",
           "number": 2,
+          "tests": []
+        },
+        {
+          "slug": "solar-system",
+          "title": "The Solar System",
+          "term": "Term 2",
+          "number": 3,
           "tests": []
         }
       ]
@@ -357,6 +406,13 @@
           "term": "Term 2",
           "number": 3,
           "tests": []
+        },
+        {
+          "slug": "living-and-working-together",
+          "title": "Living and Working Together",
+          "term": "Term 2",
+          "number": 4,
+          "tests": []
         }
       ]
     },
@@ -376,6 +432,13 @@
           "title": "Robotics: Motors",
           "term": "Term 2",
           "number": 5,
+          "tests": []
+        },
+        {
+          "slug": "repeating-steps",
+          "title": "The Magic of Repeating Steps",
+          "term": "Term 2",
+          "number": 6,
           "tests": []
         }
       ]

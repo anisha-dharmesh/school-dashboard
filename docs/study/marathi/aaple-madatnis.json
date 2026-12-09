@@ -1,0 +1,168 @@
+{
+  "subject": "Marathi",
+  "chapter": "आपले मदतनीस",
+  "term": "Term 2",
+  "number": null,
+  "tests": [],
+  "sections": [
+    {
+      "title": "मदतनीस आणि त्यांचे काम",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "वकील (Lawyer)",
+          "meaning": "न्याय देतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे वकील. मी न्याय देतो."
+        },
+        {
+          "word": "पोलीस (Police)",
+          "meaning": "चोरांना पकडतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे पोलीस. मी चोरांना पकडतो."
+        },
+        {
+          "word": "शिक्षक (Teacher)",
+          "meaning": "मुलांना शिकवतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे शिक्षिका. मी मुलांना शिकवते."
+        },
+        {
+          "word": "डॉक्टर (Doctor)",
+          "meaning": "आजार बरे करतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे डॉक्टर. मी आजार बरे करतो."
+        },
+        {
+          "word": "पायलट / वैमानिक (Pilot)",
+          "meaning": "विमान चालवतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे पायलट (वैमानिक). मी विमान चालवतो."
+        },
+        {
+          "word": "सैनिक (Soldier)",
+          "meaning": "देशाचे रक्षण करतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे सैनिक. मी शत्रूपासून देशाचे रक्षण करतो."
+        },
+        {
+          "word": "पोस्टमन (Postman)",
+          "meaning": "पत्र पोहचवतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे पोस्टमन. मी पत्र पोहचवतो."
+        },
+        {
+          "word": "शेतकरी (Farmer)",
+          "meaning": "धान्य पिकवतो.",
+          "sources": {
+            "notes": true
+          },
+          "example": "मी आहे शेतकरी. मी धान्य पिकवतो."
+        }
+      ]
+    },
+    {
+      "title": "कोण आहे?",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "मी न्याय देतो.",
+          "answer": "वकील",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी चोरांना पकडतो.",
+          "answer": "पोलीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी मुलांना शिकवते.",
+          "answer": "शिक्षिका / शिक्षक",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी आजार बरे करतो.",
+          "answer": "डॉक्टर",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी विमान चालवतो.",
+          "answer": "पायलट (वैमानिक)",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी शत्रूपासून देशाचे रक्षण करतो.",
+          "answer": "सैनिक",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी पत्र पोहचवतो.",
+          "answer": "पोस्टमन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "मी धान्य पिकवतो.",
+          "answer": "शेतकरी",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "वाचन आणि समजा",
+      "type": "qa",
+      "items": [
+        {
+          "question": "आपले मदतनीस म्हणजे कोण?",
+          "answer": "आपले मदतनीस म्हणजे ते लोक जे आपल्याला समाजातील इतर लोकांना मदत करतात.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "आपले मदतनीस कुठे असू शकतात?",
+          "answer": "ते आपल्या शाळेत, रुग्णालयात, रस्त्यावर, सार्वजनिक ठिकाणी किंवा शेजारी असू शकतात.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "त्यांचे कार्य का महत्त्वाचे आहे?",
+          "answer": "त्यांचे कार्य समाजाला एकत्र आणण्यासाठी, लोकांची काळजी घेण्यासाठी आणि आपसात एकमेकांची मदत करण्यासाठी महत्त्वाचे आहे.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

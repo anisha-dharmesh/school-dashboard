@@ -1,0 +1,616 @@
+{
+  "subject": "English",
+  "chapter": "Mowgli's Brothers",
+  "term": "Term 2",
+  "number": 5,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "entrance",
+            "trouble",
+            "rivals",
+            "hunt",
+            "leap",
+            "barely",
+            "appears",
+            "dangerous",
+            "council",
+            "recognise"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Word Meanings & Sentences",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "leaps up",
+          "meaning": "to jump up quickly or suddenly",
+          "sources": {
+            "notes": true
+          },
+          "example": "The cat leaps up onto the wall."
+        },
+        {
+          "word": "council",
+          "meaning": "a group of people who are chosen or elected to make decisions or give advice",
+          "sources": {
+            "notes": true
+          },
+          "example": "The village council met to discuss the water problem."
+        },
+        {
+          "word": "discover",
+          "meaning": "find out",
+          "sources": {
+            "notes": true
+          },
+          "example": "She will discover a beautiful garden behind the house."
+        },
+        {
+          "word": "recognise",
+          "meaning": "to identify someone or something as already known or seen before",
+          "sources": {
+            "notes": true
+          },
+          "example": "He recognised the song as soon as it started playing."
+        },
+        {
+          "word": "entrance",
+          "meaning": "a way or opening to enter a place",
+          "sources": {
+            "notes": true
+          },
+          "example": "The entrance to the park is near the bus stop."
+        }
+      ]
+    },
+    {
+      "title": "Multiple Choice Questions",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Who demanded the man's cub from Mother Wolf?",
+          "options": "(a) Father Wolf (b) Tabaqui, the jackal (c) Shere Khan",
+          "answer": "(c) Shere Khan",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "How did Mother Wolf respond to Shere Khan's demand?",
+          "options": "(a) She gave up and handed over the man's cub. (b) She fought with Shere Khan to protect the man's cub. (c) She got angry and took the man's cub as her own.",
+          "answer": "(c) She got angry and took the man's cub as her own.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "A: The Council Rock decided that Mowgli, the man's cub, would become part of the Wolf Pack. B: The Council Rock was where important decisions were made and they determined that Mowgli should be accepted and raised as a part of the Wolf Pack.",
+          "options": "(a) Both A and B are true and B explains A. (b) Both A and B are true and B doesn't explain A. (c) Both A and B are false.",
+          "answer": "(a) Both A and B are true and B explains A.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Match the Following",
+      "type": "match",
+      "sets": [
+        {
+          "label": "Read and Answer",
+          "columns": [
+            "Column A",
+            "Column B"
+          ],
+          "pairs": [
+            {
+              "left": "(a) Who lived in the Seeonee Hills?",
+              "right": "(ii) Father Wolf, Mother Wolf and their cubs"
+            },
+            {
+              "left": "(b) Where did Shere Khan live?",
+              "right": "(iii) near the Waingunga River"
+            },
+            {
+              "left": "(c) What did Father and Mother Wolf hear?",
+              "right": "(iv) an angry cry of the tiger"
+            },
+            {
+              "left": "(d) Where was Mowgli taken during the full moon?",
+              "right": "(i) Council Rock"
+            }
+          ],
+          "answerLine": "a–ii, b–iii, c–iv, d–i"
+        },
+        {
+          "label": "Short Forms",
+          "columns": [
+            "Words",
+            "Short form"
+          ],
+          "pairs": [
+            {
+              "left": "1. do not",
+              "right": "(e) don't"
+            },
+            {
+              "left": "2. he will",
+              "right": "(d) he'll"
+            },
+            {
+              "left": "3. we are",
+              "right": "(b) we're"
+            },
+            {
+              "left": "4. were not",
+              "right": "(c) weren't"
+            },
+            {
+              "left": "5. will not",
+              "right": "(a) won't"
+            }
+          ],
+          "answerLine": "1–e, 2–d, 3–b, 4–c, 5–a"
+        }
+      ]
+    },
+    {
+      "title": "Answer the Following Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Why do you think the wolves did not trust Tabaqui, the jackal?",
+          "answer": "The wolves didn't trust Tabaqui the jackal because he often caused trouble for them and their rivals, making them believe he might be harmful.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why did Shere Khan want the man's cub?",
+          "answer": "Shere Khan wanted the man's cub because he thought Mowgli could challenge his power in the jungle.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why do you think the wolves accepted Mowgli as a part of their pack?",
+          "answer": "The wolves accepted Mowgli as a part of their pack because they saw that he needed protection and care. They believed in the law of the jungle, which meant taking care of the cubs.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reference to Context",
+      "type": "qa",
+      "note": "\"Suddenly something appeared at the entrance of the cave. It was Shere Khan.\"",
+      "items": [
+        {
+          "question": "Who appeared suddenly at the entrance of the cave?",
+          "answer": "Shere Khan appeared suddenly at the entrance of the cave.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Describe its appearance.",
+          "answer": "Shere Khan was big and dark.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What happened next?",
+          "answer": "Shere Khan moved away because he knew Mother Wolf could get angry.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Grammar Notes",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Adverbs",
+          "lines": [
+            "Adverbs tell us how an action is done.",
+            "Examples: The wolves' cubs are talking loudly. Father Wolf is running fast. The wolves clapped happily."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "heading": "Interjections",
+          "lines": [
+            "Interjections are words that express sudden, strong feelings.",
+            "Examples: Oh, I was shocked! Hurrah, India has won the match!",
+            "Interjections from the box: ouch, bravo, alas, hurrah, oh (but, or, and are NOT interjections)."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "label": "Full forms",
+          "items": [
+            {
+              "template": "You aren't disturbing the children. → You ___ disturbing the children.",
+              "answers": [
+                "are not"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Don't cry in anger. → ___ cry in anger.",
+              "answers": [
+                "Do not"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "You haven't taken permission to take the cub away. → You ___ taken permission to take the cub away.",
+              "answers": [
+                "have not"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "\"I can't do this,\" said Mowgli. → \"I ___ do this,\" said Mowgli.",
+              "answers": [
+                "cannot"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        },
+        {
+          "label": "Adverbs (angrily, swiftly, beautifully, eagerly, happily)",
+          "items": [
+            {
+              "template": "The Wolves' cubs and Mowgli played in the rain ___.",
+              "answers": [
+                "happily"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mowgli's grandparents were ___ waiting for him.",
+              "answers": [
+                "eagerly"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The Mother Wolf shut the door on Shere Khan ___.",
+              "answers": [
+                "angrily"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Shere Khan ran ___ and caught the prey.",
+              "answers": [
+                "swiftly"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "He played the flute ___.",
+              "answers": [
+                "beautifully"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        },
+        {
+          "label": "Crossword clues",
+          "items": [
+            {
+              "template": "Shere Khan ___ troubled the animals.",
+              "answers": [
+                "always"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "He came to meet me ___.",
+              "answers": [
+                "today"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "I watch news ___.",
+              "answers": [
+                "daily"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "You are talking ___.",
+              "answers": [
+                "loudly"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Don't drive ___.",
+              "answers": [
+                "fast"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Look ___ and close your eyes.",
+              "answers": [
+                "up"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        },
+        {
+          "label": "Listen: the tahr",
+          "items": [
+            {
+              "template": "A tahr is a ___ goat.",
+              "answers": [
+                "mountain"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "It lives high up in the ___.",
+              "answers": [
+                "Himalayas"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "It has long hair, especially around the ___ and ___.",
+              "answers": [
+                "neck",
+                "shoulders"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "The hair on its body is ___.",
+              "answers": [
+                "reddish brown"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Its horns are ___ backwards.",
+              "answers": [
+                "curved"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Its ears are ___ and ___.",
+              "answers": [
+                "straight",
+                "narrow"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Circle the Adverb",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Shere Khan is roaming outside the jungle.",
+          "answer": "outside",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Shere Khan ran fast to catch Mowgli.",
+          "answer": "fast",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "We are waiting here.",
+          "answer": "here",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Speak loudly.",
+          "answer": "loudly",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Happy or Sad?",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Oh, Mowgli has lost his parents in the jungle!",
+          "answer": "Sad",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Bravo, Mother Wolf saved Mowgli!",
+          "answer": "Happy",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Wow, this is beautiful!",
+          "answer": "Happy",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Ouch, you have stepped on my foot!",
+          "answer": "Sad",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add 'ly' and Name the Worker",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "nice + ly",
+          "answer": "nicely",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "quick + ly",
+          "answer": "quickly",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "sad + ly",
+          "answer": "sadly",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "quiet + ly",
+          "answer": "quietly",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "happy + ly",
+          "answer": "happily",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "gentle + ly",
+          "answer": "gently",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Who paints buildings and walls?",
+          "answer": "Painter",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Who flies an aeroplane?",
+          "answer": "Pilot",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Who makes objects out of wood?",
+          "answer": "Carpenter",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "Who makes us laugh?",
+          "answer": "Clown",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

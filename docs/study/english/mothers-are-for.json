@@ -1,0 +1,287 @@
+{
+  "subject": "English",
+  "chapter": "Mothers Are For...",
+  "term": "Term 2",
+  "number": 6,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "folks",
+            "snuggle",
+            "nursing",
+            "aches",
+            "cuddling",
+            "weep",
+            "pushing",
+            "glad"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rhyming Words",
+      "type": "block",
+      "layout": "list",
+      "note": "The poem follows a continuous rhyming pattern at the end of the lines.",
+      "items": [
+        {
+          "heading": "Rhyming words",
+          "lines": [
+            "bad – glad",
+            "jokes – folks",
+            "ring – swing"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Word Meanings & Sentences",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "cuddling",
+          "meaning": "holding somebody close in arms",
+          "sources": {
+            "notes": true
+          },
+          "example": "Grandma was cuddling me when I was sad."
+        },
+        {
+          "word": "aches",
+          "meaning": "pains or hurts in some part of the body",
+          "sources": {
+            "notes": true
+          },
+          "example": "My back aches from sitting for a long time."
+        },
+        {
+          "word": "weep",
+          "meaning": "to cry out of sadness",
+          "sources": {
+            "notes": true
+          },
+          "example": "The little girl began to weep when she lost her toy."
+        },
+        {
+          "word": "folks",
+          "meaning": "people in general",
+          "sources": {
+            "notes": true
+          },
+          "example": "The folks in our neighbourhood are helpful."
+        }
+      ]
+    },
+    {
+      "title": "Complete the Lines",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "Mothers are ___ / At your favourite jokes.",
+              "answers": [
+                "for laughing"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mothers are for laughing / At your ___.",
+              "answers": [
+                "favourite jokes"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mothers are ___ / Get on with other folks.",
+              "answers": [
+                "for helping you"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mothers are for helping you / Get on ___.",
+              "answers": [
+                "with other folks"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mothers are for loving you / If you're good or ___.",
+              "answers": [
+                "bad"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "Mothers are for pushing / When you're on a ___.",
+              "answers": [
+                "swing"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Match the Following",
+      "type": "match",
+      "sets": [
+        {
+          "label": "Match Column A with the pictures in Column B",
+          "columns": [
+            "Column A",
+            "Column B (picture)"
+          ],
+          "pairs": [
+            {
+              "left": "(a) Mothers are for baking yummy birthday cakes.",
+              "right": "(ii) Family with a birthday cake"
+            },
+            {
+              "left": "(b) Mothers are for cuddling when you have to weep.",
+              "right": "(iii) Mother hugging a crying child"
+            },
+            {
+              "left": "(c) Mothers are for covering you when you fall asleep.",
+              "right": "(i) Mother tucking a sleeping child in bed"
+            }
+          ],
+          "answerLine": "a–ii, b–iii, c–i"
+        }
+      ]
+    },
+    {
+      "title": "Tick the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Mothers are for loving you, but sometimes they scold you too. Why do you think they do so?",
+          "options": "(a) They don't love you and don't want to protect you. (b) They like to do so, as it is their hobby. (c) They love you and therefore, want to protect you and make you do correct things.",
+          "answer": "(c) They love you and therefore, want to protect you and make you do correct things.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why do you think that mother's love is important for us?",
+          "options": "(a) It helps us grow and feel loved. (b) It only matters when our mothers do not scold us. (c) It is not important at all.",
+          "answer": "(a) It helps us grow and feel loved.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "My Mother Is a Mountain of Love",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "My Mother loves to say ...",
+          "answer": "encouraging words",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "My Mother scolds me when ...",
+          "answer": "I make mistakes",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "My Mother cuddles me when ...",
+          "answer": "I'm sad",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Answer the Following Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "What does the poet say mothers are for?",
+          "answer": "The poet says mothers are for loving, caring and helping their children.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "How does a mother show her love?",
+          "answer": "A mother shows her love by hugging, comforting and taking care of her children.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What lesson do we learn from the poem?",
+          "answer": "We learn that mothers are kind, loving and always there to support us.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Write four things that you do for your mother.",
+          "answer": "I help my mother in the kitchen, make cards and gifts for her, I listen to her and make her smile.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Find two more examples of rhyming words from the poem.",
+          "answer": [
+            "ring – swing",
+            "bad – glad (and jokes – folks)"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "HOTS",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Why do you think it is important to show love and appreciation to our mothers?",
+          "answer": "It's important to show love and appreciation to our mothers because they work hard to take care of us, and by expressing our gratitude we make them feel valued and happy.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

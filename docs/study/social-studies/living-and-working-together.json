@@ -1,0 +1,263 @@
+{
+  "subject": "Social Studies",
+  "chapter": "Living and Working Together",
+  "term": "Term 2",
+  "number": 4,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "occupation",
+            "interest",
+            "capability",
+            "community",
+            "stethoscope",
+            "thermometer",
+            "medicines",
+            "vaccinate",
+            "properties",
+            "soldiers",
+            "military",
+            "sacrifice",
+            "electrician",
+            "plumber",
+            "vacuum",
+            "barber",
+            "immediately",
+            "carpenter",
+            "sweepers",
+            "labourers",
+            "compulsory",
+            "education"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "A ___ makes our lessons interesting.",
+              "answers": [
+                "teacher"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "A ___ helps to protect our lives.",
+              "answers": [
+                "policeman"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "___ are a part of the military.",
+              "answers": [
+                "Soldiers"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "A ___ helps to repair leakages.",
+              "answers": [
+                "plumber"
+              ],
+              "sources": {
+                "notes": true
+              }
+            },
+            {
+              "template": "A ___ brings letters and money orders.",
+              "answers": [
+                "postman"
+              ],
+              "sources": {
+                "notes": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Name the Community Helpers",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "They treat us when we fall sick.",
+          "answer": "Doctor",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "They are skilled to fit wires and switches.",
+          "answer": "Electrician",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "They risk their lives to save people from fire.",
+          "answer": "Fireman",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "prompt": "They help us to keep our surroundings clean.",
+          "answer": "Garbage Picker",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Definitions",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "Occupation",
+          "meaning": "Any work that is done by a person to earn money is called an occupation.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Child Labour",
+          "meaning": "Working of children below the age of 14 years as labourers is known as child labour.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "Dignity of Labour",
+          "meaning": "When we respect the workers and their work, it is known as the dignity of labour.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Write Short Answers",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Who are community helpers?",
+          "answer": [
+            "Community helpers are people who perform specific jobs and provide important services to the community. They are paid for the work they do.",
+            "For example: Doctor, Farmer, Postman."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Name any six community helpers.",
+          "answer": "Electrician, Barber, Plumber, Soldier, Policeman, Teacher",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What does the dignity of a labour mean?",
+          "answer": [
+            "We must respect all workers and the work they do.",
+            "When we respect the workers and their work, it is known as the dignity of labour."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Answer the Following Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "What is the duty of a policeman/policewoman?",
+          "answer": "Their duty is to catch thieves, robbers and people who break laws. They protect our lives and property. They also maintain law and order.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What are the duties of a fireman?",
+          "answer": "A fireman's duty is to respond immediately in case of emergency situations and save lives from burning and collapsed buildings. He also needs to provide first-aid before the medical help arrives.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "How does a soldier play an important role in our lives?",
+          "answer": "A soldier protects our country. They fight bravely and even sacrifice their lives to keep us safe.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why should we show respect for all kinds of works and labours?",
+          "answer": [
+            "Community helpers help us to live comfortably. We depend on each other to live in a good environment. So everyone's work is important as every job requires hard work.",
+            "That is why we must show respect for all kinds of works and labours."
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why should we say 'NO' to child labour?",
+          "answer": "We must say 'NO' to child labour because children are supposed to learn and go to school instead of working. They must be educated for a brighter future.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "In your class, there is a boy whose father works in the school as an electrician. Some of your classmates do not like to play with him or talk to him. Do you think this kind of behaviour is good? Why and why not?",
+          "answer": "No, this behaviour is not good. We should treat everyone with respect. A child must not be judged by his father's job, who is working hard. We should include him and be friendly because all students are equal.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Application Based Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "State some measures that should be taken to stop child labour in your locality.",
+          "answer": [
+            "Spread awareness in the neighbourhood about why children should not work.",
+            "Inform local authorities if we see any child being forced to work.",
+            "Be kind and supportive to children from difficult backgrounds and motivate them to study."
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}
