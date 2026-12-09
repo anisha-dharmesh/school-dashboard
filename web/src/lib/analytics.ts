@@ -13,6 +13,20 @@ export function track(event: string, params: Params = {}): void {
   window.gtag?.("event", event, params);
 }
 
+let tagLoaded = false;
+
+/** Load the Google tag once. window.gtag only exists on the live site (index.html
+ * defines it there), so this does nothing on localhost. Called after the first
+ * page title is set; events tracked before then wait in dataLayer. */
+export function loadGoogleTag(): void {
+  if (tagLoaded || !window.gtag) return;
+  tagLoaded = true;
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtm.js?id=GTM-WGPJ5R63";
+  document.head.appendChild(s);
+}
+
 export const SITE_TITLE = "III F Notice Board";
 
 const FILE_RE = /\.(pdf|jpe?g|png|gif|webp|docx?|xlsx?|pptx?)(\?|#|$)/i;

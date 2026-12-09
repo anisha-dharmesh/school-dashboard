@@ -13,10 +13,12 @@
     <!-- iOS's "Add to Home Screen" ignores the manifest's icons entirely --
          this is the only icon it'll ever use. -->
     <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
-    <!-- Google Analytics (via Google tag GTM-WGPJ5R63 → GA4 G-0MQT9EX84W), live
-         site only so local dev runs aren't counted. Page views on in-app route
-         changes come from the tag's enhanced measurement (browser history events).
-         Google signals and ad personalisation are off: visit counts only. -->
+    <!-- Google Analytics (Google tag GTM-WGPJ5R63 → GA4 G-0MQT9EX84W), live site
+         only so local dev runs aren't counted. This only queues commands: the
+         tag itself is loaded by the app (src/lib/analytics.ts) once the page
+         title is set, so the first page view carries the right title. Route
+         changes after that come from the tag's enhanced measurement. Google
+         signals and ad personalisation are off: visit counts only. -->
     <script>
       if (location.hostname === "school.anishapatel.com") {
         window.dataLayer = window.dataLayer || [];
@@ -24,10 +26,6 @@
         gtag("set", "allow_google_signals", false);
         gtag("set", "allow_ad_personalization_signals", false);
         gtag("js", new Date());
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtm.js?id=GTM-WGPJ5R63";
-        document.head.appendChild(s);
       }
     </script>
   </head>

@@ -18,7 +18,7 @@ import {
   SidebarTrigger,
   useSidebar,
 } from "../components/ui/sidebar";
-import { SITE_TITLE, trackAttachmentClicks } from "../lib/analytics";
+import { SITE_TITLE, loadGoogleTag, trackAttachmentClicks } from "../lib/analytics";
 import styles from "./AppLayout.module.css";
 
 const TABS = [
@@ -69,10 +69,15 @@ function pageTitle(pathname: string, search: string, index: StudyIndex): string 
 function PageTitle() {
   const { pathname, search } = useLocation();
   const index = useAppSelector((s) => s.data.studyIndex) as StudyIndex;
+  const status = useAppSelector((s) => s.data.status);
   const title = pageTitle(pathname, search, index);
+  const settled = status === "succeeded" || status === "failed";
   useEffect(() => {
     document.title = title ? `${title} | ${SITE_TITLE}` : SITE_TITLE;
-  }, [title]);
+    // Chapter names come from the study index, so wait for the data before the
+    // Google tag records its first page view.
+    if (settled) loadGoogleTag();
+  }, [title, settled]);
   return null;
 }
 
