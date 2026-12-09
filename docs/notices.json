@@ -1,5 +1,148 @@
 [
   {
+    "id": "cbc7467dc9cee84c",
+    "posted_date": "09-12-2026",
+    "posted_date_iso": "2026-12-09",
+    "event_date_iso": "2026-12-19",
+    "text": "Dear Parent,\n\nThe much-awaited SNBP Christmas Carnival will be held on Saturday, 19th December 2026.\n\nStall bookings for parents are now open! You can book stalls to set up food/ merchandise. Children may assist at their parents’ stalls but must remain under parental supervision at all times and cannot manage stalls independently.\n\nStall Booking Details:\n* Without electrical connection: ₹3,000\n* With electrical connection: ₹4,000\n\nLast Date for Booking: 14th December 2026\n\nAs stalls are limited, we encourage early bookings. For bookings and further details, kindly contact between 3:00 p.m. and 5:00 p.m.:\nMr. Akshay More: (check phone number on school app), Mr. Nilesh Jagtap: 88063 53035",
+    "attachment_url": null,
+    "category": "General/Other",
+    "method": "default",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.5,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
+    "id": "1452fdd78140c9d1",
+    "posted_date": "09-12-2026",
+    "posted_date_iso": "2026-12-09",
+    "event_date_iso": "2026-12-17",
+    "text": "Dear Parent,\n\nThe School Picnic is scheduled for 17th December 2026.\n\nParents who wish to send their ward for the picnic are requested to complete the payment of ₹1,200 through the School App.\n\nOnce the payment is made, kindly fill in the School Trip Consent Form provided in your ward’s diary, sign it and submit it to the respective class teacher.\n\nPlease refer to the attached image to locate the consent form in the school diary.\n\nSubmission of the duly signed consent form is mandatory.",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/9122026125240.jpg",
+    "category": "School Event",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.8,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": "rp5jh53u0ckui4f4kavdolvses",
+    "exam_cycle": null
+  },
+  {
+    "id": "87d6e25295cb7c0e",
+    "posted_date": "09-12-2026",
+    "posted_date_iso": "2026-12-09",
+    "event_date_iso": "2026-12-09",
+    "text": "Dear Parent,\n\nPFA notes for:\n\nSubject - मराठी (Textbook & Notebook )\nChapter - पोहे करू",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/912202683713.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Marathi",
+    "chapter": "पोहे करू",
+    "chapter_number": null,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": []
+  },
+  {
+    "id": "7763f403006cd0d1",
+    "posted_date": "09-12-2026",
+    "posted_date_iso": "2026-12-09",
+    "event_date_iso": "2026-12-09",
+    "text": "Daily Class Update\n09-12-2026\n\nPeriod 1: Assembly\nPrayer is conducted\n\nPeriod 2: Science\nPractice worksheet page no 85, 85 was discussed and done\n\nPeriod 3: Marathi\nपोहे करू या कवितेचे स्वाध्याय लेखन केले.\n\nPeriod 4: Maths\nCh 3- Geometry - introduction and explanation of the topic - Solid Shapes was done.\nHW- Solve Mental math corner of pg no 97.\n\nPeriod 5: Computer Science\nSubject enrichment activities exam is conducted in the lab\n\nPeriod 6: English\nWritten work of chapter 7 was done in the textbook.\n\nPeriod 7: Hindi\nपत्र लेखन की व्याख्या की गई तथा लिखित कार्य नोटबुक में करवाए गए\n\nPeriod 8: Maths\nCh 3- Geometry - revision of the topic - Solid Shapes was done. Exercise 4 of page number 93 was discussed and completed.\nHW- Revise the same.\n\nPeriod 9: English\nWritten work of chapter 7 was done in the notebook.\nHW- Read the chapter",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 1,
+        "subject": "Assembly",
+        "note": "Prayer is conducted",
+        "hw": null
+      },
+      {
+        "period": 2,
+        "subject": "Science",
+        "note": "Practice worksheet page no 85, 85 was discussed and done",
+        "hw": null
+      },
+      {
+        "period": 3,
+        "subject": "Marathi",
+        "note": "पोहे करू या कवितेचे स्वाध्याय लेखन केले.",
+        "hw": null
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Ch 3- Geometry - introduction and explanation of the topic - Solid Shapes was done.",
+        "hw": "Solve Mental math corner of pg no 97."
+      },
+      {
+        "period": 5,
+        "subject": "Computer Science",
+        "note": "Subject enrichment activities exam is conducted in the lab",
+        "hw": null
+      },
+      {
+        "period": 6,
+        "subject": "English",
+        "note": "Written work of chapter 7 was done in the textbook.",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "Hindi",
+        "note": "पत्र लेखन की व्याख्या की गई तथा लिखित कार्य नोटबुक में करवाए गए",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "Maths",
+        "note": "Ch 3- Geometry - revision of the topic - Solid Shapes was done. Exercise 4 of page number 93 was discussed and completed.",
+        "hw": "Revise the same."
+      },
+      {
+        "period": 9,
+        "subject": "English",
+        "note": "Written work of chapter 7 was done in the notebook.",
+        "hw": "Read the chapter"
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
     "id": "c2535e271e7e6d84",
     "posted_date": "08-12-2026",
     "posted_date_iso": "2026-12-08",
