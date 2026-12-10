@@ -1,5 +1,63 @@
 [
   {
+    "id": "e3f77b4e3a9d78f1",
+    "posted_date": "10-12-2026",
+    "posted_date_iso": "2026-12-10",
+    "event_date_iso": "2026-12-10",
+    "text": "Daily Class Update\n10-12-2026\n\nPeriod 1: Assembly\nprayer is conducted\n\nPeriod 3: Marathi\n12. शिवबा या पाठाचे स्पष्टीकरण केले.",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 1,
+        "subject": "Assembly",
+        "note": "prayer is conducted",
+        "hw": null
+      },
+      {
+        "period": 3,
+        "subject": "Marathi",
+        "note": "12. शिवबा या पाठाचे स्पष्टीकरण केले.",
+        "hw": null
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
+    "id": "1252748be98159dd",
+    "posted_date": "10-12-2026",
+    "posted_date_iso": "2026-12-10",
+    "event_date_iso": "2026-12-10",
+    "text": "Dear Parents,\nPFA of Hindi Grammar notes ",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/1012202694045.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Hindi",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": []
+  },
+  {
     "id": "cbc7467dc9cee84c",
     "posted_date": "09-12-2026",
     "posted_date_iso": "2026-12-09",
