@@ -18,6 +18,7 @@ login), so they come from env rather than from a session.
 
 import logging
 import os
+import re
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Optional
@@ -33,6 +34,35 @@ USER_AGENT = "Dart/3.8 (dart:io)"  # matches the School App's own requests
 
 class NoticeFetchError(RuntimeError):
     """Raised when the ERP's notice API doesn't return what we expect."""
+
+
+_ERROR_WORDS_RE = re.compile(
+    r"error|exception|sqlstate|warning|syntax|timeout|denied|forbidden|unavailable|maintenance|not found", re.I
+)
+
+
+def _describe_response(resp: requests.Response) -> str:
+    """Summarise a bad response for the log: enough to tell a server error
+    from a format change, without copying personal data into it (this repo's
+    Actions logs are public). Anything that looks like JSON (i.e. real notice
+    data) is left out, URLs, emails and numbers (ids, phone numbers) are
+    masked, and the text is only quoted if it reads like an error message."""
+    body = re.split(r"[{\[]\s*[\"{]", resp.text, maxsplit=1)[0]
+    body = re.sub(r"<[^>]*>", " ", body)
+    body = re.sub(r"\S+@\S+", "<email>", body)
+    body = re.sub(r"(?:https?://|www\.)\S+", "<url>", body)
+    body = re.sub(r"\d", "#", body)
+    body = " ".join(body.split())[:300]
+    if not body:
+        quoted = "no text"
+    elif _ERROR_WORDS_RE.search(body):
+        quoted = f"body starts: {body!r}"
+    else:
+        quoted = "text not logged (doesn't look like an error message)"
+    return (
+        f"HTTP {resp.status_code}, {resp.headers.get('Content-Type', 'no content type')}, "
+        f"{len(resp.content)} bytes, {quoted}"
+    )
 
 
 @dataclass
@@ -70,16 +100,26 @@ def fetch_all_notices(
     base_url = (base_url or os.environ["ERP_BASE_URL"]).rstrip("/")
 
     url = f"{base_url}{NOTICE_SMS_PATH}"
-    resp = requests.get(
-        url,
-        params={"AcademicYearId": academic_year_id, "StudentId": student_id},
-        headers={"User-Agent": USER_AGENT, "Content-Type": "application/json"},
-        timeout=20,
-    )
-    resp.raise_for_status()
-    data = resp.json()
-    if data.get("status") != "true" or "NoticeSMS" not in data:
-        raise NoticeFetchError(f"Unexpected NoticeSMS.php response shape: {list(data.keys())}")
+    # "from None" on every raise: requests' own errors quote the full URL,
+    # student id included, and these end up in the GitHub Actions log.
+    try:
+        resp = requests.get(
+            url,
+            params={"AcademicYearId": academic_year_id, "StudentId": student_id},
+            headers={"User-Agent": USER_AGENT, "Content-Type": "application/json"},
+            timeout=20,
+        )
+    except requests.RequestException as e:
+        raise NoticeFetchError(f"Could not reach NoticeSMS.php: {type(e).__name__}") from None
+    try:
+        data = resp.json()
+    except ValueError:
+        data = None
+    if not resp.ok or data is None:
+        raise NoticeFetchError(f"NoticeSMS.php didn't return notices: {_describe_response(resp)}") from None
+    if not isinstance(data, dict) or data.get("status") != "true" or "NoticeSMS" not in data:
+        shape = list(data.keys()) if isinstance(data, dict) else type(data).__name__
+        raise NoticeFetchError(f"Unexpected NoticeSMS.php response shape: {shape}")
 
     notices = [_to_notice(item) for item in data["NoticeSMS"]]
     logger.info("Fetched %d notices from NoticeSMS.php", len(notices))
