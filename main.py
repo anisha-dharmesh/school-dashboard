@@ -37,7 +37,7 @@ from datastore.store import (
 )
 from scraper.daily_work import fetch_daily_work
 from scraper.gap_fill import drop_superseded, fetch_gap_notes
-from scraper.notices import fetch_notices, fetch_notices_for_year
+from scraper.notices import NoticeFetchError, fetch_notices, fetch_notices_for_year
 
 DATA_PATH = "docs/notices.json"
 LAST_UPDATED_PATH = "docs/last_updated.json"
@@ -147,7 +147,8 @@ def main() -> int:
 
     # In the normal scheduled run a broken notices feed must not hold back
     # Daily Updates, which come from a separate endpoint. A backfill or dry
-    # run is only about notices, so there a failure still stops the run.
+    # run is only about notices, so there a failure still stops the run. So
+    # does anything that isn't the feed's fault (a missing setting, a bug).
     notices_failed = False
     try:
         notices = (
@@ -155,7 +156,7 @@ def main() -> int:
             if args.year
             else fetch_notices(limit=args.recent)
         )
-    except Exception:
+    except NoticeFetchError:
         if args.year or args.dry_run:
             raise
         logger.exception("Failed to fetch notices -- continuing with Daily Updates only")
