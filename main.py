@@ -15,6 +15,7 @@ import argparse
 import json
 import logging
 import os
+import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -48,6 +49,10 @@ PORTION_SCHEDULES_PATH = "docs/portion_schedules.json"
 # --year backfill can never resurface them, without having to remember to
 # pass the flag by hand every time.
 ACADEMIC_YEAR_START = "2026-03-18"
+
+# Exit code for "notices failed, everything else was saved". The workflow
+# still commits and deploys on this one, then marks the run as failed.
+EXIT_NOTICES_FAILED = 3
 
 logger = logging.getLogger(__name__)
 
@@ -120,7 +125,7 @@ def process_master_docs(notices) -> None:
         logger.info("Wrote %s from notice posted %s", out_path, n.posted_date)
 
 
-def main():
+def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--year", type=int, help="Backfill mode: pull every notice from this year")
     parser.add_argument("--recent", type=int, default=50, help="Daily mode: how many recent notices to fetch")
@@ -140,11 +145,22 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     load_dotenv()
 
-    notices = (
-        fetch_notices_for_year(args.year)
-        if args.year
-        else fetch_notices(limit=args.recent)
-    )
+    # In the normal scheduled run a broken notices feed must not hold back
+    # Daily Updates, which come from a separate endpoint. A backfill or dry
+    # run is only about notices, so there a failure still stops the run.
+    notices_failed = False
+    try:
+        notices = (
+            fetch_notices_for_year(args.year)
+            if args.year
+            else fetch_notices(limit=args.recent)
+        )
+    except Exception:
+        if args.year or args.dry_run:
+            raise
+        logger.exception("Failed to fetch notices -- continuing with Daily Updates only")
+        notices = []
+        notices_failed = True
 
     if not args.dry_run:
         process_master_docs(notices)
@@ -159,13 +175,14 @@ def main():
         fresh_records.append(build_record(n, c))
 
     # Notes/Study material other sections received that our feed missed --
-    # additive only, deduped against everything we already hold.
-    gap_notes = fetch_gap_notes(existing + fresh_records, gap_fill_since(args.since))
+    # additive only, deduped against everything we already hold. Same endpoint
+    # as our own feed, so there's no point trying it when that just failed.
+    gap_notes = [] if notices_failed else fetch_gap_notes(existing + fresh_records, gap_fill_since(args.since))
     if args.dry_run:
         for r in sorted(gap_notes, key=lambda r: r["posted_date_iso"]):
             print(r["posted_date_iso"], r["subject"], "|", r["material_type"], "|", r["chapter"])
         print(f"{len(gap_notes)} gap notes would be added (nothing written)")
-        return
+        return 0
 
     daily_updates = fetch_daily_updates(existing)
     fresh_records += daily_updates
@@ -197,14 +214,17 @@ def main():
 
     # Real fetch time, not "whenever the page happens to be viewed" -- the
     # dashboard footer reads this to show when the data actually last changed.
-    with open(LAST_UPDATED_PATH, "w") as f:
-        json.dump({"last_updated": datetime.now(timezone.utc).isoformat()}, f)
+    # Left alone when notices failed, so the footer doesn't claim they're current.
+    if not notices_failed:
+        with open(LAST_UPDATED_PATH, "w") as f:
+            json.dump({"last_updated": datetime.now(timezone.utc).isoformat()}, f)
 
     logger.info(
         "Wrote %d total records (%d fresh: %d pattern-matched, %d defaulted to General/Other, %d Daily Class Update) to %s",
         len(merged), len(fresh_records), method_counts["pattern"], method_counts["default"], len(daily_updates), DATA_PATH,
     )
+    return EXIT_NOTICES_FAILED if notices_failed else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

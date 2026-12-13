@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      notices_failed: ${{ steps.scrape.outputs.notices_failed }}
     steps:
       - uses: actions/checkout@v6
 
@@ -34,7 +36,19 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - run: python main.py
+      # Exit code 3 = the notices feed failed but Daily Updates were still
+      # saved (EXIT_NOTICES_FAILED in main.py). Carry on and deploy those; the
+      # notices-check job at the end then marks the run as failed. Any other
+      # non-zero code stops here as usual.
+      - id: scrape
+        run: |
+          code=0
+          python main.py || code=$?
+          if [ "$code" -eq 3 ]; then
+            echo "notices_failed=true" >> "$GITHUB_OUTPUT"
+          else
+            exit "$code"
+          fi
         env:
           ERP_BASE_URL: ${{ secrets.ERP_BASE_URL }}
           ERP_STUDENT_ID: ${{ secrets.ERP_STUDENT_ID }}
@@ -149,3 +163,15 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Keeps a notices failure visible (red run, failure email) even though the
+  # rest of the update was published.
+  notices-check:
+    needs: [scrape, deploy]
+    if: always() && needs.scrape.outputs.notices_failed == 'true'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: |
+          echo "::error::The school's notices feed failed, so no new notices were fetched. Daily Updates were still processed. See the scrape job's log for what the school's system returned."
+          exit 1
