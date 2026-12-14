@@ -1,10 +1,51 @@
 [
   {
+    "id": "665950087d4ee11d",
+    "posted_date": "14-12-2026",
+    "posted_date_iso": "2026-12-14",
+    "event_date_iso": "2026-12-14",
+    "text": "Daily Class Update\n14-12-2026\n\nPeriod 4: Maths\nCh- Geometry Exercise 5 was discussed and completed.\nHW- Revise the same\n\nPeriod 6: Art & Craft\nComposition Art- Santa Claus\nHW- Complete any unfinished work related to drawing and coloring.\n\nPeriod 8: Life Skills\nCh 15 Murali is a good swimmer but has been explained.",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Ch- Geometry Exercise 5 was discussed and completed.",
+        "hw": "Revise the same"
+      },
+      {
+        "period": 6,
+        "subject": "Art & Craft",
+        "note": "Composition Art- Santa Claus",
+        "hw": "Complete any unfinished work related to drawing and coloring."
+      },
+      {
+        "period": 8,
+        "subject": "Life Skills",
+        "note": "Ch 15 Murali is a good swimmer but has been explained.",
+        "hw": null
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
     "id": "dceb5fdf95dc9dfe",
     "posted_date": "11-12-2026",
     "posted_date_iso": "2026-12-11",
     "event_date_iso": "2026-12-11",
-    "text": "Daily Class Update\n11-12-2026\n\nPeriod 1: Assembly\nPrayer is conducted\n\nPeriod 2: Maths\nClass test was conducted.",
+    "text": "Daily Class Update\n11-12-2026\n\nPeriod 1: Assembly\nPrayer is conducted\n\nPeriod 2: Maths\nClass test was conducted.\n\nPeriod 3: Social Studies\nChapter No.5\nTextbook Writing \nNotebook Writing\nHW- Read Chapter No.5\n\nPeriod 4: Sports\nClass is conducted\n\nPeriod 5: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.5\n\nPeriod 6: Speech & Drama\nClass is conducted\n\nPeriod 7: Hindi\nपत्र लेखन के लिखित कार्य पाठ्यपुस्तक में करवाए गए\n\nPeriod 8: English\nGrammar topics were discussed in the class.\n\nPeriod 9: English\nGrammar topics were discussed in the class.",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
@@ -19,6 +60,48 @@
         "period": 2,
         "subject": "Maths",
         "note": "Class test was conducted.",
+        "hw": null
+      },
+      {
+        "period": 3,
+        "subject": "Social Studies",
+        "note": "Chapter No.5\nTextbook Writing \nNotebook Writing",
+        "hw": "Read Chapter No.5"
+      },
+      {
+        "period": 4,
+        "subject": "Sports",
+        "note": "Class is conducted",
+        "hw": null
+      },
+      {
+        "period": 5,
+        "subject": "Social Studies",
+        "note": "Chapter No.5\nNotebook Writing",
+        "hw": "Read Chapter No.5"
+      },
+      {
+        "period": 6,
+        "subject": "Speech & Drama",
+        "note": "Class is conducted",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "Hindi",
+        "note": "पत्र लेखन के लिखित कार्य पाठ्यपुस्तक में करवाए गए",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "English",
+        "note": "Grammar topics were discussed in the class.",
+        "hw": null
+      },
+      {
+        "period": 9,
+        "subject": "English",
+        "note": "Grammar topics were discussed in the class.",
         "hw": null
       }
     ],
@@ -39,7 +122,7 @@
     "posted_date": "10-12-2026",
     "posted_date_iso": "2026-12-10",
     "event_date_iso": "2026-12-10",
-    "text": "Daily Class Update\n10-12-2026\n\nPeriod 1: Assembly\nprayer is conducted\n\nPeriod 3: Marathi\n12. शिवबा या पाठाचे स्पष्टीकरण केले.",
+    "text": "Daily Class Update\n10-12-2026\n\nPeriod 1: Assembly\nprayer is conducted\n\nPeriod 2: Dance\nclass is conducted\n\nPeriod 3: Marathi\n12. शिवबा या पाठाचे स्पष्टीकरण केले.\n\nPeriod 4: Maths\nCh 3- Geometry - introduction and explanation of the topic - Map Reading was done.\nHW- Study for the class test.\n\nPeriod 5: Social Studies\nChapter No.3\nClass Test Conducted\nHW- Read Chapter No.5\n\nPeriod 6: Hindi\nपत्र लेखन के लिखित कार्य नोटबुक में करवाए गए\n\nPeriod 7: Skating\nclass is conducted\n\nPeriod 8: Skating\nclass is conducted\n\nPeriod 9: Marathi\nशिवबा या पाठाचा स्वाध्याय वहीत लिहिला.\nHW- शिवबा या पाठाचे वाचन करणे.",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
@@ -51,10 +134,52 @@
         "hw": null
       },
       {
+        "period": 2,
+        "subject": "Dance",
+        "note": "class is conducted",
+        "hw": null
+      },
+      {
         "period": 3,
         "subject": "Marathi",
         "note": "12. शिवबा या पाठाचे स्पष्टीकरण केले.",
         "hw": null
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Ch 3- Geometry - introduction and explanation of the topic - Map Reading was done.",
+        "hw": "Study for the class test."
+      },
+      {
+        "period": 5,
+        "subject": "Social Studies",
+        "note": "Chapter No.3\nClass Test Conducted",
+        "hw": "Read Chapter No.5"
+      },
+      {
+        "period": 6,
+        "subject": "Hindi",
+        "note": "पत्र लेखन के लिखित कार्य नोटबुक में करवाए गए",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "Skating",
+        "note": "class is conducted",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "Skating",
+        "note": "class is conducted",
+        "hw": null
+      },
+      {
+        "period": 9,
+        "subject": "Marathi",
+        "note": "शिवबा या पाठाचा स्वाध्याय वहीत लिहिला.",
+        "hw": "शिवबा या पाठाचे वाचन करणे."
       }
     ],
     "is_timetable": false,
@@ -240,7 +365,7 @@
     "posted_date": "08-12-2026",
     "posted_date_iso": "2026-12-08",
     "event_date_iso": "2026-12-08",
-    "text": "Daily Class Update\n08-12-2026\n\nPeriod 1: Science\nWritten work for chapter ’Things Around Us’ was done in the notebook\n\nPeriod 2: Science\nWritten work for chapter ’Things Around Us’ was done in the notebook",
+    "text": "Daily Class Update\n08-12-2026\n\nPeriod 1: Science\nWritten work for chapter ’Things Around Us’ was done in the notebook\n\nPeriod 2: Science\nWritten work for chapter ’Things Around Us’ was done in the notebook\n\nPeriod 3: Social Studies\nChapter No.5\nExplanation\nReading Practice\nHW- Read Chapter No.5\n\nPeriod 4: Maths\nCh 3- Geometry - introduction and explanation of the topic - Open and close figures and Plane shapes was done. Exercise 2 and 3- Q1,2 of Page number 89  and  91 were discussed and completed.\nHW- Revise the same.\n\nPeriod 5: Computer Science\nChapter 7 Explanation is done\n\nPeriod 6: Dance\nProxy\n\nPeriod 7: GK\nActivity ‘Colour your Fraction Bingo’ was conducted\n\nPeriod 8: Reading Program\nClass is conducted\n\nPeriod 9: Hindi\n36 से 50 तक गिनती के लिखित अभ्यास नोटबुक में करवाए गए\nHW- अपठित गद्यांश 9 करके आएँ",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
@@ -256,6 +381,48 @@
         "subject": "Science",
         "note": "Written work for chapter ’Things Around Us’ was done in the notebook",
         "hw": null
+      },
+      {
+        "period": 3,
+        "subject": "Social Studies",
+        "note": "Chapter No.5\nExplanation\nReading Practice",
+        "hw": "Read Chapter No.5"
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Ch 3- Geometry - introduction and explanation of the topic - Open and close figures and Plane shapes was done. Exercise 2 and 3- Q1,2 of Page number 89  and  91 were discussed and completed.",
+        "hw": "Revise the same."
+      },
+      {
+        "period": 5,
+        "subject": "Computer Science",
+        "note": "Chapter 7 Explanation is done",
+        "hw": null
+      },
+      {
+        "period": 6,
+        "subject": "Dance",
+        "note": "Proxy",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "GK",
+        "note": "Activity ‘Colour your Fraction Bingo’ was conducted",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "Reading Program",
+        "note": "Class is conducted",
+        "hw": null
+      },
+      {
+        "period": 9,
+        "subject": "Hindi",
+        "note": "36 से 50 तक गिनती के लिखित अभ्यास नोटबुक में करवाए गए",
+        "hw": "अपठित गद्यांश 9 करके आएँ"
       }
     ],
     "is_timetable": false,
