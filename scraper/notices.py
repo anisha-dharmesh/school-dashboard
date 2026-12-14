@@ -22,6 +22,7 @@ import re
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Optional
+from urllib.parse import urlsplit
 
 import requests
 
@@ -36,33 +37,40 @@ class NoticeFetchError(RuntimeError):
     """Raised when the ERP's notice API doesn't return what we expect."""
 
 
-_ERROR_WORDS_RE = re.compile(
-    r"error|exception|sqlstate|warning|syntax|timeout|denied|forbidden|unavailable|maintenance|not found", re.I
+# What a bad response may be logged as. This repo's Actions logs are public and
+# a server error can echo record values (names included), so the school's own
+# text is never logged -- only which of these known kinds of error it matches.
+_ERROR_KINDS = (
+    ("database error", re.compile(r"sqlstate|odbc|sql server|mysql", re.I)),
+    ("SQL syntax error", re.compile(r"incorrect syntax|syntax error|error in your sql", re.I)),
+    ("PHP error", re.compile(r"fatal error|parse error|uncaught|<b>(?:warning|notice)</b>", re.I)),
+    ("timeout", re.compile(r"timed? ?out", re.I)),
+    ("access denied", re.compile(r"access denied|forbidden|unauthori[sz]ed|login failed", re.I)),
+    ("maintenance or unavailable", re.compile(r"under maintenance|service unavailable|temporarily unavailable", re.I)),
 )
 
 
 def _describe_response(resp: requests.Response) -> str:
-    """Summarise a bad response for the log: enough to tell a server error
-    from a format change, without copying personal data into it (this repo's
-    Actions logs are public). Anything that looks like JSON (i.e. real notice
-    data) is left out, URLs, emails and numbers (ids, phone numbers) are
-    masked, and the text is only quoted if it reads like an error message."""
-    body = re.split(r"[{\[]\s*[\"{]", resp.text, maxsplit=1)[0]
-    body = re.sub(r"<[^>]*>", " ", body)
-    body = re.sub(r"\S+@\S+", "<email>", body)
-    body = re.sub(r"(?:https?://|www\.)\S+", "<url>", body)
-    body = re.sub(r"\d", "#", body)
-    body = " ".join(body.split())[:300]
-    if not body:
-        quoted = "no text"
-    elif _ERROR_WORDS_RE.search(body):
-        quoted = f"body starts: {body!r}"
-    else:
-        quoted = "text not logged (doesn't look like an error message)"
+    """Summarise a bad response using only fixed labels and sizes, never any
+    of its text: enough to tell a server error from a format change."""
+    content_type = resp.headers.get("Content-Type", "").split(";")[0].strip().lower()
+    if content_type not in ("text/html", "text/plain", "application/json"):
+        content_type = "other content type" if content_type else "no content type"
+    kinds = [label for label, pattern in _ERROR_KINDS if pattern.search(resp.text)]
     return (
-        f"HTTP {resp.status_code}, {resp.headers.get('Content-Type', 'no content type')}, "
-        f"{len(resp.content)} bytes, {quoted}"
+        f"HTTP {resp.status_code}, {content_type}, {len(resp.content)} bytes, "
+        f"looks like: {', '.join(kinds) or 'unrecognised'}"
     )
+
+
+def _setting(name: str) -> str:
+    """A required env setting. GitHub passes an unset secret as an empty
+    string, so blank counts as missing. Not a NoticeFetchError: our own
+    misconfiguration should stop the run, not pass as a school outage."""
+    value = os.environ.get(name, "").strip()
+    if not value:
+        raise RuntimeError(f"{name} is not set")
+    return value
 
 
 @dataclass
@@ -79,6 +87,8 @@ class Notice:
 
 def _to_notice(item: dict) -> Notice:
     posted = datetime.strptime(item["CirCularDate"]["date"][:19], "%Y-%m-%d %H:%M:%S")
+    if not isinstance(item["Circular"], str):
+        raise TypeError("Circular is not text")
     photos = (item.get("Notice_photos") or "").strip()
     attachment_url = f"https://{photos}" if photos else None
     return Notice(
@@ -95,9 +105,19 @@ def fetch_all_notices(
     base_url: Optional[str] = None,
 ) -> list:
     """Fetch the full notice history in one request, newest first."""
-    student_id = student_id or os.environ["ERP_STUDENT_ID"]
-    academic_year_id = academic_year_id or os.environ["ERP_ACADEMIC_YEAR_ID"]
-    base_url = (base_url or os.environ["ERP_BASE_URL"]).rstrip("/")
+    student_id = student_id or _setting("ERP_STUDENT_ID")
+    academic_year_id = academic_year_id or _setting("ERP_ACADEMIC_YEAR_ID")
+    base_url = (base_url or _setting("ERP_BASE_URL")).rstrip("/")
+
+    # Checked here rather than from requests' own URL errors, which can also
+    # come from the school's server redirecting somewhere broken.
+    try:
+        parts = urlsplit(base_url)
+        valid_base = parts.scheme in ("http", "https") and bool(parts.hostname)
+    except ValueError:
+        valid_base = False
+    if not valid_base:
+        raise RuntimeError("ERP_BASE_URL is not a valid URL")
 
     url = f"{base_url}{NOTICE_SMS_PATH}"
     # "from None" on every raise: requests' own errors quote the full URL,
@@ -117,11 +137,15 @@ def fetch_all_notices(
         data = None
     if not resp.ok or data is None:
         raise NoticeFetchError(f"NoticeSMS.php didn't return notices: {_describe_response(resp)}") from None
-    if not isinstance(data, dict) or data.get("status") != "true" or "NoticeSMS" not in data:
-        shape = list(data.keys()) if isinstance(data, dict) else type(data).__name__
-        raise NoticeFetchError(f"Unexpected NoticeSMS.php response shape: {shape}")
+    if not isinstance(data, dict) or data.get("status") != "true" or not isinstance(data.get("NoticeSMS"), list):
+        raise NoticeFetchError(f"NoticeSMS.php returned JSON in an unexpected shape: {_describe_response(resp)}")
 
-    notices = [_to_notice(item) for item in data["NoticeSMS"]]
+    # A changed field is the school's doing too. Only the error's type is kept,
+    # since its message can quote the notice.
+    try:
+        notices = [_to_notice(item) for item in data["NoticeSMS"]]
+    except (KeyError, TypeError, ValueError, AttributeError) as e:
+        raise NoticeFetchError(f"NoticeSMS.php returned a notice in an unexpected format: {type(e).__name__}") from None
     logger.info("Fetched %d notices from NoticeSMS.php", len(notices))
     return notices
 
