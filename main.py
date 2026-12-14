@@ -18,6 +18,7 @@ import os
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from typing import Optional
 
 from dotenv import load_dotenv
 
@@ -50,6 +51,11 @@ PORTION_SCHEDULES_PATH = "docs/portion_schedules.json"
 # pass the flag by hand every time.
 ACADEMIC_YEAR_START = "2026-03-18"
 
+# How many past days of Daily Class Updates to fetch again on every run, so
+# homework a teacher adds after the first fetch of that day still shows up.
+# A week also covers a weekend plus a late edit; it's one small request a day.
+DCU_REFRESH_DAYS = 7
+
 # Exit code for "notices failed, everything else was saved". The workflow
 # still commits and deploys on this one, then marks the run as failed.
 EXIT_NOTICES_FAILED = 3
@@ -57,11 +63,17 @@ EXIT_NOTICES_FAILED = 3
 logger = logging.getLogger(__name__)
 
 
-def fetch_daily_updates(existing: list) -> list:
+def fetch_daily_updates(existing: list, today: Optional[date] = None) -> list:
     """Pull one Daily Class Update record per school day from
     GetDailyWork.php, continuing from the day after whichever such record
     is already newest in the store (or from ACADEMIC_YEAR_START if there
-    isn't one yet) through today. Deliberately no fixed lookback window --
+    isn't one yet) through today -- and always re-fetching the last
+    DCU_REFRESH_DAYS days too, even ones already stored. Teachers fill a
+    day's periods in over the afternoon (classwork first, homework later),
+    so a run that lands mid-morning catches only part of the day; without
+    the re-fetch that partial snapshot was final, and the homework posted
+    later never reached the dashboard. A re-fetched day replaces the
+    stored one in place (its id is keyed on the date). Deliberately no fixed lookback window --
     the dashboard's Daily Updates tab is a continuous Timeline, not a
     paginated-by-date view, so there's nothing for a window to serve; this
     both catches up after any gap between runs and backfills once on
@@ -70,12 +82,16 @@ def fetch_daily_updates(existing: list) -> list:
     back empty and is skipped -- not an error, and it'll be retried next
     run since nothing advances the "newest" date past it."""
     existing_dcu_dates = [r["posted_date_iso"] for r in existing if r["category"] == "Daily Class Update"]
+    today = today or date.today()
     start = (
-        date.fromisoformat(max(existing_dcu_dates)) + timedelta(days=1)
+        min(
+            date.fromisoformat(max(existing_dcu_dates)) + timedelta(days=1),
+            today - timedelta(days=DCU_REFRESH_DAYS),
+        )
         if existing_dcu_dates
         else date.fromisoformat(ACADEMIC_YEAR_START)
     )
-    today = date.today()
+    start = max(start, date.fromisoformat(ACADEMIC_YEAR_START))
 
     records = []
     d = start
