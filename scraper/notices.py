@@ -22,6 +22,7 @@ import re
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Optional
+from urllib.parse import urlsplit
 
 import requests
 
@@ -86,6 +87,8 @@ class Notice:
 
 def _to_notice(item: dict) -> Notice:
     posted = datetime.strptime(item["CirCularDate"]["date"][:19], "%Y-%m-%d %H:%M:%S")
+    if not isinstance(item["Circular"], str):
+        raise TypeError("Circular is not text")
     photos = (item.get("Notice_photos") or "").strip()
     attachment_url = f"https://{photos}" if photos else None
     return Notice(
@@ -106,6 +109,16 @@ def fetch_all_notices(
     academic_year_id = academic_year_id or _setting("ERP_ACADEMIC_YEAR_ID")
     base_url = (base_url or _setting("ERP_BASE_URL")).rstrip("/")
 
+    # Checked here rather than from requests' own URL errors, which can also
+    # come from the school's server redirecting somewhere broken.
+    try:
+        parts = urlsplit(base_url)
+        valid_base = parts.scheme in ("http", "https") and bool(parts.hostname)
+    except ValueError:
+        valid_base = False
+    if not valid_base:
+        raise RuntimeError("ERP_BASE_URL is not a valid URL")
+
     url = f"{base_url}{NOTICE_SMS_PATH}"
     # "from None" on every raise: requests' own errors quote the full URL,
     # student id included, and these end up in the GitHub Actions log.
@@ -116,8 +129,6 @@ def fetch_all_notices(
             headers={"User-Agent": USER_AGENT, "Content-Type": "application/json"},
             timeout=20,
         )
-    except (requests.exceptions.MissingSchema, requests.exceptions.InvalidSchema, requests.exceptions.InvalidURL):
-        raise RuntimeError("ERP_BASE_URL is not a valid URL") from None
     except requests.RequestException as e:
         raise NoticeFetchError(f"Could not reach NoticeSMS.php: {type(e).__name__}") from None
     try:
@@ -126,7 +137,7 @@ def fetch_all_notices(
         data = None
     if not resp.ok or data is None:
         raise NoticeFetchError(f"NoticeSMS.php didn't return notices: {_describe_response(resp)}") from None
-    if not isinstance(data, dict) or data.get("status") != "true" or "NoticeSMS" not in data:
+    if not isinstance(data, dict) or data.get("status") != "true" or not isinstance(data.get("NoticeSMS"), list):
         raise NoticeFetchError(f"NoticeSMS.php returned JSON in an unexpected shape: {_describe_response(resp)}")
 
     # A changed field is the school's doing too. Only the error's type is kept,
