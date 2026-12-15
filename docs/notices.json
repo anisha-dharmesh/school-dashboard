@@ -1,5 +1,124 @@
 [
   {
+    "id": "2e783ceb58cca797",
+    "posted_date": "15-12-2026",
+    "posted_date_iso": "2026-12-15",
+    "event_date_iso": "2026-12-15",
+    "text": "Dear Parent,\n\nSharing Periodic Test - 2 portion sheet.",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/151220268589.pdf",
+    "category": "Exam/Test",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Portion",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": "PT-2"
+  },
+  {
+    "id": "44f24b7cac648857",
+    "posted_date": "15-12-2026",
+    "posted_date_iso": "2026-12-15",
+    "event_date_iso": "2026-12-15",
+    "text": "Daily Class Update\n15-12-2026\n\nPeriod 3: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.6\n\nPeriod 4: Maths\nOral Revision\n\nPeriod 5: Computer Science\nChapter 7: New words and True or false is done in notebook\n\nPeriod 6: Dance\nClass is conducted",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 3,
+        "subject": "Social Studies",
+        "note": "Chapter No.5\nNotebook Writing",
+        "hw": "Read Chapter No.6"
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Oral Revision",
+        "hw": null
+      },
+      {
+        "period": 5,
+        "subject": "Computer Science",
+        "note": "Chapter 7: New words and True or false is done in notebook",
+        "hw": null
+      },
+      {
+        "period": 6,
+        "subject": "Dance",
+        "note": "Class is conducted",
+        "hw": null
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
+    "id": "4343116b57029d9c",
+    "posted_date": "15-12-2026",
+    "posted_date_iso": "2026-12-15",
+    "event_date_iso": "2026-12-15",
+    "text": "Dear Parent,\n\nPFA notes for:\n\nSubject - मराठी (Textbook )\nChapter - मुंगीताई, माझी आगगाडीतून सफर",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/15122026968.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Marathi",
+    "chapter": "मुंगीताई, माझी आगगाडीतून सफर",
+    "chapter_number": null,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "ceff078adfe1a8b3",
+    "posted_date": "15-12-2026",
+    "posted_date_iso": "2026-12-15",
+    "event_date_iso": "2026-12-15",
+    "text": "Dear parent,\nPFA notes of Science.\nCh-4 Things around us \n",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/15122026112420.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Science",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
     "id": "665950087d4ee11d",
     "posted_date": "14-12-2026",
     "posted_date_iso": "2026-12-14",
@@ -215,7 +334,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "cbc7467dc9cee84c",
@@ -281,7 +402,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "7763f403006cd0d1",
@@ -479,7 +602,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "mctovpsv2mpl25soee7tcak4pk",
-    "exam_cycle": null
+    "exam_cycle": "PT-2"
   },
   {
     "id": "8041a9d4cb69b41c",
@@ -501,7 +624,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "54afh97p392o8k5uaago58llrg",
-    "exam_cycle": null
+    "exam_cycle": "PT-2"
   },
   {
     "id": "5506c72facafdb73",
@@ -523,7 +646,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "v38fp6e1mrr29669mp0qnuqie0",
-    "exam_cycle": null
+    "exam_cycle": "PT-2"
   },
   {
     "id": "213b60df6be07025",
@@ -671,7 +794,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "00f5811afa67cba6",
@@ -1050,7 +1175,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "142ad1ce4a3785c7",
@@ -1135,7 +1262,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "ce027a1e33e32f00",
@@ -1159,7 +1288,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3122026124915.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "5caed63b01bd800d",
@@ -1183,7 +1314,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/31220269555.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "73cb18c0c8c5c36f",
@@ -1207,7 +1340,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/312202694725.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "5c7240087e1b36de",
@@ -1231,7 +1366,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/31220261462.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "cf3512dc9fc0719e",
@@ -1277,7 +1414,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3122026101113.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "f9f1393e2d928c4a",
@@ -1301,7 +1440,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3122026164851.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "2d2454a89d18646b",
@@ -1325,7 +1466,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3122026145434.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "3e2e56b04dd9e85c",
@@ -1419,7 +1562,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "016c6d20338e8033",
@@ -1442,7 +1587,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "546e836fa0f4e042",
@@ -1464,7 +1611,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "73cb4b8a3e7a473c",
@@ -1781,7 +1930,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "f58efede4df8f6e6",
@@ -1803,7 +1954,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "9a8a1ee5344cc536",
@@ -1897,7 +2050,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "9248f97c2e99a33c",
@@ -1919,7 +2074,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "94c798c4e2061625",
@@ -2012,7 +2169,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "4c013241cc833323",
@@ -2112,7 +2271,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "10acd2f71d356dd7",
@@ -2134,7 +2295,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "9ba258b4acd8a09b",
@@ -2228,7 +2391,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "b8452e7348eb3879",
@@ -2251,7 +2416,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "c812006e6ada94b2",
@@ -2428,7 +2595,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "e3e7fb06fe0a4e94",
@@ -2451,7 +2620,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "f8608da9c183cb3b",
@@ -2551,7 +2722,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "10ba9ce9d0d32db4",
@@ -2574,7 +2747,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "a37606d5195bab75",
@@ -2640,7 +2815,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "b1150683fb0a3ed3",
@@ -2981,7 +3158,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "add3b26358d603f1",
@@ -3092,7 +3271,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/311202613363.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "68ffd62f2fcd9145",
@@ -3116,7 +3297,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3112026113421.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "6fc5f314319fed3d",
@@ -3162,7 +3345,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/3112026105756.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "4545b86e672cbf65",
@@ -3186,7 +3371,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "962ec1fbc5f4c4c1",
@@ -3208,7 +3395,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "72bf3f43081d5810",
@@ -3232,7 +3421,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/31120269446.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "317deab8d8260bd3",
@@ -3256,7 +3447,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/31120269741.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "dc3a0afe30d08251",
@@ -3351,7 +3544,9 @@
     "answer_key_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/311202693714.pdf",
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "3e3503f7dec0ffde",
@@ -3870,7 +4065,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "7f22p21bct8tu0f58bfsgk41lo",
-    "exam_cycle": "Half Yearly"
+    "exam_cycle": "PT-2"
   },
   {
     "id": "f1ca33d40a198566",
@@ -4101,7 +4296,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "u2lph8p1ur44b4e60t19peb718",
-    "exam_cycle": "Half Yearly"
+    "exam_cycle": "PT-2"
   },
   {
     "id": "e2adf896147ae9ba",
@@ -4706,7 +4901,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": "apfkiq3m4kmcfj5ptit72blnhk",
-    "exam_cycle": "Half Yearly"
+    "exam_cycle": "PT-2"
   },
   {
     "id": "1accbc79192b1378",
