@@ -26,11 +26,23 @@
     "posted_date": "15-12-2026",
     "posted_date_iso": "2026-12-15",
     "event_date_iso": "2026-12-15",
-    "text": "Daily Class Update\n15-12-2026\n\nPeriod 3: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.6\n\nPeriod 4: Maths\nOral Revision\n\nPeriod 5: Computer Science\nChapter 7: New words and True or false is done in notebook\n\nPeriod 6: Dance\nClass is conducted",
+    "text": "Daily Class Update\n15-12-2026\n\nPeriod 1: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\n\nPeriod 2: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\nHW- Read the chapter ‘Light and Sound’\n\nPeriod 3: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.6\n\nPeriod 4: Maths\nOral Revision\n\nPeriod 5: Computer Science\nChapter 7: New words and True or false is done in notebook\n\nPeriod 6: Dance\nClass is conducted\n\nPeriod 7: GK\nScience- Oral revision of chapter ‘Water’ was done\n\nPeriod 8: Reading Program\nClass is conducted",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
     "periods": [
+      {
+        "period": 1,
+        "subject": "Science",
+        "note": "Explanation of chapter ‘Light and Sound’ was done in the textbook",
+        "hw": null
+      },
+      {
+        "period": 2,
+        "subject": "Science",
+        "note": "Explanation of chapter ‘Light and Sound’ was done in the textbook",
+        "hw": "Read the chapter ‘Light and Sound’"
+      },
       {
         "period": 3,
         "subject": "Social Studies",
@@ -52,6 +64,18 @@
       {
         "period": 6,
         "subject": "Dance",
+        "note": "Class is conducted",
+        "hw": null
+      },
+      {
+        "period": 7,
+        "subject": "GK",
+        "note": "Science- Oral revision of chapter ‘Water’ was done",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "Reading Program",
         "note": "Class is conducted",
         "hw": null
       }
@@ -123,11 +147,23 @@
     "posted_date": "14-12-2026",
     "posted_date_iso": "2026-12-14",
     "event_date_iso": "2026-12-14",
-    "text": "Daily Class Update\n14-12-2026\n\nPeriod 4: Maths\nCh- Geometry Exercise 5 was discussed and completed.\nHW- Revise the same\n\nPeriod 6: Art & Craft\nComposition Art- Santa Claus\nHW- Complete any unfinished work related to drawing and coloring.\n\nPeriod 8: Life Skills\nCh 15 Murali is a good swimmer but has been explained.",
+    "text": "Daily Class Update\n14-12-2026\n\nPeriod 1: Science\nClass test was conducted\n\nPeriod 2: Science\nOral Revision of chapter ‘Weather, Seasons and Clothing’ was done\n\nPeriod 4: Maths\nCh- Geometry Exercise 5 was discussed and completed.\nHW- Revise the same\n\nPeriod 6: Art & Craft\nComposition Art- Santa Claus\nHW- Complete any unfinished work related to drawing and coloring.\n\nPeriod 8: Life Skills\nCh 15 Murali is a good swimmer but has been explained.",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
     "periods": [
+      {
+        "period": 1,
+        "subject": "Science",
+        "note": "Class test was conducted",
+        "hw": null
+      },
+      {
+        "period": 2,
+        "subject": "Science",
+        "note": "Oral Revision of chapter ‘Weather, Seasons and Clothing’ was done",
+        "hw": null
+      },
       {
         "period": 4,
         "subject": "Maths",
