@@ -26,7 +26,7 @@
     "posted_date": "15-12-2026",
     "posted_date_iso": "2026-12-15",
     "event_date_iso": "2026-12-15",
-    "text": "Daily Class Update\n15-12-2026\n\nPeriod 1: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\n\nPeriod 2: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\nHW- Read the chapter ‘Light and Sound’\n\nPeriod 3: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.6\n\nPeriod 4: Maths\nOral Revision\n\nPeriod 5: Computer Science\nChapter 7: New words and True or false is done in notebook\n\nPeriod 6: Dance\nClass is conducted\n\nPeriod 7: GK\nScience- Oral revision of chapter ‘Water’ was done\n\nPeriod 8: Reading Program\nClass is conducted",
+    "text": "Daily Class Update\n15-12-2026\n\nPeriod 1: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\n\nPeriod 2: Science\nExplanation of chapter ‘Light and Sound’ was done in the textbook\nHW- Read the chapter ‘Light and Sound’\n\nPeriod 3: Social Studies\nChapter No.5\nNotebook Writing\nHW- Read Chapter No.6\n\nPeriod 4: Maths\nOral Revision\n\nPeriod 5: Computer Science\nChapter 7: New words and True or false is done in notebook\n\nPeriod 6: Dance\nClass is conducted\n\nPeriod 7: GK\nScience- Oral revision of chapter ‘Water’ was done\n\nPeriod 8: Reading Program\nClass is conducted\n\nPeriod 9: Hindi\nचुंबक का पहाड़ के मौखिक अभ्यास लिए गए",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
@@ -77,6 +77,12 @@
         "period": 8,
         "subject": "Reading Program",
         "note": "Class is conducted",
+        "hw": null
+      },
+      {
+        "period": 9,
+        "subject": "Hindi",
+        "note": "चुंबक का पहाड़ के मौखिक अभ्यास लिए गए",
         "hw": null
       }
     ],
@@ -141,6 +147,28 @@
     "exam_cycle": [
       "PT-2"
     ]
+  },
+  {
+    "id": "8b24b835533499ec",
+    "posted_date": "15-12-2026",
+    "posted_date_iso": "2026-12-15",
+    "event_date_iso": "2026-12-19",
+    "text": "Dear Parent,\n\nThe much-awaited SNBP Christmas Carnival is just around the corner! We look forward to welcoming you and your family on Saturday, 19th December 2026, from 5:00 p.m. to 9:30 p.m.\n\nPlease note:\n\n1. Entry Coupons: Entry for students and both parents is free. Three coupons will be sent in the child’s diary over the next two days. Kindly carry these coupons and present them at the entry gate.\n2. Additional Guests: Entry coupons for relatives and friends can be purchased separately from the school Admin Desk.\n3. Game & Ride Coupons: Coupons for games and rides will also be available for purchase at the Admin Desk from 16th to 18th December 2026, between 8:30 a.m. and 10:00 a.m.\n\nGet ready for a wonderful evening filled with exciting games, thrilling rides, delicious food and lots of gifts!",
+    "attachment_url": null,
+    "category": "General/Other",
+    "method": "default",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.5,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
   },
   {
     "id": "665950087d4ee11d",
