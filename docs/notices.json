@@ -1,5 +1,34 @@
 [
   {
+    "id": "8f6185127759603c",
+    "posted_date": "16-12-2026",
+    "posted_date_iso": "2026-12-16",
+    "event_date_iso": "2026-12-16",
+    "text": "Daily Class Update\n16-12-2026\n\nPeriod 3: Marathi\nअंकलेखन 41-50 स्पष्टीकरण व वहीत लेखन केले.",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 3,
+        "subject": "Marathi",
+        "note": "अंकलेखन 41-50 स्पष्टीकरण व वहीत लेखन केले.",
+        "hw": null
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
     "id": "2e783ceb58cca797",
     "posted_date": "15-12-2026",
     "posted_date_iso": "2026-12-15",
