@@ -4,16 +4,46 @@
     "posted_date": "16-12-2026",
     "posted_date_iso": "2026-12-16",
     "event_date_iso": "2026-12-16",
-    "text": "Daily Class Update\n16-12-2026\n\nPeriod 3: Marathi\nअंकलेखन 41-50 स्पष्टीकरण व वहीत लेखन केले.",
+    "text": "Daily Class Update\n16-12-2026\n\nPeriod 1: Assembly\nAssembly is conducted\n\nPeriod 2: Science\nProxy Math oral revision was done.\n\nPeriod 3: Marathi\nअंकलेखन 41-50 स्पष्टीकरण व वहीत लेखन केले.\n\nPeriod 4: Maths\nPractice worksheets of measurement were discussed and completed.\nHW- Remaining questions of practice worksheet - Measurement\n\nPeriod 5: Computer Science\nChapter 7 questions and answers 1 and 2 are done\n\nPeriod 8: Maths\nTime - Practice worksheet were discussed and completed.\nHW- Complete practice worksheet pg no 51",
     "attachment_url": null,
     "category": "Daily Class Update",
     "method": "api",
     "periods": [
       {
+        "period": 1,
+        "subject": "Assembly",
+        "note": "Assembly is conducted",
+        "hw": null
+      },
+      {
+        "period": 2,
+        "subject": "Science",
+        "note": "Proxy Math oral revision was done.",
+        "hw": null
+      },
+      {
         "period": 3,
         "subject": "Marathi",
         "note": "अंकलेखन 41-50 स्पष्टीकरण व वहीत लेखन केले.",
         "hw": null
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Practice worksheets of measurement were discussed and completed.",
+        "hw": "Remaining questions of practice worksheet - Measurement"
+      },
+      {
+        "period": 5,
+        "subject": "Computer Science",
+        "note": "Chapter 7 questions and answers 1 and 2 are done",
+        "hw": null
+      },
+      {
+        "period": 8,
+        "subject": "Maths",
+        "note": "Time - Practice worksheet were discussed and completed.",
+        "hw": "Complete practice worksheet pg no 51"
       }
     ],
     "is_timetable": false,
