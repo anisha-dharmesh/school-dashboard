@@ -1,9 +1,14 @@
 # III F Notice Board — frontend
 
-React + TypeScript + Vite app for the dashboard. Deployed to GitHub Pages by
-`.github/workflows/scrape.yml`, which builds this app and copies `../docs/*.json`
-(scraper output) plus `../docs/study/**/*.json` (hand-authored
-study chapters) into `dist/data/` so the app can fetch them at runtime.
+React + TypeScript + Vite app for the dashboard.
+
+## Deployment
+
+Connect `anisha-dharmesh/school-dashboard` to Netlify with `main` as the
+production branch. The root `netlify.toml` builds `web/`, serves the app on
+direct visits to React routes, and proxies `/data/` to the repository's `docs/`
+directory on `main`. GitHub Actions runs the scraper and commits its results
+there. Data-only commits update the served JSON without a Netlify build.
 
 ## Local development
 

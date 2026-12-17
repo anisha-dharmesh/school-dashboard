@@ -1,4 +1,4 @@
-name: Scrape & deploy
+name: Scrape school data
 
 on:
   schedule:
@@ -6,27 +6,17 @@ on:
     - cron: "30 9 * * *"
     - cron: "30 11 * * *"
     - cron: "30 15 * * *"
-  push:
-    branches: [main]
-    # web/** = frontend changes; the workflow file itself so editing it redeploys.
-    paths: ["web/**", ".github/workflows/scrape.yml"]
   workflow_dispatch: {}
 
 concurrency:
-  group: pages
+  group: scrape-school-data
   cancel-in-progress: false
 
 jobs:
   scrape:
-    # A frontend-only push doesn't need a fresh scrape -- the deploy job
-    # below still runs (via its `if: always() && ...`) and just reuses
-    # whatever docs/*.json is already on disk.
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    outputs:
-      notices_failed: ${{ steps.scrape.outputs.notices_failed }}
     steps:
       - uses: actions/checkout@v6
 
@@ -37,9 +27,8 @@ jobs:
       - run: pip install -r requirements.txt
 
       # Exit code 3 = the notices feed failed but Daily Updates were still
-      # saved (EXIT_NOTICES_FAILED in main.py). Carry on and deploy those; the
-      # notices-check job at the end then marks the run as failed. Any other
-      # non-zero code stops here as usual.
+      # saved (EXIT_NOTICES_FAILED in main.py). Publish that data by committing
+      # it, then flag the notices failure. Other error codes stop the workflow.
       - id: scrape
         run: |
           code=0
@@ -79,99 +68,8 @@ jobs:
           fi
           git push
 
-      # Handed to the deploy job as a build artifact rather than left for it
-      # to re-checkout: actions/checkout in a later job of the same run
-      # still resolves to the commit that triggered the workflow, not the
-      # one just pushed above, so a second checkout would silently deploy
-      # stale data. Uploaded even on the "nothing changed" no-op path, since
-      # the deploy job runs regardless and needs *some* copy of the data.
-      - uses: actions/upload-artifact@v6
-        with:
-          name: docs-data
-          path: |
-            docs/notices.json
-            docs/portion_schedules.json
-            docs/holidays.json
-            docs/events_calendar.json
-            docs/last_updated.json
-            docs/timetable.json
-            docs/study/index.json
-            docs/study/*/*.json
-
-  deploy:
-    needs: [scrape]
-    if: always() && (needs.scrape.result == 'success' || needs.scrape.result == 'skipped')
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v6
-
-      # Only exists when `scrape` actually ran (schedule/workflow_dispatch)
-      # -- a frontend-only push skips `scrape` entirely, so there's nothing
-      # to download and this job's own checkout above already has current
-      # docs/*.json (nothing skipped touches it).
-      - name: Download scraped data artifact
-        if: needs.scrape.result == 'success'
-        uses: actions/download-artifact@v7
-        with:
-          name: docs-data
-          path: docs-data
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 24
-          cache: npm
-          cache-dependency-path: web/package-lock.json
-
-      - run: npm ci
-        working-directory: web
-
-      - run: npm run build
-        working-directory: web
-
-      # Runtime-fetched, not bundled: notices.json only grows, and bundling
-      # it would bust the JS/CSS cache hash on every scrape run. See
-      # web/src/features/data/dataSlice.ts and
-      # web/src/features/study/studySlice.ts (same pattern -- a new
-      # study chapter is just a JSON file here, no code or workflow change).
-      - name: Copy scraped data + add SPA fallback into the build output
+      - name: Flag notices feed failure
+        if: steps.scrape.outputs.notices_failed == 'true'
         run: |
-          mkdir -p web/dist/data
-          if [ -d docs-data ]; then
-            cp -r docs-data/. web/dist/data/
-          else
-            cp docs/*.json web/dist/data/
-            cp -r docs/study web/dist/data/study
-          fi
-          # GitHub Pages has no server-side rewrite -- a hard refresh or
-          # shared link on a client-side route (e.g. /exam/Half-Yearly)
-          # would otherwise 404. Copying index.html to 404.html makes
-          # Pages serve the app shell for any unmatched path; React Router
-          # then renders the right route from the URL client-side.
-          cp web/dist/index.html web/dist/404.html
-
-      - uses: actions/configure-pages@v6
-
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: web/dist
-
-      - id: deployment
-        uses: actions/deploy-pages@v5
-
-  # Keeps a notices failure visible (red run, failure email) even though the
-  # rest of the update was published.
-  notices-check:
-    needs: [scrape, deploy]
-    if: always() && needs.scrape.outputs.notices_failed == 'true'
-    runs-on: ubuntu-latest
-    permissions: {}
-    steps:
-      - run: |
-          echo "::error::The school's notices feed failed, so no new notices were fetched. Daily Updates were still processed. See the scrape job's log for what the school's system returned."
+          echo "::error::The school's notices feed failed, so no new notices were fetched. Daily Updates were still processed. See the scrape step log for details."
           exit 1

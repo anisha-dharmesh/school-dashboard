@@ -11,11 +11,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      // Silently swaps in a new build the moment one's deployed (this repo
-      // pushes a fresh one twice a day via the scrape workflow) -- without
-      // this, a phone that already installed the app would keep serving
-      // whatever bundle was cached at install time until someone thought to
-      // force-quit and relaunch it.
+      // Refresh the cached app shell on an installed PWA after a frontend deploy.
+      // The app fetches scraped data separately at runtime.
       registerType: "autoUpdate",
       includeAssets: ["favicon.ico", "favicon.svg", "apple-touch-icon-180x180.png"],
       manifest: {

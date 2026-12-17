@@ -16,9 +16,9 @@ export const studyKey = (subjectSlug: string, chapterSlug: string) => `${subject
 // adding one is dropping in that file and re-running build_study_index.py.
 export const fetchStudyChapter = createAsyncThunk<StudyChapter, string>("study/fetchChapter", async (key) => {
   const res = await fetch(`${import.meta.env.BASE_URL}data/study/${key}.json?_=${Date.now()}`);
-  // A missing file can come back as 200 with the SPA's index.html, so check
-  // the content-type too or it surfaces as a JSON-parse error.
-  if (!res.ok || !(res.headers.get("content-type") ?? "").includes("json")) {
+  // The SPA fallback returns HTML, while GitHub's raw JSON is served as plain text.
+  const contentType = res.headers.get("content-type") ?? "";
+  if (!res.ok || !(contentType.includes("json") || contentType.startsWith("text/plain"))) {
     throw new Error(`No study page found for "${key}"`);
   }
   return res.json() as Promise<StudyChapter>;

@@ -12,9 +12,7 @@ dist
 dist-ssr
 *.local
 
-# Copied from ../docs by the predev script for local `npm run dev` --
-# generated, not source. The deploy workflow does the equivalent copy into
-# dist/data at build time.
+# Generated from ../docs by predev for local development.
 public/data
 
 # Editor directories and files

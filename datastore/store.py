@@ -23,11 +23,10 @@ EXAM_CYCLE_WINDOW_DAYS = 21
 EXAM_CYCLE_FUTURE_WINDOW_DAYS = 45
 
 # A notice occasionally shares a personal mobile number or inbox ("contact
-# Mr. X -- 98765xxxxx") meant for one interested parent to call, not for
-# the public GitHub Pages site this data ends up on -- redact both before
-# they're ever written to notices.json. Indian mobile numbers only
-# (10 digits starting 6-9, optionally with a +91/91 prefix): scoped that
-# way, with a \b on each side, so it never eats into an unrelated longer
+# Mr. X -- 98765xxxxx") meant for one interested parent to call. Redact
+# both before writing notices.json for the public dashboard. The phone pattern
+# matches Indian mobile numbers (10 digits starting 6-9, optionally with a
+# +91/91 prefix), with a \b on each side to avoid matching an unrelated longer
 # digit run (a UDISE/admission code) or a DD-MM-YYYY date.
 _PHONE_RE = re.compile(r"\b(?:\+?91[-\s]?)?[6-9]\d{9}\b")
 _EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
