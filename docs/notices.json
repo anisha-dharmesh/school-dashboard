@@ -1,5 +1,27 @@
 [
   {
+    "id": "73c91343e50d79da",
+    "posted_date": "19-12-2026",
+    "posted_date_iso": "2026-12-19",
+    "event_date_iso": "2026-12-19",
+    "text": "Dear Parent,\n\nWe cordially invite you, your family, friends and guests to the Christmas Carnival at SNBP Wagholi on 19th December! Join us for an evening filled with yummy food, exciting games, thrilling rides and loads of fun!",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/19122026111614.jpg",
+    "category": "General/Other",
+    "method": "default",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.5,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
     "id": "07def95a50ac05d5",
     "posted_date": "18-12-2026",
     "posted_date_iso": "2026-12-18",
