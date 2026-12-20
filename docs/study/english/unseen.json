@@ -4,7 +4,8 @@
   "term": "Term 1",
   "number": 7,
   "tests": [
-    "Half Yearly"
+    "Half Yearly",
+    "PT-2"
   ],
   "sections": [
     {

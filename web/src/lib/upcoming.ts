@@ -1,6 +1,6 @@
 import { chapterKey } from "./study";
 import type { EventsCalendar, Holidays, Notice, PortionSchedules, SyntheticNotice, UpcomingItem } from "../types";
-import { daysUntil, parseISO } from "./date";
+import { daysUntil, fmtDate, parseISO, todayISO } from "./date";
 import { cyclesOf, latestExamCycle } from "./notices";
 
 /** One dated entry in the "This week" strip -- a holiday/event with no
@@ -57,13 +57,38 @@ export function buildWeekStripItems(
 // over rather than showing twice) -- matching on subject alone would also
 // catch that subject's regular class tests earlier in the same cycle
 // window, which are a different, smaller test.
-function buildSyntheticExamEntries(notices: Notice[], portionSchedules: PortionSchedules, currentCycle: string | null): SyntheticNotice[] {
+function buildSyntheticExamEntries(
+  notices: Notice[],
+  portionSchedules: PortionSchedules,
+  eventsCalendar: EventsCalendar,
+  currentCycle: string | null,
+): SyntheticNotice[] {
   if (!currentCycle) return [];
-  const portionData = portionSchedules[currentCycle];
-  const portionNotice = notices.find(
+  const schedule = portionSchedules[currentCycle]?.schedule;
+  const portionNotice = notices.filter(
     (r) => r.category === "Exam/Test" && r.material_type === "Portion" && r.exam_cycle === currentCycle,
-  );
-  if (!portionData?.schedule || !portionNotice) return [];
+  ).sort((a, b) => b.posted_date_iso.localeCompare(a.posted_date_iso))[0];
+  if (!portionNotice) return [];
+
+  if (!schedule?.length) {
+    const today = todayISO();
+    const window = eventsCalendar.exam_windows.find((exam) =>
+      exam.end_iso >= today && exam.name.replace(/^Periodic Test (\d+)$/i, "PT-$1") === currentCycle,
+    );
+    if (!window) return [];
+    const dateRange = `${fmtDate(parseISO(window.start_iso))} – ${fmtDate(parseISO(window.end_iso))}`;
+    return [{
+      ...portionNotice,
+      id: `exam-window-${currentCycle}-${window.start_iso}`,
+      method: "synthetic",
+      isSynthetic: true,
+      material_type: null,
+      calendar_event_id: null,
+      exam_cycle: currentCycle,
+      event_date_iso: window.start_iso > today ? window.start_iso : today,
+      text: `${window.name} · ${dateRange}\n\nAnnual calendar dates. See the school’s portion sheet for subject dates and topics.`,
+    }];
+  }
 
   const realExamSlots = new Set(
     notices
@@ -71,10 +96,10 @@ function buildSyntheticExamEntries(notices: Notice[], portionSchedules: PortionS
       .map((r) => `${r.subject}|${r.event_date_iso}`),
   );
 
-  return portionData.schedule
+  return schedule
     .filter((row) => !realExamSlots.has(`${row.subject}|${row.date_iso}`))
     .map((row) => ({
-      id: `portion-${currentCycle}-${row.subject}`.replace(/\s+/g, "-"),
+      id: `portion-${currentCycle}-${row.date_iso}-${row.subject}`.replace(/\s+/g, "-"),
       category: "Exam/Test",
       method: "synthetic",
       periods: [],
@@ -146,7 +171,7 @@ export function buildUpcomingItems(
   eventsCalendar: EventsCalendar,
 ): UpcomingItem[] {
   const currentCycle = latestExamCycle(notices);
-  const synthetic = buildSyntheticExamEntries(notices, portionSchedules, currentCycle);
+  const synthetic = buildSyntheticExamEntries(notices, portionSchedules, eventsCalendar, currentCycle);
   const masterList = buildMasterListEntries(notices, holidays, eventsCalendar);
 
   return [...notices.filter((r) => r.material_type !== "Portion"), ...synthetic, ...masterList]

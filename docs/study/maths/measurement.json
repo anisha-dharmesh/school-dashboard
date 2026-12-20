@@ -3,7 +3,9 @@
   "chapter": "Measurement",
   "term": "Term 1",
   "number": 5,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "Units of Measurement",

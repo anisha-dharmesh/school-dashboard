@@ -107,8 +107,8 @@ function ChapterList({ subjectSlug }: { subjectSlug: string }) {
   const terms = [...new Set(subject.chapters.map((c) => c.term).filter(Boolean) as string[])];
   const test = params.get("test") ?? "All";
   const matching = subject.chapters.filter((c) => test === "All" || c.tests.includes(test));
-  const current = matching.filter((c) => c.term !== ARCHIVED_TERM);
-  const archived = matching.filter((c) => c.term === ARCHIVED_TERM);
+  const current = test === "All" ? matching.filter((c) => c.term !== ARCHIVED_TERM) : matching;
+  const archived = test === "All" ? matching.filter((c) => c.term === ARCHIVED_TERM) : [];
   const chapters = showArchive ? [...current, ...archived] : current;
   const setFilter = (value: string | undefined) => {
     const next = new URLSearchParams(params);

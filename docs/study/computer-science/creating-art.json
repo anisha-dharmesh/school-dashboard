@@ -3,7 +3,9 @@
   "chapter": "Creating Art with Code",
   "term": "Term 2",
   "number": 5,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "New Words",

@@ -3,7 +3,9 @@
   "chapter": "Time",
   "term": "Term 2",
   "number": 6,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "Remember",

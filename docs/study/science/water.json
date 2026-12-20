@@ -3,7 +3,9 @@
   "chapter": "Water",
   "term": "Term 2",
   "number": 1,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "New Words",
@@ -277,6 +279,47 @@
           "answer": "Clothes dry faster in summers because the heat of the sun is more and water evaporates quickly. In winter the heat from the sun is less, so clothes take longer to dry.",
           "sources": {
             "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "Changing water into water vapour by heating is called ___.",
+              "answers": [
+                "evaporation"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "___ is the main source of water on Earth.",
+              "answers": [
+                "Rain"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Odd One Out",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Ocean, wells, tube wells, hand pump",
+          "answer": "Ocean",
+          "sources": {
+            "revisionSheet": true
           }
         }
       ]

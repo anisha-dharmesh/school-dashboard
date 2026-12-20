@@ -3,7 +3,9 @@
   "chapter": "Division",
   "term": "Term 2",
   "number": 1,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "Division Terms",
@@ -161,6 +163,27 @@
           "sources": {
             "notes": true
           }
+        },
+        {
+          "question": "382 ÷ 3",
+          "answer": "Quotient = 127, Remainder = 1",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "563 ÷ 4",
+          "answer": "Quotient = 140, Remainder = 3",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "5384 ÷ 7",
+          "answer": "Quotient = 769, Remainder = 1",
+          "sources": {
+            "revisionSheet": true
+          }
         }
       ]
     },
@@ -236,6 +259,35 @@
           "answer": "8539 ÷ 7 = 1219, remainder 6. So, 1219 boxes are needed and 6 cans will be left over.",
           "sources": {
             "notes": true
+          }
+        },
+        {
+          "question": "A school divides 2,472 students equally into six houses. How many students are in each house?",
+          "answer": "2,472 ÷ 6 = 412 students in each house.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 2: Choose the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Find the remainder when 96 is divided by 7.",
+          "options": "(i) 5 (ii) 4 (iii) 3",
+          "answer": "(i) 5",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "How many groups of 8 are in 96?",
+          "options": "(i) 12 (ii) 14 (iii) 13",
+          "answer": "(i) 12",
+          "sources": {
+            "revisionSheet": true
           }
         }
       ]

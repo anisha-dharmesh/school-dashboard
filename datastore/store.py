@@ -156,7 +156,9 @@ def _normalize_match_text(s: str) -> str:
     collapse whitespace/case."""
     s = re.sub(r"\([^)]*\)\s*$", "", s)
     s = re.sub(r"\s*&\s*|\band\b", " ", s, flags=re.I)
-    return re.sub(r"\s+", " ", s).strip().lower()
+    s = re.sub(r"[-–—,;:()?!]+", " ", s).lower()
+    s = re.sub(r"\b([a-z]{4,})s\b", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def _cycles_matching_chapter(subject, chapter, portion_schedules: dict) -> list:
@@ -177,7 +179,8 @@ def _cycles_matching_chapter(subject, chapter, portion_schedules: dict) -> list:
         for row in cycle_data.get("schedule", []):
             if row.get("subject") != subject:
                 continue
-            if needle in _normalize_match_text(row.get("portion", "")):
+            aliases = {_normalize_match_text(alias) for alias in row.get("chapter_aliases", [])}
+            if needle in aliases or (not needle.isdecimal() and needle in _normalize_match_text(row.get("portion", ""))):
                 matches.append(cycle)
                 break
     return matches
@@ -250,10 +253,23 @@ def tag_exam_cycles(records: list, portion_schedules: dict = None) -> list:
         if r["category"] == "Exam/Test":
             r["exam_cycle"] = nearest_cycle(wd, EXAM_SCHEDULE_WINDOW_DAYS)
         elif r["category"] == "Subject Notes" and r.get("material_type") in ("Worksheet", "Revision", "Notes"):
-            matched = _cycles_matching_chapter(r.get("subject"), r.get("chapter"), portion_schedules)
+            chapter = r.get("chapter")
+            if not chapter and r.get("material_type") == "Notes":
+                heading = re.search(r"\bch(?:apter)?\.?\s*[-:]?\s*\d+\s*[-:.]?\s*([^\n]+)", r["text"], re.I)
+                if heading:
+                    chapter = heading.group(1).strip()
+            matched = _cycles_matching_chapter(r.get("subject"), chapter, portion_schedules)
             if not matched:
                 cycle = nearest_future_cycle(wd, EXAM_CYCLE_FUTURE_WINDOW_DAYS) or nearest_cycle(wd, EXAM_CYCLE_WINDOW_DAYS)
-                matched = [cycle] if cycle else []
+                # A reviewed portion row includes alternate chapter titles. When
+                # a note names a different chapter, dates alone are insufficient
+                # to place it in that exam's portion.
+                reviewed_portion = any(
+                    row.get("subject") == r.get("subject") and "chapter_aliases" in row
+                    for row in portion_schedules.get(cycle, {}).get("schedule", [])
+                )
+                named_note = r.get("material_type") == "Notes" and chapter and not chapter.strip().isdecimal()
+                matched = [cycle] if cycle and not (reviewed_portion and named_note) else []
             r["exam_cycle"] = matched
         else:
             r["exam_cycle"] = None

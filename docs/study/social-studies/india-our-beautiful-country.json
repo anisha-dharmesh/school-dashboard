@@ -4,7 +4,8 @@
   "term": "Term 2",
   "number": 2,
   "tests": [
-    "Class Test"
+    "Class Test",
+    "PT-2"
   ],
   "sections": [
     {
@@ -119,7 +120,8 @@
                 "Deccan"
               ],
               "sources": {
-                "notes": true
+                "notes": true,
+                "revisionSheet": true
               }
             }
           ]
@@ -176,7 +178,8 @@
           "answer": false,
           "explanation": "The Deccan Plateau is called the Southern Plateau.",
           "sources": {
-            "notes": true
+            "notes": true,
+            "revisionSheet": true
           }
         },
         {
@@ -300,6 +303,70 @@
           "sources": {
             "notes": true
           }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Complete the Landforms Rhyme",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "The ___ say we are old high peaks that spread cold.",
+              "answers": [
+                "Northern Mountains"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "Fertile ___ grow grains that need summer, winter and rain.",
+              "answers": [
+                "Plains"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The ___ cries, I am hot, thirsty and so dry.",
+              "answers": [
+                "Great Indian Desert"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The ___ is rocky, rough and higher than plains.",
+              "answers": [
+                "Southern Plateau"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The ___ are beautiful lands with water all around.",
+              "answers": [
+                "Islands"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "___ are full of water and flow all the year around.",
+              "answers": [
+                "Rivers"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
         }
       ]
     }

@@ -3,7 +3,9 @@
   "chapter": "ध्वनिदर्शक शब्द",
   "term": "Term 2",
   "number": null,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "ध्वनिदर्शक शब्द म्हणजे काय?",

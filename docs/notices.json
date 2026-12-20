@@ -92,7 +92,8 @@
     "paired": false,
     "calendar_event_id": null,
     "exam_cycle": [
-      "Half Yearly"
+      "Half Yearly",
+      "PT-2"
     ]
   },
   {
@@ -546,9 +547,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "8b24b835533499ec",
@@ -868,9 +867,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "7763f403006cd0d1",
@@ -1728,9 +1725,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "ce027a1e33e32f00",
@@ -2028,9 +2023,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "016c6d20338e8033",
@@ -2077,9 +2070,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "73cb4b8a3e7a473c",
@@ -2420,9 +2411,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "9a8a1ee5344cc536",
@@ -2516,9 +2505,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "9248f97c2e99a33c",
@@ -2761,9 +2748,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "9ba258b4acd8a09b",
@@ -2857,9 +2842,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "b8452e7348eb3879",
@@ -3061,9 +3044,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "e3e7fb06fe0a4e94",
@@ -3188,9 +3169,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "10ba9ce9d0d32db4",
@@ -3213,9 +3192,7 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "a37606d5195bab75",
@@ -3281,9 +3258,7 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [
-      "PT-2"
-    ]
+    "exam_cycle": []
   },
   {
     "id": "b1150683fb0a3ed3",
@@ -4147,7 +4122,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "2a389966cb60bc83",
@@ -4170,7 +4147,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "cd95b7dc7a6ce467",
@@ -4236,7 +4215,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "6309d4f5c1b45f6a",
@@ -4258,7 +4239,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "7e7706fb8be82911",
@@ -4372,7 +4355,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "04a4e645f0c0ee05",
@@ -4394,7 +4379,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "62d2c159ae343725",
@@ -4509,7 +4496,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "92b7dfa0e95f19e7",
@@ -4553,7 +4542,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "06e3fc6ba804a60c",
@@ -4575,7 +4566,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "e291d4be06fefcc7",
@@ -4619,7 +4612,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "4b634c240c691f54",
@@ -4740,7 +4735,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "adb980553b53ed62",
@@ -4862,7 +4859,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "1ea6e740ab30bab3",
@@ -5166,7 +5165,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "b762beb33496fc14",
@@ -5288,7 +5289,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "3b2c74837024e97e",
@@ -5543,7 +5546,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "5acb2328dfa65b36",
@@ -5675,7 +5680,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "afddf8f422bcaadc",
@@ -5697,7 +5704,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "893901943951aa80",
@@ -6010,7 +6019,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "527a71783362815b",
@@ -6148,7 +6159,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "cd3ab54ee7d82033",
@@ -6269,7 +6282,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "beb1c8d9afe682ea",
@@ -6434,7 +6449,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "9670fe1c18334c9a",
@@ -6456,7 +6473,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "68a114a4218676b7",
@@ -6478,7 +6497,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "62385d8b299479c2",
@@ -6522,7 +6543,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "a24b90845c162078",
@@ -6721,7 +6744,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "1f2ef7ca820eb91b",
@@ -6744,7 +6769,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "ba1a9fa6f6aeebf5",
@@ -6903,7 +6930,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "e6f665b3137067f4",
@@ -7136,7 +7165,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "4a026ddcae07920e",
@@ -7226,7 +7257,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "54c3fa835bfdb32a",
@@ -7248,7 +7281,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "ac6a4024f0c2bbec",
@@ -7392,7 +7427,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "ff317669c6c4c196",
@@ -7415,7 +7452,9 @@
     "paired": false,
     "calendar_event_id": null,
     "other_section": true,
-    "exam_cycle": []
+    "exam_cycle": [
+      "PT-2"
+    ]
   },
   {
     "id": "614fc052364bb245",
@@ -18000,7 +18039,8 @@
     "paired": false,
     "calendar_event_id": null,
     "exam_cycle": [
-      "PT-1"
+      "PT-1",
+      "Half Yearly"
     ],
     "worksheet_numbers": null
   },
@@ -22402,7 +22442,9 @@
     "answer_key_url": null,
     "paired": false,
     "calendar_event_id": null,
-    "exam_cycle": [],
+    "exam_cycle": [
+      "PT-1"
+    ],
     "worksheet_numbers": null
   },
   {

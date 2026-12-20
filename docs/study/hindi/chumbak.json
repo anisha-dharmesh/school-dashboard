@@ -3,7 +3,9 @@
   "chapter": "चुंबक का पहाड़",
   "term": "Term 2",
   "number": null,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "कठिन शब्द",
@@ -94,7 +96,8 @@
           "options": "(क) भेड़ों को (ख) गायों को (ग) भैसों को (घ) बकरियों को",
           "answer": "भेड़ों को",
           "sources": {
-            "textbook": true
+            "textbook": true,
+            "revisionSheet": true
           }
         },
         {
@@ -102,7 +105,8 @@
           "options": "(क) जूता (ख) कपड़ा (ग) टोपी (घ) डंडा",
           "answer": "जूता",
           "sources": {
-            "textbook": true
+            "textbook": true,
+            "revisionSheet": true
           }
         },
         {
@@ -247,7 +251,8 @@
           "question": "पहाड़ पर कितने गड़रिये गए थे?",
           "answer": "पहाड़ पर तीन गड़रिये गए थे।",
           "sources": {
-            "notes": true
+            "notes": true,
+            "revisionSheet": true
           }
         },
         {
@@ -261,7 +266,8 @@
           "question": "गड़रिये पहाड़ पर क्या करने गए थे?",
           "answer": "गड़रिये पहाड़ पर भेड़ों को चराने गए थे।",
           "sources": {
-            "notes": true
+            "notes": true,
+            "revisionSheet": true
           }
         }
       ]

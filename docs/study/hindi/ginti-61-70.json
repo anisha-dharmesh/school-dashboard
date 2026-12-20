@@ -1,0 +1,85 @@
+{
+  "subject": "Hindi",
+  "chapter": "गिनती ६१ से ७०",
+  "term": "Term 2",
+  "number": null,
+  "tests": [],
+  "sections": [
+    {
+      "title": "संख्या और वर्तनी",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "६१",
+          "meaning": "इकसठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६२",
+          "meaning": "बासठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६३",
+          "meaning": "तिरसठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६४",
+          "meaning": "चौंसठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६५",
+          "meaning": "पैंसठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६६",
+          "meaning": "छियासठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६७",
+          "meaning": "सड़सठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६८",
+          "meaning": "अड़सठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६९",
+          "meaning": "उनहत्तर",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "७०",
+          "meaning": "सत्तर",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

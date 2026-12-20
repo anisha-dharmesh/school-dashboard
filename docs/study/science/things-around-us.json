@@ -1,0 +1,94 @@
+{
+  "subject": "Science",
+  "chapter": "Things Around Us",
+  "term": "Term 2",
+  "number": 4,
+  "tests": [],
+  "sections": [
+    {
+      "title": "Key Ideas",
+      "type": "block",
+      "layout": "list",
+      "note": "Use this review alongside the school’s Chapter 4 notes in the Notes tab.",
+      "items": [
+        {
+          "heading": "Natural and Human-made Things",
+          "lines": [
+            "Natural things occur in nature. A tree, a river and a stone are natural things.",
+            "People make human-made things. A pencil, a glass bottle and a school bag are human-made things.",
+            "Natural things can be living, like a tree, or non-living, like a rock. Human-made objects such as a chair are non-living."
+          ]
+        },
+        {
+          "heading": "Characteristics of Living Things",
+          "lines": [
+            "Living things grow, need energy, breathe and respond to changes around them. They can produce young of their own kind.",
+            "Most animals move from place to place. Plants stay rooted, but parts of a plant can move. A shoot may bend towards the light.",
+            "Animals obtain food by eating plants or other animals. Green plants use sunlight, water and carbon dioxide to make food.",
+            "Living things have a life cycle. A frog hatches, grows, can produce young and eventually dies."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sort the Things",
+      "type": "match",
+      "sets": [
+        {
+          "columns": ["Thing", "Group"],
+          "pairs": [
+            { "left": "Banyan tree", "right": "Natural and living" },
+            { "left": "Pebble", "right": "Natural and non-living" },
+            { "left": "Clay pot", "right": "Human-made and non-living" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "All natural things are living.",
+          "answer": false,
+          "explanation": "Water, rocks and air are natural and non-living."
+        },
+        {
+          "statement": "A seed can be alive even when you cannot see it growing.",
+          "answer": true
+        },
+        {
+          "statement": "A moving toy car is alive because it moves.",
+          "answer": false,
+          "explanation": "A battery or a push can make the toy move. The toy has no life cycle and does not grow or produce young."
+        },
+        {
+          "statement": "The leaves of a touch-me-not plant can fold when touched.",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "title": "Explain Your Answer",
+      "type": "qa",
+      "items": [
+        {
+          "question": "A rosebush and a stone are both natural. Which is living? Give two reasons.",
+          "answer": "The rosebush is living. It grows and can produce seeds that grow into new plants."
+        },
+        {
+          "question": "Why is a wooden chair human-made even though wood comes from a tree?",
+          "answer": "The wood comes from nature. A person shapes and joins the wood to make a chair."
+        },
+        {
+          "question": "Give one example of a plant responding to its surroundings.",
+          "answer": "A young plant on a windowsill may bend towards the light coming through the window."
+        },
+        {
+          "question": "How is a puppy growing different from a balloon getting bigger?",
+          "answer": "The puppy’s body grows as it develops. The balloon stretches because someone adds air."
+        }
+      ]
+    }
+  ]
+}

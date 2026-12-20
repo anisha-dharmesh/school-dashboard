@@ -1,0 +1,39 @@
+{
+  "subject": "English",
+  "chapter": "Story Writing",
+  "term": "Term 2",
+  "number": null,
+  "tests": [
+    "PT-2"
+  ],
+  "sections": [
+    {
+      "title": "PT-2 Revision 2: Complete the Story",
+      "type": "qa",
+      "items": [
+        {
+          "question": "It was a windy afternoon. Mira was walking back from school when a colourful balloon flew towards her. Complete this story using at least six words from the help box: cold, catch, jump, happy, home, mother, sky.",
+          "answer": "Mira saw the balloon floating in the sky. She made a little jump to catch it. The wind was cold, so she hurried home and showed it to her mother. Mira was very happy to have found such a lovely balloon.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Story-Writing Checklist",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "lines": [
+            "Continue from the given story opening.",
+            "Use at least six different words from the help box.",
+            "Write a clear beginning, middle and ending.",
+            "Check spelling, punctuation and capital letters."
+          ]
+        }
+      ]
+    }
+  ]
+}

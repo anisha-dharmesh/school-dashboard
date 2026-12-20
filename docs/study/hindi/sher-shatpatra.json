@@ -3,7 +3,9 @@
   "chapter": "शेर और शतपत्र",
   "term": "Term 2",
   "number": null,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "कठिन शब्द",

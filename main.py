@@ -114,7 +114,12 @@ def gap_fill_since(since: str) -> str:
     cycle (PT-1, Half Yearly) -- term 1 material is stale and not worth
     backfilling."""
     portion_schedules = load(PORTION_SCHEDULES_PATH) if Path(PORTION_SCHEDULES_PATH).exists() else {}
-    days = [d["date_iso"] for cycle in portion_schedules.values() for d in cycle.get("schedule", [])]
+    today = date.today().isoformat()
+    last_exam_days = [
+        max(row["date_iso"] for row in cycle["schedule"])
+        for cycle in portion_schedules.values() if cycle.get("schedule")
+    ]
+    days = [day for day in last_exam_days if day < today]
     if not days:
         return since
     return max(since or "", (date.fromisoformat(max(days)) + timedelta(days=1)).isoformat())

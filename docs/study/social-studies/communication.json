@@ -3,7 +3,9 @@
   "chapter": "Communication",
   "term": "Term 2",
   "number": 3,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "New Words",
@@ -147,7 +149,36 @@
           "question": "Anita lives in Mumbai. Anita's grandfather uses the courier service to send her home-made cookies on her birthday. Why does he choose courier service to send cookies?",
           "answer": "Anita's grandfather chooses the courier service to send her cookies because they will reach her in a day or two.",
           "sources": {
-            "notes": true
+            "notes": true,
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 2: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "SMS stands for Short Mobile Service.",
+          "answer": false,
+          "explanation": "SMS stands for Short Message Service.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 2: Choose the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Which means of communication lets you watch the Republic Day practice?",
+          "options": "(a) Radio (b) Newspaper (c) Television (d) E-reader",
+          "answer": "(c) Television",
+          "sources": {
+            "revisionSheet": true
           }
         }
       ]

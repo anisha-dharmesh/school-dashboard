@@ -3,7 +3,9 @@
   "chapter": "ससा (कविता)",
   "term": "Term 2",
   "number": null,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "कविता",

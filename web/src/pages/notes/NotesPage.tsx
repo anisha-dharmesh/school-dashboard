@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { useAppSelector } from "../../app/hooks";
 import { fmtDate, parseDMY, parseISO } from "../../lib/date";
 import { cyclesOf } from "../../lib/notices";
@@ -31,7 +30,8 @@ export default function NotesPage() {
   const notices = useAppSelector((s) => s.data.notices);
   const portionSchedules = useAppSelector((s) => s.data.portionSchedules);
   const studyIndex = useAppSelector((s) => s.data.studyIndex);
-  const [cycleFilter, setCycleFilter] = useState("All");
+  const [searchParams, setSearchParams] = useSearchParams();
+  const cycleFilter = searchParams.get("test") ?? "All";
 
   const subjects = [...new Set(notices.filter((r) => r.category === "Subject Notes" && r.subject).map((r) => r.subject as string))].sort();
   // Computer Science sorts first alphabetically, but reads better tucked at
@@ -51,10 +51,8 @@ export default function NotesPage() {
     ? notices.filter((r) => r.category === "Subject Notes" && r.subject === activeSubject && !(r.material_type === "Answer Key" && r.paired))
     : [];
 
-  // Every cycle this subject has any material for -- the filter's own
-  // option list, so it never depends on (and can always recover from)
-  // whatever the filter is currently narrowed to.
-  const cycles = [...new Set(items.flatMap(cyclesOf))];
+  const scheduledCycles = Object.keys(portionSchedules).filter((cycle) => findScheduleRow(portionSchedules, cycle, activeSubject));
+  const cycles = [...new Set([...items.flatMap(cyclesOf), ...scheduledCycles])];
   const effectiveCycle = cycles.includes(cycleFilter) ? cycleFilter : "All";
   const cycleItems = effectiveCycle === "All" ? items : items.filter((r) => cyclesOf(r).includes(effectiveCycle));
 
@@ -75,7 +73,7 @@ export default function NotesPage() {
 
   return (
     <>
-      <ToggleGroup size="sm" value={activeSubject ? [activeSubject] : []} onValueChange={(v) => v[0] && navigate(`/notes/${encodeURIComponent(v[0])}`)}>
+      <ToggleGroup size="sm" value={activeSubject ? [activeSubject] : []} onValueChange={(v) => v[0] && navigate({ pathname: `/notes/${encodeURIComponent(v[0])}`, search: searchParams.toString() })}>
         {orderedSubjects.map((s) => (
           <ToggleGroupItem key={s} value={s} title={s}>
             <span className="md:hidden">{subjectAbbr(s)}</span>
@@ -89,7 +87,11 @@ export default function NotesPage() {
       ) : (
         <>
           {cycles.length > 0 && (
-            <ToggleGroup size="sm" value={[effectiveCycle]} onValueChange={(v) => setCycleFilter(v[0] ?? "All")}>
+            <ToggleGroup size="sm" value={[effectiveCycle]} onValueChange={(v) => setSearchParams((params) => {
+              if (v[0] && v[0] !== "All") params.set("test", v[0]);
+              else params.delete("test");
+              return params;
+            })}>
               <ToggleGroupItem value="All">All</ToggleGroupItem>
               {cycles.map((c) => (
                 <ToggleGroupItem key={c} value={c}>
@@ -105,14 +107,14 @@ export default function NotesPage() {
             </div>
           )}
 
-          {scheduleRow && (
+          {(scheduleRow || portionNotice?.attachment_url) && (
             <Card size="sm" className="max-w-md gap-2">
               <CardHeader>
                 <CardTitle>
-                  Exam Portion <span className="text-muted-foreground">· {fmtDate(parseISO(scheduleRow.date_iso))}</span>
+                  Exam Portion {scheduleRow && <span className="text-muted-foreground">· {fmtDate(parseISO(scheduleRow.date_iso))}</span>}
                 </CardTitle>
-                {scheduleRow.portion && <CardDescription>{scheduleRow.portion}</CardDescription>}
-                {scheduleRow.marks ? (
+                {scheduleRow?.portion && <CardDescription>{scheduleRow.portion}</CardDescription>}
+                {scheduleRow?.marks ? (
                   <CardAction>
                     <Badge variant="secondary">{scheduleRow.marks} marks</Badge>
                   </CardAction>

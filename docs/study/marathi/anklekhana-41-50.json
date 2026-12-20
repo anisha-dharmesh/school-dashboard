@@ -1,0 +1,57 @@
+{
+  "subject": "Marathi",
+  "chapter": "अंकलेखन ४१ ते ५०",
+  "term": "Term 2",
+  "number": null,
+  "tests": [
+    "PT-2"
+  ],
+  "sections": [
+    {
+      "title": "अंक व अक्षरी लेखन",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "४१",
+          "meaning": "एकेचाळीस"
+        },
+        {
+          "word": "४२",
+          "meaning": "बेचाळीस"
+        },
+        {
+          "word": "४३",
+          "meaning": "त्रेचाळीस"
+        },
+        {
+          "word": "४४",
+          "meaning": "चव्वेचाळीस"
+        },
+        {
+          "word": "४५",
+          "meaning": "पंचेचाळीस"
+        },
+        {
+          "word": "४६",
+          "meaning": "सेहेचाळीस"
+        },
+        {
+          "word": "४७",
+          "meaning": "सत्तेचाळीस"
+        },
+        {
+          "word": "४८",
+          "meaning": "अठ्ठेचाळीस"
+        },
+        {
+          "word": "४९",
+          "meaning": "एकोणपन्नास"
+        },
+        {
+          "word": "५०",
+          "meaning": "पन्नास"
+        }
+      ]
+    }
+  ]
+}

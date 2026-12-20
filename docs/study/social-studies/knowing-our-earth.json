@@ -4,7 +4,8 @@
   "term": "Term 2",
   "number": 1,
   "tests": [
-    "Class Test"
+    "Class Test",
+    "PT-2"
   ],
   "sections": [
     {
@@ -251,7 +252,8 @@
           "statement": "A globe is rotated to see the entire Earth.",
           "answer": true,
           "sources": {
-            "textbook": true
+            "textbook": true,
+            "revisionSheet": true
           }
         },
         {
@@ -479,6 +481,20 @@
               "right": "Red"
             }
           ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 2: Choose the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "What are large land masses called?",
+          "options": "(a) Continents (b) Countries (c) Cities (d) Oceans",
+          "answer": "(a) Continents",
+          "sources": {
+            "revisionSheet": true
+          }
         }
       ]
     }

@@ -3,7 +3,9 @@
   "chapter": "जंगली प्राणी, कोण कुठे राहतो, कीटकांची ओळख",
   "term": "Term 2",
   "number": null,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "जंगली प्राणी",

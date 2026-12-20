@@ -111,5 +111,86 @@
         "portion": "साहित्य - गेहूँ की बालियाँ,मधुर वाणी, ऐसे किया छुट्टियों का सदुपयोग\nव्याकरण - मात्राएँ शब्द और वाक्य, संज्ञा, गिनती (1 से 35 तक)\nरचनात्मक अभिव्यक्ति - चित्र वर्णन\nअपठित गद्यांश"
       }
     ]
+  },
+  "PT-2": {
+    "max_marks": 40,
+    "notes": [
+      "There will be regular classes after the exams.",
+      "No half days will be allowed under any circumstances.",
+      "If your ward is unwell, kindly do not send him/her to school. They will be given average marks based on their performance in the class and next exam.",
+      "No retests will be conducted."
+    ],
+    "schedule": [
+      {
+        "date_iso": "2027-01-04",
+        "day": "Monday",
+        "subject": "Social Studies",
+        "marks": 40,
+        "portion": "Knowing Our Earth, India - Our Beautiful Country, Communication",
+        "chapter_aliases": [
+          "India Our beautiful country",
+          "INDIA - Our Beautiful Country"
+        ]
+      },
+      {
+        "date_iso": "2027-01-05",
+        "day": "Tuesday",
+        "subject": "Science",
+        "marks": 40,
+        "portion": "Water, Weather, Seasons and Clothing",
+        "chapter_aliases": []
+      },
+      {
+        "date_iso": "2027-01-06",
+        "day": "Wednesday",
+        "subject": "Marathi",
+        "marks": 40,
+        "portion": "साहित्य: मुंगीताई (कविता), प्राण्यांची नावे, कीटकांची ओळख, कोण कुठे राहतो?, माझी आगगाडीतून सफर, ससा (कविता), अंकलेखन - ४१ ते ५०\nव्याकरण: समानार्थी शब्द, विरुद्धार्थी शब्द, ध्वनिदर्शक शब्द\nलेखन कौशल्य: चित्रवर्णन\nअपठित उतारा",
+        "chapter_aliases": [
+          "मुंगीताई, माझी आगगाडीतून सफर",
+          "माझी अगगाडीतून सफर",
+          "ध्वनीदर्शक शब्द",
+          "जंगली प्राणी, कोण कुठे राहतो, कीटकांची ओळख",
+          "प्राणी व त्यांची नावे, कीटकांची ओळख, कोण कुठे राहतो?"
+        ]
+      },
+      {
+        "date_iso": "2027-01-07",
+        "day": "Thursday",
+        "subject": "Maths",
+        "marks": 40,
+        "portion": "Measurement, Division, Time",
+        "chapter_aliases": []
+      },
+      {
+        "date_iso": "2027-01-08",
+        "day": "Friday",
+        "subject": "Hindi",
+        "marks": 40,
+        "portion": "साहित्य: चुंबक का पहाड़, शेर और शतपत्र\nव्याकरण: वचन, सर्वनाम, विशेषण, क्रिया, गिनती (36 से 60)\nरचनात्मक अभिव्यक्ति: पत्र लेखन (अनौपचारिक पत्र)\nअपठित गद्यांश",
+        "chapter_aliases": []
+      },
+      {
+        "date_iso": "2027-01-09",
+        "day": "Saturday",
+        "subject": "Computer Science",
+        "marks": 40,
+        "portion": "Coding: Creating Art with Code, The Magic of Repeating Steps",
+        "chapter_aliases": []
+      },
+      {
+        "date_iso": "2027-01-11",
+        "day": "Monday",
+        "subject": "English",
+        "marks": 40,
+        "portion": "Literature: The Prize, A Good Boy, Heidi Teaches Peter\nGrammar: Pronoun, Article, Verbs (am, is, are, have, has, had, was, were)\nComposition: Story Writing\nUnseen Comprehension",
+        "chapter_aliases": [
+          "1",
+          "Pronouns, Articles",
+          "Pronouns & Articles",
+          "Verb"
+        ]
+      }
+    ]
   }
 }

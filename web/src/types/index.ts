@@ -97,7 +97,7 @@ export interface PtmEntry {
 export interface EventsCalendar {
   events: CalendarEventEntry[];
   ptm: PtmEntry[];
-  exam_windows: unknown[];
+  exam_windows: { name: string; start_iso: string; end_iso: string }[];
 }
 
 export interface LastUpdated {

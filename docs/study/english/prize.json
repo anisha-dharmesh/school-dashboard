@@ -3,7 +3,9 @@
   "chapter": "The Prize",
   "term": "Term 2",
   "number": 1,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "New Words",

@@ -3,7 +3,9 @@
   "chapter": "माझी आगगाडीतून सफर",
   "term": "Term 2",
   "number": 8,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "शब्दार्थ",

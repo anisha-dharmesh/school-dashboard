@@ -1,0 +1,192 @@
+{
+  "subject": "Hindi",
+  "chapter": "गिनती ३६ से ६०",
+  "term": "Term 2",
+  "number": null,
+  "tests": [
+    "PT-2"
+  ],
+  "sections": [
+    {
+      "title": "संख्या और वर्तनी",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "३६",
+          "meaning": "छत्तीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "३७",
+          "meaning": "सैंतीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "३८",
+          "meaning": "अड़तीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "३९",
+          "meaning": "उनतालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४०",
+          "meaning": "चालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४१",
+          "meaning": "इकतालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४२",
+          "meaning": "बयालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४३",
+          "meaning": "तैंतालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४४",
+          "meaning": "चवालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४५",
+          "meaning": "पैंतालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४६",
+          "meaning": "छियालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४७",
+          "meaning": "सैंतालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४८",
+          "meaning": "अड़तालीस",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "४९",
+          "meaning": "उनचास",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५०",
+          "meaning": "पचास",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५१",
+          "meaning": "इक्यावन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५२",
+          "meaning": "बावन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५३",
+          "meaning": "तिरपन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५४",
+          "meaning": "चौवन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५५",
+          "meaning": "पचपन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५६",
+          "meaning": "छप्पन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५७",
+          "meaning": "सत्तावन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५८",
+          "meaning": "अट्ठावन",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "५९",
+          "meaning": "उनसठ",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "६०",
+          "meaning": "साठ",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    }
+  ]
+}

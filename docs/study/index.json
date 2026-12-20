@@ -64,7 +64,8 @@
           "term": "Term 1",
           "number": 7,
           "tests": [
-            "Half Yearly"
+            "Half Yearly",
+            "PT-2"
           ]
         },
         {
@@ -72,7 +73,9 @@
           "title": "The Prize",
           "term": "Term 2",
           "number": 1,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "mowglis-brothers",
@@ -93,14 +96,18 @@
           "title": "A Good Boy (Poem)",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "heidi-teaches-peter",
           "title": "Heidi Teaches Peter",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "pronouns-articles",
@@ -108,7 +115,17 @@
           "term": "Term 2",
           "number": null,
           "tests": [
-            "Class Test"
+            "Class Test",
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "story-writing",
+          "title": "Story Writing",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
           ]
         },
         {
@@ -116,7 +133,9 @@
           "title": "Verbs",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         }
       ]
     },
@@ -177,25 +196,72 @@
           "tests": []
         },
         {
+          "slug": "unseen",
+          "title": "अपठित गद्यांश",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "ginti-36-60",
+          "title": "गिनती ३६ से ६०",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "ginti-61-70",
+          "title": "गिनती ६१ से ७०",
+          "term": "Term 2",
+          "number": null,
+          "tests": []
+        },
+        {
           "slug": "chumbak",
           "title": "चुंबक का पहाड़",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "patra-lekhan",
+          "title": "पत्र लेखन",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "vyakaran-extra",
+          "title": "व्याकरण: लिंग, अशुद्धि-शोधन और भाषा-खेल",
           "term": "Term 2",
           "number": null,
           "tests": []
         },
         {
           "slug": "vyakaran-2",
-          "title": "व्याकरण: विशेषण, सर्वनाम, लिंग, वचन, अशुद्धि-शोधन",
+          "title": "व्याकरण: वचन, सर्वनाम, विशेषण, क्रिया",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "sher-shatpatra",
           "title": "शेर और शतपत्र",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         }
       ]
     },
@@ -204,11 +270,22 @@
       "slug": "marathi",
       "chapters": [
         {
+          "slug": "mungitai",
+          "title": "मुंगीताई",
+          "term": "Term 2",
+          "number": 7,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
           "slug": "aaggaadi",
           "title": "माझी आगगाडीतून सफर",
           "term": "Term 2",
           "number": 8,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "nyayadhish",
@@ -225,6 +302,24 @@
           "tests": []
         },
         {
+          "slug": "anklekhana-41-50",
+          "title": "अंकलेखन ४१ ते ५०",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "unseen",
+          "title": "अपठित उतारा",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
           "slug": "aaple-madatnis",
           "title": "आपले मदतनीस",
           "term": "Term 2",
@@ -232,25 +327,49 @@
           "tests": []
         },
         {
+          "slug": "chitra-varnan",
+          "title": "चित्रवर्णन",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
           "slug": "jungli-prani",
           "title": "जंगली प्राणी, कोण कुठे राहतो, कीटकांची ओळख",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "dhvanidarshak",
           "title": "ध्वनिदर्शक शब्द",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
+        },
+        {
+          "slug": "vyakaran-pt2",
+          "title": "व्याकरण: समानार्थी आणि विरुद्धार्थी शब्द",
+          "term": "Term 2",
+          "number": null,
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "sasa",
           "title": "ससा (कविता)",
           "term": "Term 2",
           "number": null,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         }
       ]
     },
@@ -263,14 +382,18 @@
           "title": "Measurement",
           "term": "Term 1",
           "number": 5,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "division",
           "title": "Division",
           "term": "Term 2",
           "number": 1,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "fractions",
@@ -284,7 +407,9 @@
           "title": "Time",
           "term": "Term 2",
           "number": 6,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         }
       ]
     },
@@ -324,20 +449,31 @@
           "title": "Water",
           "term": "Term 2",
           "number": 1,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "weather-seasons-clothing",
           "title": "Weather, Seasons and Clothing",
           "term": "Term 2",
           "number": 2,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "solar-system",
           "title": "The Solar System",
           "term": "Term 2",
           "number": 3,
+          "tests": []
+        },
+        {
+          "slug": "things-around-us",
+          "title": "Things Around Us",
+          "term": "Term 2",
+          "number": 4,
           "tests": []
         }
       ]
@@ -388,7 +524,8 @@
           "term": "Term 2",
           "number": 1,
           "tests": [
-            "Class Test"
+            "Class Test",
+            "PT-2"
           ]
         },
         {
@@ -397,7 +534,8 @@
           "term": "Term 2",
           "number": 2,
           "tests": [
-            "Class Test"
+            "Class Test",
+            "PT-2"
           ]
         },
         {
@@ -405,7 +543,9 @@
           "title": "Communication",
           "term": "Term 2",
           "number": 3,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "living-and-working-together",
@@ -425,7 +565,9 @@
           "title": "Creating Art with Code",
           "term": "Term 2",
           "number": 5,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         },
         {
           "slug": "motors",
@@ -439,7 +581,9 @@
           "title": "The Magic of Repeating Steps",
           "term": "Term 2",
           "number": 6,
-          "tests": []
+          "tests": [
+            "PT-2"
+          ]
         }
       ]
     }

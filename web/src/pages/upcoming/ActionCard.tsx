@@ -1,4 +1,5 @@
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, NotebookText } from "lucide-react";
+import { Link } from "react-router-dom";
 import type { UpcomingItem } from "../../types";
 import { useAppSelector } from "../../app/hooks";
 import { CATEGORY_META, MATERIAL_GROUPS } from "../../lib/constants";
@@ -12,6 +13,7 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "../../compo
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "../../components/ui/tabs";
 import { Separator } from "../../components/ui/separator";
 import { Badge } from "../../components/ui/badge";
+import { Button } from "../../components/ui/button";
 import AttachmentLink from "../../components/ui/AttachmentLink";
 import PeriodList from "../../components/notices/PeriodList";
 import MaterialItem from "../../components/materials/MaterialItem";
@@ -21,6 +23,7 @@ import styles from "./ActionCard.module.css";
 export default function ActionCard({ item }: { item: UpcomingItem }) {
   const notices = useAppSelector((s) => s.data.notices);
   const studyIndex = useAppSelector((s) => s.data.studyIndex);
+  const portionSchedules = useAppSelector((s) => s.data.portionSchedules);
 
   const state = item._days < 0 ? "past" : item._days === 0 ? "today" : item._days <= 3 ? "soon" : "future";
   const stateClass = state === "past" ? styles.statePast : "";
@@ -36,29 +39,25 @@ export default function ActionCard({ item }: { item: UpcomingItem }) {
   const categoryMeta = CATEGORY_META[item.category];
   const kind = categoryMeta.label;
   const KindIcon = categoryMeta.icon;
-  // A real "class test" notice isn't itself the formal Half Yearly/PT-1 exam
-  // -- exam_cycle is just an internal grouping heuristic (nearest
-  // named-cycle anchor in time) used to pull in the right prep material, not
-  // something that should read as "this test IS that exam". Only the
-  // portion-table-derived entries genuinely are that exam.
-  const isExamEntry = "isSynthetic" in item && item.isSynthetic && item.category === "Exam/Test";
-  const cycleSuffix = isExamEntry && item.exam_cycle ? ` · ${item.exam_cycle}` : "";
+  const cycle = item.category === "Exam/Test" && typeof item.exam_cycle === "string" ? item.exam_cycle : undefined;
+  const examRow = cycle ? portionSchedules[cycle]?.schedule.find((row) => row.subject === item.subject && row.date_iso === item.event_date_iso) : undefined;
+  const isExamEntry = !!cycle && (
+    ("isSynthetic" in item && item.isSynthetic) ||
+    !!examRow
+  );
+  const cycleSuffix = isExamEntry ? ` · ${cycle}` : "";
 
   const relatedMaterials = sortMaterialsByTypeThenDate(relatedMaterialsFor(notices, item));
   const materialGroups = MATERIAL_GROUPS.map((g) => ({
     ...g,
     items: relatedMaterials.filter((m) => m.material_type === g.type),
   })).filter((g) => g.items.length > 0);
-  // exam_cycle is only ever a plain string on an Exam/Test record -- the
-  // array shape belongs to Subject Notes records, which Upcoming now also
-  // renders alongside everything else, so this narrows rather than assumes.
-  const cycle = typeof item.exam_cycle === "string" ? item.exam_cycle : undefined;
-  // A class test names its chapter; a formal exam entry links to the subject's
-  // chapters carrying that exam's label.
-  const studyPath =
-    item.category === "Exam/Test"
-      ? (chapterStudyPath(studyIndex, item.subject, item.chapter) ?? (isExamEntry ? subjectStudyPath(studyIndex, item.subject, cycle) : undefined))
-      : undefined;
+  const examStudyPath = isExamEntry ? subjectStudyPath(studyIndex, item.subject, cycle) : undefined;
+  const chapterPath = item.category === "Exam/Test" && !isExamEntry ? chapterStudyPath(studyIndex, item.subject, item.chapter) : undefined;
+  const studyPath = examStudyPath ?? chapterPath ?? (isExamEntry ? subjectStudyPath(studyIndex, item.subject) : undefined);
+  const notesPath = item.category === "Exam/Test" && item.subject
+    ? `/notes/${encodeURIComponent(item.subject)}${isExamEntry && cycle ? `?test=${encodeURIComponent(cycle)}` : ""}`
+    : undefined;
 
   return (
     <Collapsible defaultOpen={isFocusDay}>
@@ -68,9 +67,10 @@ export default function ActionCard({ item }: { item: UpcomingItem }) {
             <span title={`${kind}${cycleSuffix}`} className="mt-0.5 shrink-0">
               <KindIcon className="size-4 text-muted-foreground" />
             </span>
-            <CardTitle className="min-w-0">{noticeTitle(item)}</CardTitle>
+            <CardTitle className="min-w-0">{noticeTitle(item)}{isExamEntry && item.subject && <span className="text-muted-foreground">{cycleSuffix}</span>}</CardTitle>
           </div>
           <CardAction className="flex items-center gap-2">
+            {examRow?.marks && <Badge variant="outline">{examRow.marks} marks</Badge>}
             <Badge variant={badgeVariant}>{badgeText}</Badge>
             <ChevronDown className="size-4 text-muted-foreground group-data-panel-open:hidden" />
             <ChevronUp className="hidden size-4 text-muted-foreground group-data-panel-open:inline" />
@@ -79,7 +79,17 @@ export default function ActionCard({ item }: { item: UpcomingItem }) {
         <CollapsibleContent>
           <CardContent className="flex flex-col gap-2 pb-4">
             {item.periods?.length ? <PeriodList periods={item.periods} /> : <div className={styles.full}>{highlightDates(item.text)}</div>}
-            {studyPath && <StudyLink to={studyPath} label={item.chapter ? "Study this chapter" : "Study for this exam"} />}
+            {(studyPath || notesPath) && (
+              <div className="flex flex-wrap items-center gap-2">
+                {studyPath && <StudyLink to={studyPath} label={examStudyPath ? "Study for this exam" : chapterPath ? "Study this chapter" : "Study material"} />}
+                {notesPath && (
+                  <Button size="xs" variant="outline" nativeButton={false} render={<Link to={notesPath} />}>
+                    <NotebookText />
+                    Subject notes
+                  </Button>
+                )}
+              </div>
+            )}
             <AttachmentLink url={item.attachment_url} />
             {relatedMaterials.length > 0 && <Separator />}
             {relatedMaterials.length === 1 ? (

@@ -3,7 +3,9 @@
   "chapter": "Weather, Seasons and Clothing",
   "term": "Term 2",
   "number": 2,
-  "tests": [],
+  "tests": [
+    "PT-2"
+  ],
   "sections": [
     {
       "title": "New Words",
@@ -518,6 +520,63 @@
           "answer": "Krish gets wet in the rain. A woollen coat cannot stop rainwater from getting in. It is not waterproof, whereas a raincoat can keep the rainwater away.",
           "sources": {
             "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "The condition of the atmosphere of a place at a particular time is called ___.",
+              "answers": [
+                "weather"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "Trees shed their leaves in the ___ season.",
+              "answers": [
+                "autumn"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "Fibres made by humans in factories are called human-made or ___ fibres.",
+              "answers": [
+                "synthetic"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Odd One Out",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Umbrella, sweater, gumboots, raincoat",
+          "answer": "Sweater",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "Nylon, terrycot, polyester, silk",
+          "answer": "Silk",
+          "sources": {
+            "revisionSheet": true
           }
         }
       ]
