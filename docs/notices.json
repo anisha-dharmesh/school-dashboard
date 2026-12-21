@@ -1,5 +1,269 @@
 [
   {
+    "id": "82c35fbe51e87de2",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "PFA\nRevision: No.1 & 2  \nsubject - Marathi ",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/21122026203455.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Marathi",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      1,
+      2
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "906244deef2f687e",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Dear Parent,\nPFA Revision 1 of Science ",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/2112202615241.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Science",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      1
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "279d91f544a59871",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Daily Class Update\n21-12-2026\n\nPeriod 1: Science\nRevision 1 was done\n\nPeriod 3: Marathi\nउजळणी 1 & 2 स्पष्टीकरण व वहीत लेखन केले.\nHW- उजळणी चे वाचन करणे.\n\nPeriod 4: Maths\nRevision 3 was discussed and completed.\nHW- Complete Revision 2\n\nPeriod 5: Computer Science\nRevision 1 was done in note book\n\nPeriod 9: English\nRevision 1,3 was done in the class.\nHW- Complete revision -2 in notebook.",
+    "attachment_url": null,
+    "category": "Daily Class Update",
+    "method": "api",
+    "periods": [
+      {
+        "period": 1,
+        "subject": "Science",
+        "note": "Revision 1 was done",
+        "hw": null
+      },
+      {
+        "period": 3,
+        "subject": "Marathi",
+        "note": "उजळणी 1 & 2 स्पष्टीकरण व वहीत लेखन केले.",
+        "hw": "उजळणी चे वाचन करणे."
+      },
+      {
+        "period": 4,
+        "subject": "Maths",
+        "note": "Revision 3 was discussed and completed.",
+        "hw": "Complete Revision 2"
+      },
+      {
+        "period": 5,
+        "subject": "Computer Science",
+        "note": "Revision 1 was done in note book",
+        "hw": null
+      },
+      {
+        "period": 9,
+        "subject": "English",
+        "note": "Revision 1,3 was done in the class.",
+        "hw": "Complete revision -2 in notebook."
+      }
+    ],
+    "is_timetable": false,
+    "confidence": 1.0,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": null,
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "exam_cycle": null
+  },
+  {
+    "id": "4376da4351b9cc73",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "PFA for revision.4(H.W)",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/21122026152219.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": null,
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      4
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "f9d9a85a13dba3ba",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "PFA for math revision.3",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/21122026152059.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Maths",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      3
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "8700f97748465495",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Dear parents,\nPFA English Revision No. 1\n",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/21122026134132.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "English",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      1
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "ca4b30ed9b5bc81d",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Dear parents, \nPFA for Hindi revision no. 2",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/21122026104124.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Hindi",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      2
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "39cd4037b6fbd2be",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Dear parents, \nPFA for Computer science revision no. 1",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/2112202614025.jpg",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Computer Science",
+    "chapter": null,
+    "chapter_number": null,
+    "material_type": "Revision",
+    "worksheet_numbers": [
+      1
+    ],
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": [
+      "PT-2"
+    ]
+  },
+  {
+    "id": "e4a415f8a720d020",
+    "posted_date": "21-12-2026",
+    "posted_date_iso": "2026-12-21",
+    "event_date_iso": "2026-12-21",
+    "text": "Dear Parent,\n\nPFA notes for\nSubject : SST \nChapter : 4\nLiving and working together",
+    "attachment_url": "https://wagholierp.snbpinstitutes.in/NEWPHP/Teacher/Notice_photos/211220268947.pdf",
+    "category": "Subject Notes",
+    "method": "pattern",
+    "periods": [],
+    "is_timetable": false,
+    "confidence": 0.85,
+    "subject": "Social Studies",
+    "chapter": "Living and working together",
+    "chapter_number": 4,
+    "material_type": "Notes",
+    "worksheet_numbers": null,
+    "answer_key_url": null,
+    "paired": false,
+    "calendar_event_id": null,
+    "other_section": true,
+    "exam_cycle": []
+  },
+  {
     "id": "73c91343e50d79da",
     "posted_date": "19-12-2026",
     "posted_date_iso": "2026-12-19",
