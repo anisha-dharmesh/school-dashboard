@@ -813,6 +813,152 @@
           }
         }
       ]
+    },
+    {
+      "title": "क्रिया के प्रकार और कुछ क्रियाएँ",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "क्रिया दो प्रकार की होती है",
+          "lines": [
+            "सकर्मक क्रिया",
+            "अकर्मक क्रिया"
+          ],
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "heading": "कुछ क्रियाएँ",
+          "lines": [
+            "आना, उठना, हँसना, धोना, लिखना, सुखाना",
+            "रुकना, चलना, सोना, लड़ना, झुकना, नहाना"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 4: सही विशेषण शब्द चुनकर वाक्य पूरे कीजिए",
+      "type": "fib",
+      "sets": [
+        {
+          "note": "सुंदर, फुर्तीले, काला",
+          "items": [
+            {
+              "template": "कौआ ___ है।",
+              "answers": [
+                "काला"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "कमल ___ होता है।",
+              "answers": [
+                "सुंदर"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "मेरे दादा जी बहुत ___ हैं।",
+              "answers": [
+                "फुर्तीले"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: वचन बदलिए",
+      "type": "match",
+      "sets": [
+        {
+          "sources": {
+            "worksheet": true
+          },
+          "columns": [
+            "एकवचन",
+            "बहुवचन"
+          ],
+          "pairs": [
+            {
+              "left": "जूता",
+              "right": "जूते"
+            },
+            {
+              "left": "माला",
+              "right": "मालाएँ"
+            },
+            {
+              "left": "नदी",
+              "right": "नदियाँ"
+            },
+            {
+              "left": "तारा",
+              "right": "तारे"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: क्रिया शब्दों का वाक्य में प्रयोग",
+      "type": "qa",
+      "items": [
+        {
+          "question": "जाना",
+          "answer": "मुझे घर जाना है।",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "रोना",
+          "answer": "चोट लगने पर मुझे रोना आता है।",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "मिलना",
+          "answer": "आज मैं अपने मित्र से मिलने वाला हूँ।",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "पीना",
+          "answer": "मुझे दूध पीना पसंद है।",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "खाना",
+          "answer": "मुझे मिठाई खाना पसंद है।",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "चल",
+          "answer": "पंखा चल रहा है।",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

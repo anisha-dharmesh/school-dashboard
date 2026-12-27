@@ -179,6 +179,35 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 उजळणी २: कवितेच्या ओळी पूर्ण करा",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "एक होता ___, सांगा पाहू कसा?",
+              "answers": [
+                "ससा"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "___ ___ रंग अन् मऊ-मऊ अंग",
+              "answers": [
+                "पांढरा",
+                "पांढरा"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

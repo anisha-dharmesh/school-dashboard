@@ -174,6 +174,146 @@
           ]
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 4: Case Based Question",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Ananya is drawing a square window for her spaceship using the Artist Lab. Each side is 100 pixels long, and each turn is 90 degrees.",
+          "parts": [
+            {
+              "question": "(i) What is Ananya drawing?",
+              "answer": "A square window"
+            },
+            {
+              "question": "(ii) How many sides are there in a square?",
+              "answer": "4 sides"
+            },
+            {
+              "question": "(iii) How many degrees is each turn?",
+              "answer": "90 degrees"
+            },
+            {
+              "question": "(iv) Which block helps the artist to turn?",
+              "answer": "Turn right block"
+            }
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "Coding means giving ___ to a computer.",
+              "answers": [
+                "instructions"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Artist Lab is used to create ___ using code.",
+              "answers": [
+                "pictures"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "A square has ___ sides.",
+              "answers": [
+                "four"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Each angle of a square is ___ degrees.",
+              "answers": [
+                "90"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "The command used to move the artist forward is ___.",
+              "answers": [
+                "move forward"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: Missing Letters (Creating Art)",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "C _ D E",
+          "answer": "CODE",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "A R T _ S T",
+          "answer": "ARTIST",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "S Q U _ R E",
+          "answer": "SQUARE",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "T U R _",
+          "answer": "TURN",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "F O R W _ R D",
+          "answer": "FORWARD",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "C O M M _ N D",
+          "answer": "COMMAND",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "I N S T R _ C T I O N",
+          "answer": "INSTRUCTION",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

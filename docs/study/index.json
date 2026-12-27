@@ -78,6 +78,13 @@
           ]
         },
         {
+          "slug": "value-of-time",
+          "title": "Value of Time",
+          "term": "Term 2",
+          "number": 1,
+          "tests": []
+        },
+        {
           "slug": "mowglis-brothers",
           "title": "Mowgli's Brothers",
           "term": "Term 2",

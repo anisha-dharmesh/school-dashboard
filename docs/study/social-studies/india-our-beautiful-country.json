@@ -369,6 +369,48 @@
           ]
         }
       ]
+    },
+    {
+      "title": "PT-2 Worksheet: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "___ is situated at the southern tip of the Indian Peninsula.",
+              "answers": [
+                "Kanniyakumari"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "The Andaman and Nicobar Islands lie in the ___.",
+              "answers": [
+                "Bay of Bengal"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Desert means flat and levelled land.",
+          "answer": false,
+          "explanation": "A desert is a vast area of flat land covered with sand.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

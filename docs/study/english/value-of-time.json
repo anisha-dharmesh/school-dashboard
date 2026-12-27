@@ -1,0 +1,332 @@
+{
+  "subject": "English",
+  "chapter": "Value of Time",
+  "term": "Term 2",
+  "number": 1,
+  "tests": [],
+  "sections": [
+    {
+      "title": "New Words",
+      "type": "block",
+      "layout": "chips",
+      "items": [
+        {
+          "heading": "New Words",
+          "lines": [
+            "memorised",
+            "recitation",
+            "competition",
+            "attention",
+            "disturb",
+            "ridiculous",
+            "refusing",
+            "spots",
+            "nectar",
+            "bloom",
+            "hives",
+            "regularly",
+            "assignments",
+            "attempt",
+            "mumbling"
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Word Meanings & Sentences",
+      "type": "vocab",
+      "items": [
+        {
+          "word": "memorised",
+          "meaning": "learnt carefully so that it can be remembered",
+          "example": "We memorised our dialogue for the school play.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "attention",
+          "meaning": "an act of listening or doing something carefully",
+          "example": "We should give attention to safety rules.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "ridiculous",
+          "meaning": "very silly or funny",
+          "example": "It is ridiculous to wear a raincoat on a sunny day.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "assignments",
+          "meaning": "work that is given as part of studies",
+          "example": "We worked together on the science assignment.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "word": "mumbling",
+          "meaning": "speaking or saying something in a way that is not clear",
+          "example": "The class stopped mumbling when the teacher entered.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Multiple Choice Questions",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "On which day of the week is Mala playing in the park?",
+          "options": "(a) Monday (b) Sunday (c) Saturday",
+          "answer": "(b) Sunday",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Which option best represents the value of time?",
+          "options": "(a) I have all the time in the world to prepare for exams. (b) I will make a time table and achieve my goals. (c) I need to extend my play time and I will complete my homework later.",
+          "answer": "(b) I will make a time table and achieve my goals.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Why do ants not pay attention to Mala?",
+          "options": "(a) They were playing with each other. (b) They were collecting food for winter. (c) They were sleeping all day.",
+          "answer": "(b) They were collecting food for winter.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "\"Oh! Mummy, what shall I do? I have not studied at all.\" What does this show about Mala?",
+          "options": "(a) She is careless and does not value time. (b) She is careful and values time. (c) She is good but wastes time.",
+          "answer": "(a) She is careless and does not value time.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "You have to memorise six poems during your vacations. How do you plan to do so?",
+          "options": "(a) You wait for the last few days. (b) You plan a timetable to memorise the poems. (c) You forget about the poems.",
+          "answer": "(b) You plan a timetable to memorise the poems.",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Answer the Following Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Why do bees have to work on a sunny day?",
+          "answer": "Bees have to work on a sunny day because that's when flowers bloom and they collect nectar to fill their hives with honey for winter.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "Why does Mala's mother get angry with Mala?",
+          "answer": "Mala's mother gets angry with Mala because she has not been attending school regularly and there are tests and assignments approaching, but Mala hasn't studied.",
+          "sources": {
+            "notes": true
+          }
+        },
+        {
+          "question": "What does Mala promise at the end of the play?",
+          "answer": "At the end of the play, Mala promises that she will make a timetable for all her activities, giving enough time to both her studies and games.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reference to Context",
+      "type": "qa",
+      "items": [
+        {
+          "question": "\"No, no! We don't have any time for your game now. We are collecting nectar.\"",
+          "parts": [
+            {
+              "question": "(a) Who said these lines?",
+              "answer": "The lines were said by the bee."
+            },
+            {
+              "question": "(b) Who is the listener?",
+              "answer": "The listener is Mala."
+            },
+            {
+              "question": "(c) What was the listener's response?",
+              "answer": "Mala began to wonder why the bees were working on such a beautiful day. They could have played first and then done their work."
+            }
+          ],
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Higher Order Thinking Skills (HOTS)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Imagine you have your weekly tests coming up next week. How will you apply the learning from the story and prepare for the tests?",
+          "answer": "I will apply the learning from the story by making a timetable, breaking each subject into small parts, and studying regularly. This will help me manage time well and prepare for the tests.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Grammar Notes: Conjunctions",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Conjunctions",
+          "lines": [
+            "The words that we use to join two or more than two sentences or words are called conjunctions.",
+            "Examples: and, but, because, or",
+            "The bees and the squirrels are best friends.",
+            "Mala is strong but lazy."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Circle the Preposition",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "There is a garden near Mala's house.",
+          "answer": "near",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "The bee is in the beehive.",
+          "answer": "in",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "The dog is sleeping in the kennel.",
+          "answer": "in",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "A river is flowing down the hills.",
+          "answer": "down",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Underline the Conjunction",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "What do you like the most, milk or juice?",
+          "answer": "or",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "Mala missed her school bus because she did not want to go to school.",
+          "answer": "because",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "Mala is a nice girl but does not have many friends.",
+          "answer": "but",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "Fruits and vegetables are good for health.",
+          "answer": "and",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "Ria is sad because she spoilt her new dress.",
+          "answer": "because",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Correct the Spelling",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "hairstle",
+          "answer": "hairstyle",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "remamber",
+          "answer": "remember",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "surprice",
+          "answer": "surprise",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "benifit",
+          "answer": "benefit",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "prompt": "revice",
+          "answer": "revise",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    }
+  ]
+}

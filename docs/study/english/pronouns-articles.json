@@ -730,6 +730,207 @@
         }
       ],
       "layout": "list"
+    },
+    {
+      "title": "PT-2 Revision 1 and 7: Articles",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "My brother wants to become ___ engineer.",
+              "answers": [
+                "an"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "There is ___ bird on the tree.",
+              "answers": [
+                "a"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "He is ___ honest boy.",
+              "answers": [
+                "an"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "___ moon shines at night.",
+              "answers": [
+                "The"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "We visited ___ museum yesterday.",
+              "answers": [
+                "the"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "Ritu is reading ___ interesting story.",
+              "answers": [
+                "an"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "___ Earth moves around the Sun.",
+              "answers": [
+                "The"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "There is ___ butterfly on the flower.",
+              "answers": [
+                "a"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 1: Underline the Pronouns",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "She is my younger sister.",
+          "answer": "She",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "You should always speak politely.",
+          "answer": "You",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "The cat is hungry. It wants some milk.",
+          "answer": "It",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "We are learning English.",
+          "answer": "We",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "I have completed my homework.",
+          "answer": "I",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Articles",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "She has ___ apple in her bag.",
+              "answers": [
+                "an"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "We visited ___ temple near our house.",
+              "answers": [
+                "the"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "He is reading ___ interesting book.",
+              "answers": [
+                "an"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Underline the Pronouns",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Priya is my best friend. She is very kind.",
+          "answer": "She",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Rahul and I are brothers. We play football together.",
+          "answer": "I, We",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "This is my pencil. It is mine.",
+          "answer": "It, mine",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "My father is a teacher. He teaches English.",
+          "answer": "He",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "I met Riya yesterday. I gave her a gift.",
+          "answer": "I, I, her",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

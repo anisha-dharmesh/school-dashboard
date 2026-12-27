@@ -182,6 +182,58 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Worksheet: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "The ___ is still used by people in some areas to send and receive messages.",
+              "answers": [
+                "postal service"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: One Word and Unscramble",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "What is the full form of PIN?",
+          "answer": "Postal Index Number",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Unscramble: UOIEUCR",
+          "answer": "COURIER",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "People in villages still use postal services.",
+          "answer": true,
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }
