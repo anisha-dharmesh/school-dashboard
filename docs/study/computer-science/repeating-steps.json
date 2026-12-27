@@ -228,6 +228,136 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 2: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Eating lunch once is a real-life example of repetition.",
+          "answer": false,
+          "explanation": "It happens only once. Brushing teeth (left-right-left) is an example of repeating.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "The Repeat block helps the computer save space in code.",
+          "answer": true,
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "We can draw a star by looping \"move forward\" and \"turn right by 100 degrees\".",
+          "answer": false,
+          "explanation": "The turn is 144 degrees.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "Repeating steps makes coding ___.",
+              "answers": [
+                "easier"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Loop helps us avoid writing the same instructions ___ times.",
+              "answers": [
+                "multiple"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "The Repeat block is used to repeat instructions a ___ number of times.",
+              "answers": [
+                "specified"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: Match the Following",
+      "type": "match",
+      "sets": [
+        {
+          "sources": {
+            "worksheet": true
+          },
+          "columns": [
+            "Column A",
+            "Column B"
+          ],
+          "pairs": [
+            {
+              "left": "Repeat 4 times",
+              "right": "4 repetitions"
+            },
+            {
+              "left": "Loop",
+              "right": "Repeat instructions"
+            },
+            {
+              "left": "Triangle",
+              "right": "3 sides"
+            },
+            {
+              "left": "Turn block",
+              "right": "Change direction"
+            },
+            {
+              "left": "Artist Lab",
+              "right": "Draw pictures"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: Missing Letters (Repeating Steps)",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "L _ O P",
+          "answer": "LOOP",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "R E P _ A T",
+          "answer": "REPEAT",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "P A T T _ R N",
+          "answer": "PATTERN",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

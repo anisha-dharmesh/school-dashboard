@@ -405,6 +405,440 @@
           }
         }
       ]
+    },
+    {
+      "title": "Exercise 1: Use a.m. or p.m. (pg 127)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "8 o'clock at night",
+          "answer": "8 p.m.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Quarter past 3 in the afternoon",
+          "answer": "3:15 p.m.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Half past 7 in the morning",
+          "answer": "7:30 a.m.",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Quarter to 11 in the morning",
+          "answer": "10:45 a.m.",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercise 2: Write the Time in Two Ways (pg 130)",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Hour hand between 1 and 2, minute hand at 10",
+          "answer": "1:50, 10 minutes to 2",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Hour hand just past 6, minute hand at 3",
+          "answer": "6:15, quarter past 6",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Hour hand between 3 and 4, minute hand at 9",
+          "answer": "3:45, quarter to 4",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Hour hand just past 8, minute hand at 1",
+          "answer": "8:05, 5 minutes past 8",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Hour hand between 2 and 3, minute hand at 6",
+          "answer": "2:30, half past 2",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "20 minutes to 10",
+          "answer": "9:40",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "Quarter to 9",
+          "answer": "8:45",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "10 minutes to 4",
+          "answer": "3:50",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "10 minutes past 5",
+          "answer": "5:10",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "5 minutes to 6",
+          "answer": "5:55",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "25 minutes past 7",
+          "answer": "7:25",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exercises 3 and 4: Choose the Correct Option (pg 131-132)",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "9 hours = ___ minutes",
+          "options": "(i) 450 (ii) 540 (iii) 900",
+          "answer": "(ii) 540",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "6 hours 45 minutes = ___ minutes",
+          "options": "(i) 405 (ii) 645 (iii) 395",
+          "answer": "(i) 405",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "4 days = ___ hours",
+          "options": "(i) 24 (ii) 28 (iii) 96",
+          "answer": "(iii) 96",
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "question": "7 days 15 hours = ___ hours",
+          "options": "(i) 183 (ii) 715 (iii) 99",
+          "answer": "(i) 183",
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Calendar (pg 132)",
+      "type": "block",
+      "layout": "list",
+      "items": [
+        {
+          "heading": "Days and months",
+          "lines": [
+            "There are 7 days in a week. A year has 12 months and 365 days.",
+            "January, March, May, July, August, October and December have 31 days each.",
+            "April, June, September and November have 30 days each.",
+            "February has 28 days. Every fourth year is a leap year and has 366 days. February of a leap year has 29 days."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        },
+        {
+          "heading": "Writing dates",
+          "lines": [
+            "We write the date as Day/Month/Year.",
+            "3/2/2003 means 3rd February 2003."
+          ],
+          "sources": {
+            "textbook": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 3 and 4: Choose the Correct Option",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Charu was born on 25/7/2005. How old will she be on 25 July 2026?",
+          "options": "(i) 11 years (ii) 21 years (iii) 19 years",
+          "answer": "(ii) 21 years",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "How many days are there in 5 weeks?",
+          "options": "(i) 35 (ii) 79 (iii) 30",
+          "answer": "(i) 35",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "How many minutes are there in 2 hours?",
+          "options": "(i) 60 minutes (ii) 120 minutes (iii) 180 minutes",
+          "answer": "(ii) 120 minutes",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Sara starts reading at 3:15 in the afternoon. She finishes 45 minutes later. When does she finish?",
+          "options": "(i) 4:45 (ii) 4:00 (iii) 4:15",
+          "answer": "(ii) 4:00",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 3 and 4: Convert and Solve",
+      "type": "qa",
+      "items": [
+        {
+          "question": "3 years 5 months into months",
+          "answer": "(3 × 12) months + 5 months = 36 + 5 = 41 months",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "3 days 5 hours into hours",
+          "answer": "(3 × 24) hours + 5 hours = 72 + 5 = 77 hours",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "5 months into days",
+          "answer": "5 × 30 days = 150 days",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "4 years into days",
+          "answer": "4 × 365 days = 1460 days",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Rahul and his friends spent 2 hours 45 minutes watching a movie. How many minutes did they spend altogether?",
+          "answer": "(2 × 60) minutes + 45 minutes = 120 + 45 = 165 minutes",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Anita goes to school at 8:00 a.m. She comes back home at 2:00 p.m. How many hours does she spend in school?",
+          "answer": [
+            "8:00 a.m. to 12:00 noon = 4 hours",
+            "12:00 noon to 2:00 p.m. = 2 hours",
+            "Total time = 6 hours"
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 8: Amita's Vacation",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Amita is packing her bags to visit her grandparents.",
+          "parts": [
+            {
+              "question": "1. She takes 1 hour 20 minutes to pack. How many minutes is that?",
+              "answer": "60 + 20 = 80 minutes"
+            },
+            {
+              "question": "2. She stays with her grandparents for 2 weeks 2 days. How many days is that?",
+              "answer": "(2 × 7) + 2 = 16 days"
+            },
+            {
+              "question": "3. She does homework for 2 hours daily. How many minutes is that?",
+              "answer": "2 × 60 = 120 minutes"
+            },
+            {
+              "question": "4. She walks for 30 minutes in the morning. How many seconds is that?",
+              "answer": "30 × 60 = 1800 seconds"
+            },
+            {
+              "question": "5. She went to Nainital for 5 days. How many hours is that?",
+              "answer": "5 × 24 = 120 hours"
+            }
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "A leap year has ___ days.",
+              "answers": [
+                "366"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Quarter to 9 is written as ___.",
+              "answers": [
+                "8:45"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Quarter past 7 is written as ___.",
+              "answers": [
+                "7:15"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Convert",
+      "type": "qa",
+      "items": [
+        {
+          "question": "5 years into months",
+          "answer": "5 × 12 months = 60 months",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "4 years 6 months into months",
+          "answer": "(4 × 12) months + 6 months = 54 months",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "2 years 40 days into days",
+          "answer": "(2 × 365) days + 40 days = 730 + 40 = 770 days",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "8 weeks into days",
+          "answer": "8 × 7 days = 56 days",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "6 months 20 days into days",
+          "answer": "(6 × 30) days + 20 days = 180 + 20 = 200 days",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "Atharva's sister is 7 months old. How many days old is she?",
+          "answer": "7 × 30 days = 210 days",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: November 2026 Calendar",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "On which day does November begin?",
+          "answer": "Sunday",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "How many Wednesdays are there in November?",
+          "answer": "4",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "What is the date of the third Saturday?",
+          "answer": "21",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Children's Day is on 14th November. On which day does it fall?",
+          "answer": "Saturday",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "On which day does November end?",
+          "answer": "Monday",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

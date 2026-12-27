@@ -291,6 +291,145 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 1: Divide and Find the Quotient and Remainder",
+      "type": "qa",
+      "items": [
+        {
+          "question": "56 ÷ 5",
+          "answer": "Quotient = 11, Remainder = 1",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "825 ÷ 6",
+          "answer": "Quotient = 137, Remainder = 3",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "9298 ÷ 9",
+          "answer": "Quotient = 1033, Remainder = 1",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "A total of 1788 kg rice has to be packed equally in 7 bags. What will be the weight of rice in each bag? How much rice is left over?",
+          "answer": "1788 ÷ 7 = 255, remainder 3. So, each bag has 255 kg of rice and 3 kg of rice is left over.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 8: Division Riddle",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Find each quotient: 4136 ÷ 8 (B), 6530 ÷ 5 (D), 9207 ÷ 9 (E), 1494 ÷ 6 (L), 4361 ÷ 7 (O), 7605 ÷ 9 (R)",
+          "answer": [
+            "B = 517",
+            "D = 1306",
+            "E = 1023",
+            "L = 249",
+            "O = 623",
+            "R = 845"
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Riddle: I never ask a question, but I am always answered. What am I? (1306, 623, 623, 845, 517, 1023, 249, 249)",
+          "answer": "DOORBELL",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "The number to be divided is called the ___.",
+              "answers": [
+                "dividend"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "0 ÷ 9 = ___",
+              "answers": [
+                "0"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Division is repeated ___.",
+              "answers": [
+                "subtraction"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Solve",
+      "type": "qa",
+      "items": [
+        {
+          "question": "87 ÷ 4",
+          "answer": "Quotient = 21, Remainder = 3",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "125 ÷ 8",
+          "answer": "Quotient = 15, Remainder = 5",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "1245 ÷ 5",
+          "answer": "Quotient = 249, Remainder = 0",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "A teacher distributes 168 pencils equally among 7 students. How many pencils does each student get?",
+          "answer": "168 ÷ 7 = 24. So, each student gets 24 pencils.",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "A school has 1248 students. They are divided equally into 8 groups. How many students are there in each group?",
+          "answer": "1248 ÷ 8 = 156. So, there are 156 students in each group.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

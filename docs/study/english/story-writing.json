@@ -34,6 +34,32 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Story Writing Notes: The Magical Shell",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Tara was playing on the beach one quiet evening. She loved walking near the waves and watching the tiny crabs run. Suddenly, she spotted a shiny shell lying close to the water. Complete the story using the help box: glow, tiny, sea, wish, smiled, happy, beach, voice.",
+          "answer": "When she picked it, the shell began to glow, and a tiny voice spoke from inside. A small sea snail appeared from inside and told Tara to make a wish. Tara wished for a friend and immediately a starfish appeared. Tara smiled and became happy to have a magical friend at the beach.",
+          "sources": {
+            "notes": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Lost in the Woods",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Complete the story of Rohan using the help box: lost, woods, afraid, heard, help, friend, together, safe, happy, home.",
+          "answer": "After some time, Rohan realized that he was lost in the woods. He felt afraid and did not know which way to go. Just then, he heard a barking sound and shouted for help. A friendly dog appeared and became his friend. They walked together through a small path. Soon, Rohan reached home safe and happy. He thanked his new friend and gave it some food.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

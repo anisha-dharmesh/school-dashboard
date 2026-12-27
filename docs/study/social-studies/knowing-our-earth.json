@@ -497,6 +497,77 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 3: Look at the Globe",
+      "type": "qa",
+      "items": [
+        {
+          "question": "What does the picture (a round model of the Earth on a stand) show?",
+          "answer": "The picture shows a globe.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "What is a globe used for?",
+          "answer": "It is used to locate countries, oceans and seas.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "What does the blue colour on the globe show?",
+          "answer": "The blue colour on the globe shows water.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 4: Short Answers",
+      "type": "qa",
+      "items": [
+        {
+          "question": "What are oceans? Name any two oceans.",
+          "answer": [
+            "The very large water bodies are called oceans. Two oceans are:",
+            "a) Pacific Ocean",
+            "b) Indian Ocean"
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet: One Word and Unscramble",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "What is the exact model of the Earth called?",
+          "answer": "Globe",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Unscramble: LASAT",
+          "answer": "ATLAS",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Unscramble: AUSTLARIA",
+          "answer": "AUSTRALIA",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

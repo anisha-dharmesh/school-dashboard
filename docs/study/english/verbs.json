@@ -676,6 +676,230 @@
         }
       ],
       "layout": "list"
+    },
+    {
+      "title": "PT-2 Revision 3 and 7: Tick the Correct Word",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "I ___ writing a letter.",
+          "options": "(am / is)",
+          "answer": "am",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "The children ___ making a kite.",
+          "options": "(is / are)",
+          "answer": "are",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "The baby ___ sleeping.",
+          "options": "(is / are)",
+          "answer": "is",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "It ___ a sunny day.",
+          "options": "(is / am)",
+          "answer": "is",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "You ___ a good student.",
+          "options": "(am / are)",
+          "answer": "are",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "They ___ playing cricket now.",
+          "options": "(is / are)",
+          "answer": "are",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "I ___ watching cartoon.",
+          "options": "(are / am)",
+          "answer": "am",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 3: have, has, had",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "My sister ___ a beautiful dress.",
+              "answers": [
+                "has"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "I ___ two pencils in my bag.",
+              "answers": [
+                "have"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "She ___ fever yesterday.",
+              "answers": [
+                "had"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "We ___ a wonderful time at the party.",
+              "answers": [
+                "had"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "They ___ many toys.",
+              "answers": [
+                "have"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 5: Underline the Verbs",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "My mother bakes a cake.",
+          "answer": "bakes",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "The teacher explained the lesson.",
+          "answer": "explained",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "The baby is smiling.",
+          "answer": "smiling",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 5 and 7: Correct was / were",
+      "type": "qa",
+      "items": [
+        {
+          "question": "My brother were absent yesterday.",
+          "answer": "My brother was absent yesterday.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "We was watching a movie.",
+          "answer": "We were watching a movie.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "The baby were crying loudly.",
+          "answer": "The baby was crying loudly.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "The flowers was fresh.",
+          "answer": "The flowers were fresh.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: have, has, had",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "Riya ___ a beautiful doll.",
+              "answers": [
+                "has"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "They ___ many storybooks.",
+              "answers": [
+                "have"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "I ___ a blue umbrella.",
+              "answers": [
+                "have"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "He ___ a pet dog last year.",
+              "answers": [
+                "had"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

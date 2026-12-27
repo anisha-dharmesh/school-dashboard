@@ -323,6 +323,221 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 6: Filtration",
+      "type": "fib",
+      "sets": [
+        {
+          "note": "filtrate, cone, Filtration, residue, funnel, poured",
+          "items": [
+            {
+              "template": "___ is used to separate water from insoluble impurities by using filter paper.",
+              "answers": [
+                "Filtration"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "To filter a mixture of water and sand, make a ___ of filter paper and keep it inside a ___.",
+              "answers": [
+                "cone",
+                "funnel"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The mixture is ___ into the funnel.",
+              "answers": [
+                "poured"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The sand does not pass through the filter paper. This is called ___.",
+              "answers": [
+                "residue"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            },
+            {
+              "template": "The clear water comes out of the filter paper. This is called ___.",
+              "answers": [
+                "filtrate"
+              ],
+              "sources": {
+                "revisionSheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 6: Tick the Correct Answer",
+      "type": "mcq",
+      "items": [
+        {
+          "question": "Settling down of mud particles at the bottom of the beaker is called",
+          "options": "(a) decantation (b) sedimentation (c) filtration",
+          "answer": "(b) sedimentation",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Rishabh makes a cone with filter paper and places it on the mouth of a jar. He pours sandy water into it. Which one of the following falls into the jar?",
+          "options": "(a) sand only (b) water only (c) sand and water",
+          "answer": "(b) water only",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 6: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Water is a universal solvent.",
+          "answer": true,
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "Sand is soluble in water.",
+          "answer": false,
+          "explanation": "Sand does not dissolve in water. It is insoluble.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "Wood is lighter than water.",
+          "answer": true,
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "Cooling makes a solute dissolve faster in water.",
+          "answer": false,
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "statement": "Chlorination is the simplest way to purify water.",
+          "answer": false,
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Fill in the Blanks",
+      "type": "fib",
+      "sets": [
+        {
+          "items": [
+            {
+              "template": "About ___ of our body weight is water.",
+              "answers": [
+                "two-third"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "Things ___ than water float on water.",
+              "answers": [
+                "lighter"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            },
+            {
+              "template": "When the clouds become big and heavy, they fall down as ___.",
+              "answers": [
+                "rain"
+              ],
+              "sources": {
+                "worksheet": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Rain is the main source of water on the Earth.",
+          "answer": true,
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "statement": "When we heat ice, it becomes water. This is called evaporation.",
+          "answer": false,
+          "explanation": "When ice changes into water on heating, it is called melting.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Give Two Examples",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "Sources of underground water",
+          "answer": "Handpumps, wells",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "prompt": "Things that float on water",
+          "answer": "Wood, plastic spoon",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Application Based Question",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Riya notices that the tap in her school washroom is leaking. She also sees some students leaving the tap open while washing their hands. What two steps can Riya take to prevent wastage of water?",
+          "answer": [
+            "1) She should close the tap properly after use.",
+            "2) She should inform the teacher or school staff about the leaking tap."
+          ],
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

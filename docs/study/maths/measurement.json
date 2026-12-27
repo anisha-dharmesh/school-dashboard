@@ -241,6 +241,185 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 5 and 6: Convert",
+      "type": "qa",
+      "items": [
+        {
+          "question": "426 cm into m",
+          "answer": "400 cm + 26 cm = 4 m 26 cm",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "1340 m into km",
+          "answer": "1000 m + 340 m = 1 km 340 m",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "4428 g into kg",
+          "answer": "4000 g + 428 g = 4 kg 428 g",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "2460 ml into l",
+          "answer": "2000 ml + 460 ml = 2 l 460 ml",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "6 m into cm",
+          "answer": "6 × 100 cm = 600 cm",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "8 km into m",
+          "answer": "8 × 1000 m = 8000 m",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "5 kg into g",
+          "answer": "5 × 1000 g = 5000 g",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "6 l into ml",
+          "answer": "6 × 1000 ml = 6000 ml",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 5 and 6: Add, Subtract and Word Problems",
+      "type": "qa",
+      "items": [
+        {
+          "question": "8 kg 420 g − 3 kg 260 g",
+          "answer": "5 kg 160 g",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "7 km 220 m + 3 km 192 m",
+          "answer": "10 km 412 m",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "20 m 60 cm + 22 m 34 cm",
+          "answer": "42 m 94 cm",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "8 l 500 ml − 4 l 260 ml",
+          "answer": "4 l 240 ml",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "A vessel contains 6 l 420 ml orange juice. If 4 l 360 ml juice is taken out, how much juice is left in the vessel?",
+          "answer": "6 l 420 ml − 4 l 360 ml = 2 l 60 ml. So, 2 l 60 ml of juice is left.",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Anu bought 2 kg 150 g apples, 1 kg 300 g oranges and 3 kg 520 g mangoes. What is the total weight of the fruits?",
+          "answer": "2 kg 150 g + 1 kg 300 g + 3 kg 520 g = 6 kg 970 g. So, the total weight is 6 kg 970 g.",
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 7: Case Based Questions",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Mrs Gupta went to the weekly market to buy fruits and vegetables.",
+          "parts": [
+            {
+              "question": "1. She bought 2 kg of potatoes, 1 kg 500 g of onions and 1 kg 500 g of tomatoes. What was the total weight of the vegetables?",
+              "answer": "5 kg"
+            },
+            {
+              "question": "2. She bought 2 kg 500 g of mangoes and 3 kg 750 g of watermelons. Find the weight of the fruits.",
+              "answer": "6 kg 250 g"
+            },
+            {
+              "question": "3. Which bag was heavier and by how much?",
+              "answer": "6 kg 250 g − 5 kg = 1 kg 250 g. The bag of fruits was heavier by 1 kg 250 g."
+            }
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "question": "Shudh Milk Booth sells full cream, toned and double toned milk.",
+          "parts": [
+            {
+              "question": "1. On Monday it sold 200 l 500 ml full cream, 150 l 125 ml toned and 245 l 375 ml double toned milk. Find the total milk sold.",
+              "answer": "596 l"
+            },
+            {
+              "question": "2. On Tuesday it sold 478 l 900 ml milk, out of which 390 l 775 ml was toned and double toned. How much full cream milk was sold?",
+              "answer": "88 l 125 ml"
+            }
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Convert",
+      "type": "qa",
+      "items": [
+        {
+          "question": "2518 m into km",
+          "answer": "2000 m + 518 m = 2 km 518 m",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "5040 g into kg",
+          "answer": "5000 g + 40 g = 5 kg 40 g",
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "question": "2422 ml into l",
+          "answer": "2000 ml + 422 ml = 2 l 422 ml",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }

@@ -13,7 +13,7 @@
       "items": [
         {
           "word": "४१",
-          "meaning": "एकेचाळीस"
+          "meaning": "एक्केचाळीस"
         },
         {
           "word": "४२",
@@ -33,7 +33,7 @@
         },
         {
           "word": "४६",
-          "meaning": "सेहेचाळीस"
+          "meaning": "शेहेचाळीस"
         },
         {
           "word": "४७",
@@ -50,6 +50,47 @@
         {
           "word": "५०",
           "meaning": "पन्नास"
+        }
+      ]
+    },
+    {
+      "title": "PT-2 उजळणी ५: अंकांत लिहा",
+      "type": "name",
+      "items": [
+        {
+          "prompt": "पन्नास",
+          "answer": "५०",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "पंचेचाळीस",
+          "answer": "४५",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "बेचाळीस",
+          "answer": "४२",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "सत्तेचाळीस",
+          "answer": "४७",
+          "sources": {
+            "revisionSheet": true
+          }
+        },
+        {
+          "prompt": "एक्केचाळीस",
+          "answer": "४१",
+          "sources": {
+            "revisionSheet": true
+          }
         }
       ]
     }

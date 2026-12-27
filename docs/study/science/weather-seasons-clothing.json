@@ -580,6 +580,141 @@
           }
         }
       ]
+    },
+    {
+      "title": "PT-2 Revision 3: Match the Following",
+      "type": "match",
+      "sets": [
+        {
+          "sources": {
+            "revisionSheet": true
+          },
+          "columns": [
+            "Column A",
+            "Column B"
+          ],
+          "pairs": [
+            {
+              "left": "Nylon",
+              "right": "Synthetic fibre"
+            },
+            {
+              "left": "Plastic",
+              "right": "Floats on water"
+            },
+            {
+              "left": "Rain",
+              "right": "Purest form of water"
+            },
+            {
+              "left": "March and April",
+              "right": "Spring season"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Revision 5: Case Based Question",
+      "type": "passage",
+      "items": [
+        {
+          "title": "Meera at the Market",
+          "text": "Meera visited a market with her father. They saw cotton bags, jute bags and nylon bags. Her father bought a jute bag to carry vegetables and a nylon bag to protect some things from getting wet.",
+          "questions": [
+            {
+              "question": "Name any two natural fibres mentioned in the passage.",
+              "answer": "Cotton and jute"
+            },
+            {
+              "question": "Which bag is suitable for protecting things from water?",
+              "answer": "Nylon bag"
+            },
+            {
+              "question": "Is nylon a natural or synthetic fibre?",
+              "answer": "Synthetic fibre"
+            },
+            {
+              "question": "Name one more product made from jute.",
+              "answer": "Door mats"
+            }
+          ],
+          "sources": {
+            "revisionSheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Match the Following",
+      "type": "match",
+      "sets": [
+        {
+          "sources": {
+            "worksheet": true
+          },
+          "columns": [
+            "A",
+            "B"
+          ],
+          "pairs": [
+            {
+              "left": "jute",
+              "right": "natural fibre"
+            },
+            {
+              "left": "winter season",
+              "right": "short and cold days"
+            },
+            {
+              "left": "muffler",
+              "right": "wool"
+            },
+            {
+              "left": "summer season",
+              "right": "long and warm days"
+            },
+            {
+              "left": "terrycot",
+              "right": "synthetic fibre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: True or False",
+      "type": "trueFalse",
+      "items": [
+        {
+          "statement": "Cotton and jute are plant fibres.",
+          "answer": true,
+          "sources": {
+            "worksheet": true
+          }
+        },
+        {
+          "statement": "A soft and gentle wind is called storm.",
+          "answer": false,
+          "explanation": "A soft and gentle wind is called breeze.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
+    },
+    {
+      "title": "PT-2 Worksheet 7: Application Based Question",
+      "type": "qa",
+      "items": [
+        {
+          "question": "Aarav is going on a school picnic to a hill station during winter. The weather forecast predicts very cold winds. What type of clothes should he pack and why?",
+          "answer": "He should pack woollen clothes like a jacket, gloves and cap because they help keep the body warm.",
+          "sources": {
+            "worksheet": true
+          }
+        }
+      ]
     }
   ]
 }
